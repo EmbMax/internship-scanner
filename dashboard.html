@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Internship radar &mdash; Germany</title>
+<style>
+:root {
+  --bg: #F5F7FA;
+  --surface: #FFFFFF;
+  --ink: #17223B;
+  --muted: #5A6B85;
+  --border: #DCE3EE;
+  --accent: #2B59C3;
+  --accent-soft: #E6EDFB;
+  --good: #1F7A4D;
+  --good-soft: #E2F2E9;
+  --warn: #96690F;
+  --warn-soft: #F7EED8;
+  --bad: #A83232;
+  --bad-soft: #F9E6E6;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0E1420;
+    --surface: #161F2E;
+    --ink: #E8EDF5;
+    --muted: #93A2B8;
+    --border: #253145;
+    --accent: #7DA2F5;
+    --accent-soft: #1D2C4D;
+    --good: #4CC38A;
+    --good-soft: #143327;
+    --warn: #E0A94E;
+    --warn-soft: #382B12;
+    --bad: #E27C7C;
+    --bad-soft: #3C1D1D;
+  }
+}
+:root[data-theme="light"] {
+  --bg: #F5F7FA; --surface: #FFFFFF; --ink: #17223B; --muted: #5A6B85;
+  --border: #DCE3EE; --accent: #2B59C3; --accent-soft: #E6EDFB;
+  --good: #1F7A4D; --good-soft: #E2F2E9; --warn: #96690F; --warn-soft: #F7EED8;
+  --bad: #A83232; --bad-soft: #F9E6E6;
+}
+:root[data-theme="dark"] {
+  --bg: #0E1420; --surface: #161F2E; --ink: #E8EDF5; --muted: #93A2B8;
+  --border: #253145; --accent: #7DA2F5; --accent-soft: #1D2C4D;
+  --good: #4CC38A; --good-soft: #143327; --warn: #E0A94E; --warn-soft: #382B12;
+  --bad: #E27C7C; --bad-soft: #3C1D1D;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 1060px; margin: 0 auto; padding: 40px 24px 64px; }
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+.mono {
+  font-family: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+header { margin-bottom: 28px; }
+.eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 6px;
+}
+h1 {
+  margin: 0 0 6px;
+  font-size: clamp(24px, 4vw, 34px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.updated { color: var(--muted); font-size: 13px; margin: 0; }
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin: 28px 0 36px;
+}
+.tile {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px 18px;
+}
+.tile .label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+.tile .value {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin: 0;
+}
+.tile .value small {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--muted);
+  letter-spacing: 0;
+}
+.tile.alert .value { color: var(--bad); }
+
+.cols {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+}
+@media (max-width: 760px) { .cols { grid-template-columns: minmax(0, 1fr); } }
+
+h2 {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.company { margin-bottom: 26px; }
+.company-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.company-head h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+.count {
+  font-size: 12px;
+  color: var(--muted);
+}
+.job {
+  display: block;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 8px;
+  color: inherit;
+}
+.job:hover {
+  text-decoration: none;
+  border-color: var(--accent);
+}
+.job .title {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--ink);
+  margin: 0;
+}
+.job:hover .title { color: var(--accent); }
+.job .meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.chip {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 1px 8px;
+  border-radius: 999px;
+}
+.chip.new { background: var(--accent-soft); color: var(--accent); }
+
+.empty {
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  padding: 20px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.sources { list-style: none; margin: 0 0 32px; padding: 0; }
+.sources li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 2px;
+  font-size: 14px;
+  border-bottom: 1px solid var(--border);
+}
+.sources li:last-child { border-bottom: none; }
+.dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.dot.ok { background: var(--good); }
+.dot.fail { background: var(--bad); }
+.sources .n { margin-left: auto; font-size: 13px; color: var(--muted); }
+.sources .err {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--bad);
+  max-width: 55%;
+  text-align: right;
+}
+
+.manual-list { display: flex; flex-direction: column; gap: 6px; margin-bottom: 8px; }
+.manual-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 9px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+}
+.manual-link:hover { text-decoration: none; border-color: var(--warn); }
+.manual-link .arrow { color: var(--muted); font-size: 13px; }
+.manual-link .visited { margin-left: auto; font-size: 11px; color: var(--muted); }
+.signal-count { font-size: 11px; color: var(--warn); }
+.manual-link .chip.new { flex-shrink: 0; }
+.side-note { font-size: 12.5px; color: var(--muted); margin: 10px 0 0; }
+
+footer {
+  margin-top: 48px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  font-size: 12.5px;
+  color: var(--muted);
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Germany &middot; Big Tech &middot; Internships</p>
+    <h1>Internship radar</h1>
+    <p class="updated">Last checked <span class="mono">2026-09-11 20:57 UTC</span> &middot; refreshes automatically on schedule</p>
+  </header>
+
+  <div class="tiles">
+    <div class="tile">
+      <p class="label">Open postings</p>
+      <p class="value mono">398</p>
+    </div>
+    <div class="tile">
+      <p class="label">Companies hiring</p>
+      <p class="value mono">7</p>
+    </div>
+    <div class="tile">
+      <p class="label">New this run</p>
+      <p class="value mono">0</p>
+    </div>
+    <div class="tile">
+      <p class="label">Sources healthy</p>
+      <p class="value mono">40<small> / 40</small></p>
+    </div>
+  </div>
+
+  <div class="cols">
+    <section>
+      <h2>Open internships &mdash; automated sources</h2>
+      <div class="company"><div class="company-head"><h3>Amazon</h3><span class="count mono">4 open</span></div>
+<a class="job" href="https://www.amazon.jobs/en/jobs/10533938/public-policy-manager-intern-q3-2027-eu-public-policy-team" target="_blank" rel="noopener"><p class="title">Public Policy Manager Intern - Q3 2027, EU Public Policy team</p><div class="meta"><span>Berlin, Berlin, DEU</span></div></a>
+<a class="job" href="https://www.amazon.jobs/en/jobs/10531455/public-policy-manager-intern-q1-2027-eu-public-policy-team" target="_blank" rel="noopener"><p class="title">Public Policy Manager Intern - Q1 2027, EU Public Policy team</p><div class="meta"><span>Berlin, Berlin, DEU</span></div></a>
+<a class="job" href="https://www.amazon.jobs/en/jobs/10535933/working-student-knowledge-management-ai-content-operations-nordic-languages" target="_blank" rel="noopener"><p class="title">Working Student — Knowledge Management &amp; AI Content Operations (Nordic Languages)</p><div class="meta"><span>Berlin, Berlin, DEU</span></div></a>
+<a class="job" href="https://www.amazon.jobs/en/jobs/10535932/working-student-knowledge-management-ai-content-operations-arabic" target="_blank" rel="noopener"><p class="title">Working Student — Knowledge Management &amp; AI Content Operations (Arabic)</p><div class="meta"><span>Berlin, Berlin, DEU</span></div></a></div>
+<div class="company"><div class="company-head"><h3>Bosch</h3><span class="count mono">309 open</span></div>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000149040689" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Controlling</p><div class="meta"><span>Elchingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000149005544" target="_blank" rel="noopener"><p class="title">Mandatory Internship in Sustainability</p><div class="meta"><span>Wernau (Neckar), Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148987260" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Controlling</p><div class="meta"><span>Elchingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148985020" target="_blank" rel="noopener"><p class="title">Praktikum in Personalmanagement</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148979889" target="_blank" rel="noopener"><p class="title">Werkstudent im Bereich Regierungs- und Politikbeziehungen (w/m/div.)</p><div class="meta"><span>Berlin, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148978099" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in HR Personalentwicklung und Skill Management</p><div class="meta"><span>Hildesheim, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148967575" target="_blank" rel="noopener"><p class="title">Internship Industrial IoT Devices</p><div class="meta"><span>Abstatt, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148957885" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich Controlling</p><div class="meta"><span>Salzgitter, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148955270" target="_blank" rel="noopener"><p class="title">Werkstudent im Bereich Informationstechnologie (w/m/div.)</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148950410" target="_blank" rel="noopener"><p class="title">Werkstudent in der Personalabteilung (w/m/div.)</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148923429" target="_blank" rel="noopener"><p class="title">Praktikum in der internationalen Fertigungskoordination im Bereich der Bosch Bremssysteme</p><div class="meta"><span>Immenstadt im Allgäu, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148761995" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im strategischen Einkauf – Globale Beschaffung</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148742810" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Aus- und Weiterbildung</p><div class="meta"><span>Salzgitter, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148728704" target="_blank" rel="noopener"><p class="title">Internship 3D Scene Editing and Generation</p><div class="meta"><span>Hildesheim, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148701789" target="_blank" rel="noopener"><p class="title">Werkstudententätigkeit in der technischen Funktionsabteilung (m/w/d) Teilzeit 10 Stunden/Woche</p><div class="meta"><span>Kalefeld, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148682489" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Context Engineering für KI-Coding-Assistenten (w/m/div.)</p><div class="meta"><span>München, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148680064" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Data Engineering &amp; Data Analytics im Akustik-Testing</p><div class="meta"><span>Bühlertal, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148678479" target="_blank" rel="noopener"><p class="title">Internship in Software Testing - Bosch eBike Systems</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148672629" target="_blank" rel="noopener"><p class="title">Praktikum Controlling, Projektmanagement &amp; SAP S/4 HANA</p><div class="meta"><span>Lohr am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148503779" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich Fertigungsplanung Stanztechnik</p><div class="meta"><span>Waiblingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148477499" target="_blank" rel="noopener"><p class="title">Internship in Context Engineering for AI Coding Assistants</p><div class="meta"><span>München, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148476049" target="_blank" rel="noopener"><p class="title">Werkstudent für Health, Safety and Environment (w/m/div.)</p><div class="meta"><span>Plochingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148471120" target="_blank" rel="noopener"><p class="title">Werkstudent im Bereich Sales, Prozesse und Innovationen (w/m/div.)</p><div class="meta"><span>Lohr am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148459499" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Fertigungslogistik</p><div class="meta"><span>Salzgitter, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148452909" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich Software-Tool-Entwicklung</p><div class="meta"><span>Schwieberdingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148452529" target="_blank" rel="noopener"><p class="title">Praktikum: Praktikant*in KI-Engineering – Fertigung &amp; Logistik (w/m/div.)</p><div class="meta"><span>Berlin, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148452349" target="_blank" rel="noopener"><p class="title">Internship AI Engineering Intern - Manufacturing &amp; Logistics</p><div class="meta"><span>Berlin, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148447409" target="_blank" rel="noopener"><p class="title">Werkstudent*in im Innovationsmanagement (m/w/d) (w/m/div.)</p><div class="meta"><span>Lohr am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148447389" target="_blank" rel="noopener"><p class="title">Working Student in Innovation Management (f/m/div.)</p><div class="meta"><span>Lohr am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148429979" target="_blank" rel="noopener"><p class="title">Werkstudent in der elektrischen Entwicklung (w/m/div.)</p><div class="meta"><span>Gunzenhausen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148415969" target="_blank" rel="noopener"><p class="title">Werkstudent in der Hardware-Entwicklung für Technologiebewertung und Benchmarking bei Bosch eBike Systems (w/m/div.)</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148414119" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im kommerziellen Einkauf</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148411819" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Automatisierung Operative Logistik</p><div class="meta"><span>Bühl, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148221819" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich Human Resources Management - People Matter</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148196429" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Logistikplanung - Steuerung und Koordination von globalen Lieferketten</p><div class="meta"><span>Bühl, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148187320" target="_blank" rel="noopener"><p class="title">Praktikum Technische Funktionen im Fertigungswerk</p><div class="meta"><span>Lohr am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148182414" target="_blank" rel="noopener"><p class="title">Praktikum in der Entwicklung - Aufbau einer Wirkungsgraddatenbank</p><div class="meta"><span>Horb am Neckar, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148159329" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Digitalisierung &amp; Automatisierung (physische Logistik)</p><div class="meta"><span>Salzgitter, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148153643" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im strategischen Halbleitereinkauf</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148156729" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich Logistik</p><div class="meta"><span>Salzgitter, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148151609" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Software Development für datenbasierte Anwendungen im industriellen Umfeld</p><div class="meta"><span>Bühl, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000148149629" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Projektleitung Produktionsmanagement</p><div class="meta"><span>Waiblingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147958829" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich Strategie und Geschäftsentwicklung (w/m/div.)</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147958789" target="_blank" rel="noopener"><p class="title">Mandatory Internship in Strategy and Business Development</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147958599" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich Applikation Steuergeräte im Fahrzeug</p><div class="meta"><span>Schwieberdingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147895909" target="_blank" rel="noopener"><p class="title">Praktikum Softwareentwicklung und Datenanalyse</p><div class="meta"><span>Ansbach, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147892629" target="_blank" rel="noopener"><p class="title">Praktikum Elektrotechnik, hardwarenahe Softwareentwicklung auf embedded Systems</p><div class="meta"><span>Ansbach, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147878685" target="_blank" rel="noopener"><p class="title">Praktikum in der Wärmepumpenentwicklung</p><div class="meta"><span>Wernau (Neckar), Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147851309" target="_blank" rel="noopener"><p class="title">Werkstudent im Bereich Fertigungsplanung – Montage und Prüfen (w/m/div.)</p><div class="meta"><span>Lohr am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147517579" target="_blank" rel="noopener"><p class="title">Praktikum in der Personalentwicklung und Recruiting</p><div class="meta"><span>München, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147485474" target="_blank" rel="noopener"><p class="title">Praktikum Preventive Quality Management</p><div class="meta"><span>Immenstadt im Allgäu, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147467179" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Simultaneous Engineering</p><div class="meta"><span>Salzgitter, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147457039" target="_blank" rel="noopener"><p class="title">Master Thesis Robust Identification of Compositional Electrical Drive Models - Identifiability, Sensitivity &amp; Excitation Analysis</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147441239" target="_blank" rel="noopener"><p class="title">Praktikum Controlling</p><div class="meta"><span>Ansbach, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147439805" target="_blank" rel="noopener"><p class="title">Praktikum Beschaffungsplanung in der Logistik (Supply Chain)</p><div class="meta"><span>Ansbach, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147437759" target="_blank" rel="noopener"><p class="title">Praktikum in Digital Order Management</p><div class="meta"><span>Lohr am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147423359" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Marketing und Kommunikation</p><div class="meta"><span>München, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147420909" target="_blank" rel="noopener"><p class="title">Werkstudent im Bereich Gebäudesicherheit (w/m/div.)</p><div class="meta"><span>Rostock, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147255319" target="_blank" rel="noopener"><p class="title">Abschlussarbeit im Sales Customer Team bei Mercedes-Benz Automotive (w/m/div.)</p><div class="meta"><span>Leonberg, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147251197" target="_blank" rel="noopener"><p class="title">Thesis in Sales Customer Team at Mercedes-Benz Automotive</p><div class="meta"><span>Leonberg, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147214099" target="_blank" rel="noopener"><p class="title">Master Thesis Stability Analysis of Running-In Processes Using Entropy-Based Methods</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147191629" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Kommunikation &amp; Transformation in der Elektromobilität</p><div class="meta"><span>Schwieberdingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147187539" target="_blank" rel="noopener"><p class="title">Praktikum im Softwaretesten – Bosch eBike Systems (w/m/div.)</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147175004" target="_blank" rel="noopener"><p class="title">Werkstudent im Bereich Mechanische Simulation für Bosch eBike Systems (w/m/div.)</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147155080" target="_blank" rel="noopener"><p class="title">Master Thesis AI-based Sensorless Edrive Control</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000147012239" target="_blank" rel="noopener"><p class="title">Mandatory Internship Packaging Purchasing</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146977039" target="_blank" rel="noopener"><p class="title">Werkstudent Service Management &amp; Kommunikation (w/m/div.)</p><div class="meta"><span>Wetzlar, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146931144" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Change-, Kommunikations- und Trainingsmanagement</p><div class="meta"><span>Wernau (Neckar), Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146933399" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Change-, Kommunikations- und Trainingsmanagement</p><div class="meta"><span>Wernau (Neckar), Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146931576" target="_blank" rel="noopener"><p class="title">Praktikum im Projektcontrolling</p><div class="meta"><span>Hildesheim, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146923516" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich Werkscontrolling</p><div class="meta"><span>Waiblingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146918390" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich Operational Excellence in der Fertigung</p><div class="meta"><span>Bühl, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146914109" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum IT-Sicherheit in der Fertigung</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146898589" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Werkslogistik – Logistikplanung</p><div class="meta"><span>Salzgitter, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146893359" target="_blank" rel="noopener"><p class="title">Praktikum Verpackungsentwicklung / Supply Chain Management</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146653500" target="_blank" rel="noopener"><p class="title">Praktikum im Supply Chain Management</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146620859" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich eBike System - Produktmanagement</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146478899" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum - Testing und Datenanalyse in der Entwicklung von PEM-Brennstoffzellen</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146454315" target="_blank" rel="noopener"><p class="title">Werkstudent (m/w/d) im Bereich Werkstattplanung und -organisation</p><div class="meta"><span>Willershausen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146436219" target="_blank" rel="noopener"><p class="title">Werkstudent im Projektmanagement für den Produktbereich Airbag (w/m/div.)</p><div class="meta"><span>Abstatt, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146434450" target="_blank" rel="noopener"><p class="title">Werkstudent im Bereich Controlling (w/m/div.)</p><div class="meta"><span>Immenstadt im Allgäu, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146434359" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Controlling</p><div class="meta"><span>Immenstadt im Allgäu, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146433339" target="_blank" rel="noopener"><p class="title">Abschlussarbeit Entwicklung einer modularen CAD-Modellarchitektur für effiziente Variantenkonstruktion</p><div class="meta"><span>Schwieberdingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146430819" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich Fertigungsplanung</p><div class="meta"><span>Salzgitter, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146428979" target="_blank" rel="noopener"><p class="title">Abschlussarbeit im Bereich Modellbasierte Regelung Lenkungsprüfstand (m/w/div)</p><div class="meta"><span>Holzkirchen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146413809" target="_blank" rel="noopener"><p class="title">Werkstudent (w/m/div.) im Bereich Human Resources</p><div class="meta"><span>Frankfurt am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146407059" target="_blank" rel="noopener"><p class="title">Werkstudent (m/w/d) im Team der Werkleitung - Kommunikation, Verbesserungsmanagement &amp; Projekte</p><div class="meta"><span>Horb am Neckar, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146401661" target="_blank" rel="noopener"><p class="title">Freiwilliges Praktikum für Absolventen (m/w/div.) für den Bereich Bildung</p><div class="meta"><span>Berlin, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146186329" target="_blank" rel="noopener"><p class="title">Praktikum im globalen Vertriebs- und Distributionsmanagement (w/m/div.)</p><div class="meta"><span>Ulm, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146185085" target="_blank" rel="noopener"><p class="title">Internship Global Area Sales and Distribution Management</p><div class="meta"><span>Ulm, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146175280" target="_blank" rel="noopener"><p class="title">Werkstudent für den Bereich Bildung (w/m/div.)</p><div class="meta"><span>Berlin, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000146161040" target="_blank" rel="noopener"><p class="title">Praktikum Agile Transformation</p><div class="meta"><span>Ulm, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145959909" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Controlling – Schwerpunkt BU-Strategie &amp; Digitalisierung (w/m/div.)</p><div class="meta"><span>Schwäbisch Gmünd, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145959789" target="_blank" rel="noopener"><p class="title">Mandatory Internship Controlling - Focus BU Strategy &amp; Digitalization</p><div class="meta"><span>Schwäbisch Gmünd, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145953049" target="_blank" rel="noopener"><p class="title">Praktikum Assistenz im Management des Senior Vice Presidents der Business Unit Building Solutions</p><div class="meta"><span>München, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145942659" target="_blank" rel="noopener"><p class="title">Praktikum Gestaltung Web Based Trainings / e-Learning Inhalte</p><div class="meta"><span>Dresden, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145904409" target="_blank" rel="noopener"><p class="title">Werkstudent für Facilitymanagement (w/m/div.)</p><div class="meta"><span>Bochum, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145898759" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Data Engineering – CAD-Visualisierung</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145741689" target="_blank" rel="noopener"><p class="title">Abschlussarbeit: Entwicklung einer automatischen Sensorkalibrierung für eine Echtzeit-Messtechnik-Plattform</p><div class="meta"><span>Homburg, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145724319" target="_blank" rel="noopener"><p class="title">Mandatory Internship in the international Sales Team for Mercedes-Benz</p><div class="meta"><span>Leonberg, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145717159" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Sales Customer Team bei Mercedes-Benz Automotive (w/m/div.)</p><div class="meta"><span>Leonberg, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145712879" target="_blank" rel="noopener"><p class="title">Werkstudent Connected Devices / Requirement Engineering bei Bosch eBike Systems (w/m/div.)</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145673749" target="_blank" rel="noopener"><p class="title">Master Thesis AI-based Power Electronics Control</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145663084" target="_blank" rel="noopener"><p class="title">Praktikum im Business Process Management</p><div class="meta"><span>Karlsruhe, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145656629" target="_blank" rel="noopener"><p class="title">Praktikum im Retourenmanagement</p><div class="meta"><span>Lollar, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145652299" target="_blank" rel="noopener"><p class="title">Werkstudent im Labor für mikromechanische Sensorik (w/m/div.)</p><div class="meta"><span>Kusterdingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145651839" target="_blank" rel="noopener"><p class="title">Praktikum UX/UI &amp; AI Design für Digital Logistics Solutions</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145562279" target="_blank" rel="noopener"><p class="title">Werkstudent SAP Process Navigator (w/m/div.)</p><div class="meta"><span>Gunzenhausen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145546380" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Human Resources mit Schwerpunkt Prozessoptimierung und HR Controlling (w/m/div.)</p><div class="meta"><span>Frankfurt am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145518430" target="_blank" rel="noopener"><p class="title">Werkstudent im Produkt- und Prozessmanagement (w/m/div.)</p><div class="meta"><span>Wetzlar, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145495969" target="_blank" rel="noopener"><p class="title">Abschlussarbeit Methodische Entwicklung Konstruktions- &amp; Prozessrichtlinie für Flüssig-Silikondichtungen in Automotiven Bremsaktuatoren</p><div class="meta"><span>Immenstadt im Allgäu, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145486687" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in Business Development mit Fokus auf strategisches Partnermanagement</p><div class="meta"><span>Bietigheim-Bissingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145479984" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum KI &amp; Digitalisierung im Finanzwesen (w/m/div.)</p><div class="meta"><span>Gerlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145480459" target="_blank" rel="noopener"><p class="title">Mandatory Internship AI &amp; Digitalization in Finance</p><div class="meta"><span>Gerlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145477869" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Logistik und Verpackungsentwicklung</p><div class="meta"><span>Karlsruhe, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145456088" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Führungskräfteentwicklung</p><div class="meta"><span>Gerlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145453269" target="_blank" rel="noopener"><p class="title">Werkstudent im Bereich Einkauf (w/m/div.)</p><div class="meta"><span>Lohr am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145446057" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Aufbau und in der Untersuchung von Einpresstechnik in Leiterplatten</p><div class="meta"><span>Schwieberdingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145446099" target="_blank" rel="noopener"><p class="title">Praktikum in der Logistikplanung</p><div class="meta"><span>Ludwigsburg, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145425990" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Logistik</p><div class="meta"><span>Karlsruhe, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145287979" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Sales-Projektmanagement für die Koordination globaler Relocations (w/m/div.)</p><div class="meta"><span>Schwieberdingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000145287719" target="_blank" rel="noopener"><p class="title">Mandatory Internship in Sales Project Management for Global Relocation Coordination</p><div class="meta"><span>Schwieberdingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000144776804" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Marketing und Business Strategy</p><div class="meta"><span>Karlsruhe, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000144717255" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Qualitätsmanagement: Einführung und Standardisierung der 5S-Methode im Messraum</p><div class="meta"><span>Horb am Neckar, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000144712579" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im strategischen Einkauf für Drehteile (w/m/div.)</p><div class="meta"><span>Bietigheim-Bissingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000144712529" target="_blank" rel="noopener"><p class="title">Mandatory Internship in the Strategic Purchasing for Turned Parts</p><div class="meta"><span>Bietigheim-Bissingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000144711789" target="_blank" rel="noopener"><p class="title">Internship in the Strategic Purchasing for Turned Parts</p><div class="meta"><span>Elchingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000144711369" target="_blank" rel="noopener"><p class="title">Praktikum im strategischen Einkauf für Drehteile (w/m/div.)</p><div class="meta"><span>Elchingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000144483229" target="_blank" rel="noopener"><p class="title">Working Student for Automation of Circuit Diagram Creation Using Microsoft Visio (f/m/div.)</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000144466449" target="_blank" rel="noopener"><p class="title">Praktikum Aus- und Weiterbildung Human Resources</p><div class="meta"><span>Blaichach, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000144064779" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Projekteinkauf</p><div class="meta"><span>Bietigheim-Bissingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000144003759" target="_blank" rel="noopener"><p class="title">Praktikum in der Entwicklung für Reinigung und Oberflächentechnologie</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000143996119" target="_blank" rel="noopener"><p class="title">Werkstudent im Vertrieb (w/m/div.)</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000143989024" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Prozessingenieurwesen</p><div class="meta"><span>Dresden, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000143983399" target="_blank" rel="noopener"><p class="title">Werkstudent im Qualitätsmanagement (w/m/div.)</p><div class="meta"><span>Gunzenhausen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000143979739" target="_blank" rel="noopener"><p class="title">Praktikum im Projektcontrolling/-management</p><div class="meta"><span>Berlin, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000143838839" target="_blank" rel="noopener"><p class="title">Praktikum in Support, Abwicklung &amp; Standortthemen</p><div class="meta"><span>Wetzlar, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000143821990" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Customer Strategy &amp; Experience – Technisches Akquisitionsmanagement (w/m/div.)</p><div class="meta"><span>Leonberg, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000143821556" target="_blank" rel="noopener"><p class="title">Mandatory Internship Customer Strategy &amp; Experience - Technical Acquisition Management</p><div class="meta"><span>Leonberg, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000143755650" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im strategischen Supply Chain Management - Purchasing/Einkauf, Automotive Electronics und Innovation</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000143501419" target="_blank" rel="noopener"><p class="title">Master Thesis Modelling Leakage in a Rough Contact by Considering Multiscale Topography</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000143321385" target="_blank" rel="noopener"><p class="title">Praktikum im internationalen Produktmanagement</p><div class="meta"><span>Leinfelden-Echterdingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000143302419" target="_blank" rel="noopener"><p class="title">Werkstudent in der mechanischen Konstruktion (w/m/div.)</p><div class="meta"><span>Gunzenhausen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000143271669" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Full-Stack-Engineering (w/m/div.)</p><div class="meta"><span>Ulm, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000143271509" target="_blank" rel="noopener"><p class="title">Internship in the Field of Full Stack Engineering</p><div class="meta"><span>Ulm, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000143236929" target="_blank" rel="noopener"><p class="title">Praktikum Internationaler Technischer Vertrieb</p><div class="meta"><span>Karlsruhe, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000143232279" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Content Creation &amp; Mediendesign - Foto, Video und Grafik</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000143110349" target="_blank" rel="noopener"><p class="title">Werkstudent in der Organisations- und Kulturentwicklung (w/m/div.)</p><div class="meta"><span>Kusterdingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000143071344" target="_blank" rel="noopener"><p class="title">Werkstudent Computer Vision &amp; Python (w/m/div.)</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000143034605" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Personalabteilung (m/w/div.)</p><div class="meta"><span>Waiblingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000143030949" target="_blank" rel="noopener"><p class="title">Working Student 3D Animation of Sensors Technical Content (f/m/div.)</p><div class="meta"><span>Kusterdingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000142843355" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich Human Resources</p><div class="meta"><span>Schweinfurt, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000142840459" target="_blank" rel="noopener"><p class="title">Mandatory Internship Global Communication and Brand - Bosch Global Real Estate</p><div class="meta"><span>Gerlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000142838579" target="_blank" rel="noopener"><p class="title">Praktikum Globale Kommunikation und Marke – Bosch Global Real Estate (w/m/div.)</p><div class="meta"><span>Gerlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000142809305" target="_blank" rel="noopener"><p class="title">Praktikum in HR, Social Media und digitales Lernen</p><div class="meta"><span>Lohr am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000142792529" target="_blank" rel="noopener"><p class="title">Praktikum in der Kundenauftragsabwicklung und Programmplanung</p><div class="meta"><span>Haßfurt, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000142789009" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich KI &amp; Digital Transformation im Projektmanagement</p><div class="meta"><span>Lohr am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000142787799" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Organisationsentwicklung - Mobility Purchasing</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000142605509" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Werkstoffentwicklung Metal Injection Molding - 3D-Binderjetting</p><div class="meta"><span>Immenstadt im Allgäu, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000142127003" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Architektur und Design</p><div class="meta"><span>Dresden, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000142054099" target="_blank" rel="noopener"><p class="title">Werkstudent für das Thema Klimawandel (w/m/div.)</p><div class="meta"><span>Berlin, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000142052779" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Learning &amp; Skill Management - Bosch Global Real Estate Academy</p><div class="meta"><span>Gerlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141914929" target="_blank" rel="noopener"><p class="title">Praktikum in der Logistik - Data &amp; Analytics</p><div class="meta"><span>Lohr am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141906212" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Personalabteilung – Aus- und Weiterbildung</p><div class="meta"><span>Schweinfurt, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141860214" target="_blank" rel="noopener"><p class="title">Praktikum Marketing und Vertrieb - Werkstattausrüstung</p><div class="meta"><span>Karlsruhe, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141858423" target="_blank" rel="noopener"><p class="title">Praktikum - Projektmanagement Sondermaschinenbau</p><div class="meta"><span>Bamberg, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141849309" target="_blank" rel="noopener"><p class="title">Master Thesis Application of Physics-Informed Machine Learning for Grid-Tied Inverter Control</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141846890" target="_blank" rel="noopener"><p class="title">Werkstudent in der Digitalen Bildung - webbasierte Trainings (w/m/div.)</p><div class="meta"><span>Plochingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141843119" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich neuartiger By-Wire-Lenksysteme</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141752813" target="_blank" rel="noopener"><p class="title">Praktikum - Ingenieurwissenschaften im Bereich H2-Erzeugnisse</p><div class="meta"><span>Bamberg, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141698999" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Einkauf - Elektronik</p><div class="meta"><span>Wernau (Neckar), Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141682414" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich Softwareentwicklung (Full-Stack)</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141677630" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Data Science in der Fertigung (w/m/div.)</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141677619" target="_blank" rel="noopener"><p class="title">Internship Data Science in Manufacturing</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141665619" target="_blank" rel="noopener"><p class="title">Praktikum New Business und Prozessmanagement</p><div class="meta"><span>Murrhardt, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141655835" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Development Web Application</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141648779" target="_blank" rel="noopener"><p class="title">Praktikum im Business Digital Office - IT-Kostenmanagement und Interne Kommunikation</p><div class="meta"><span>Hildesheim, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141479585" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Full-Stack-Entwicklung zur Release-Automatisierung von Embedded-Middleware-Software im Automobilbereich (w/m/div.)</p><div class="meta"><span>Abstatt, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141476667" target="_blank" rel="noopener"><p class="title">Mandatory Internship Full-Stack Development for Release Automation of Automotive Embedded Middleware Software</p><div class="meta"><span>Abstatt, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141467579" target="_blank" rel="noopener"><p class="title">Master Thesis Physically Informed Machine Learning Based System Identification in MEMS Gyroscopes</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141466979" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich technisches Marketing (Technical Content Creation)</p><div class="meta"><span>Schwäbisch Gmünd, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141217076" target="_blank" rel="noopener"><p class="title">Praktikum Produktions- und Logistikmanagement</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000141182949" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Fertigungsbereich Qualitätsmanagement</p><div class="meta"><span>Salzgitter, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000140897752" target="_blank" rel="noopener"><p class="title">Praktikum in der Technologieentwicklung – KI-basierte Sensorauswertung</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000140836010" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Eventmanagement</p><div class="meta"><span>Leinfelden-Echterdingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000140835809" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Logistik und Fertigungssteuerung</p><div class="meta"><span>Schweinfurt, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000140674236" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Sales Controlling Motorsport (w/m/div.)</p><div class="meta"><span>Abstatt, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000140436780" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich NVH/ Akustik Simulation von Axialkolbeneinheiten</p><div class="meta"><span>Horb am Neckar, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000140398912" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich Human Resources - Personalentwicklung und Mitarbeiterbetreuung</p><div class="meta"><span>Bühl, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000140220484" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich Einkauf</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000140217728" target="_blank" rel="noopener"><p class="title">Praktikum - Planungslogistik</p><div class="meta"><span>Bamberg, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000140199989" target="_blank" rel="noopener"><p class="title">Werkstudent im Bereich Logistikplanung (w/m/div.)</p><div class="meta"><span>Elchingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000140005184" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Fertigungsplanung ESP</p><div class="meta"><span>Bühl, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000139983669" target="_blank" rel="noopener"><p class="title">Werkstudent im Bereich Technik – Frühschicht (w/m/div.)</p><div class="meta"><span>Kusterdingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000139922896" target="_blank" rel="noopener"><p class="title">Master Thesis in Data-Driven Force Prediction for Rotary Grinding in the Semiconductor Industry</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000139583169" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Bereich Human Resources – Kommunikation &amp; Projektmanagement</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000139301305" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich HR – Training &amp; Digital Learning</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000139224709" target="_blank" rel="noopener"><p class="title">Werkstudent im Bereich Inspektion (w/m/div.)</p><div class="meta"><span>Dresden, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000139206679" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich KI-Portfolio &amp; Wissensmanagement</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000139064419" target="_blank" rel="noopener"><p class="title">Praktikum in User Experience</p><div class="meta"><span>Bietigheim-Bissingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000138850939" target="_blank" rel="noopener"><p class="title">Abschlussarbeit Belastungseinheit für die Arbeitshydraulik am Rollenprüfstand</p><div class="meta"><span>Elchingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000138809069" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Key Account Management</p><div class="meta"><span>Hamburg, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000138627839" target="_blank" rel="noopener"><p class="title">Abschlussarbeit Untersuchung zu Theorie und Anwendungsgrenzen von Näherungsverfahren zur Simulation der Schallabstrahlung</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000138314349" target="_blank" rel="noopener"><p class="title">Werkstudent im Bereich Vertrieb und Technik (w/m/div.)</p><div class="meta"><span>Augsburg, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000138091211" target="_blank" rel="noopener"><p class="title">Praktikum im Vertrieb für Automatisierungssoftware</p><div class="meta"><span>Ulm, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000138043309" target="_blank" rel="noopener"><p class="title">Praktikum Business Operations Connected Parking</p><div class="meta"><span>Frankfurt am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000138026749" target="_blank" rel="noopener"><p class="title">Praktikum im technischen Vertrieb Automatisierungstechnik und Robotik</p><div class="meta"><span>Mörfelden-Walldorf, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000137834339" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Marketing und Kommunikation</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000137824828" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Automatisierung der Prozessentwicklung mit agentischer KI in der Fertigung (w/m/div.)</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000137824092" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Change Management &amp; Organisationsentwicklung</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000137823668" target="_blank" rel="noopener"><p class="title">Praktikum in der Prozessentwicklung und -überwachung beim Laserstrahlschweißen</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000137823259" target="_blank" rel="noopener"><p class="title">Praktikum Social Media &amp; Marketing – Two-Wheeler &amp; Powersports</p><div class="meta"><span>Abstatt, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000137822958" target="_blank" rel="noopener"><p class="title">Praktikum in der Film- und Videokommunikation</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000137821011" target="_blank" rel="noopener"><p class="title">Praktikum Scrum-Master im Agilen Team</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000137660523" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Change Management für Digitale Transformation</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000137661718" target="_blank" rel="noopener"><p class="title">Praktikum Entwicklung von Fertigungsverfahren für MEMS Inertialsensoren</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000137463628" target="_blank" rel="noopener"><p class="title">Praktikum - CFD-Simulation im Bereich H2-Technologien (Brennstoffzelle / Elektrolyse)</p><div class="meta"><span>Bamberg, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000137364579" target="_blank" rel="noopener"><p class="title">Praktikum in der Kundenplanung</p><div class="meta"><span>Elchingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000136804010" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum - UX in der Digitalen Transformation</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000136770026" target="_blank" rel="noopener"><p class="title">Werkstudent im Bereich Vertrieb Automatisierungstechnik (w/m/div.)</p><div class="meta"><span>Ratingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000136772589" target="_blank" rel="noopener"><p class="title">Werkstudent im Bereich Vertrieb Automatisierungstechnik (w/m/div.)</p><div class="meta"><span>Bietigheim-Bissingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000136718939" target="_blank" rel="noopener"><p class="title">Werkstudent People Management und Agile Coaching (w/m/div.)</p><div class="meta"><span>Lollar, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000136455353" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Logistik - Schwerpunkt Data &amp; Analytics</p><div class="meta"><span>Immenstadt im Allgäu, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000136449471" target="_blank" rel="noopener"><p class="title">Praktikum in der Entwicklung Simulationsmodelle für MEMS-Drucksensoren</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000136441454" target="_blank" rel="noopener"><p class="title">Werkstudent im Bereich Software Quality Engineering / Software Testing (w/m/div.)</p><div class="meta"><span>Gießen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000136237800" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Digitalisierung im Automotive-Einkauf</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000136211779" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Complaint Management</p><div class="meta"><span>Wernau (Neckar), Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000136200339" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich Technischer Service / Instandhaltung</p><div class="meta"><span>Bühl, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000136194219" target="_blank" rel="noopener"><p class="title">Werkstudent in der technischen Kommunikation (w/m/div.)</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000136174158" target="_blank" rel="noopener"><p class="title">Praktikum Strategische Organisationsentwicklung und Change Management</p><div class="meta"><span>Lohr am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000136171236" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Vertrieb - Key-Account-Bereich für Mercedes-Benz</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000136019838" target="_blank" rel="noopener"><p class="title">Praktikum - Industrialisierung und Fertigung Elektrolyseur H2</p><div class="meta"><span>Bamberg, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000135991630" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Product Compliance and Environment, Health and Safety</p><div class="meta"><span>Würzburg, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000135969050" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum HR Digital Content Management</p><div class="meta"><span>Gerlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000135754989" target="_blank" rel="noopener"><p class="title">Werkstudent im Bereich technisches Zeichnen (w/m/div.)</p><div class="meta"><span>Köln, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000135725022" target="_blank" rel="noopener"><p class="title">Praktikum Versuche und Berechnungen im Bereich Wälzermüdung und Tribologie</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000135687630" target="_blank" rel="noopener"><p class="title">Praktikum IT-Entwicklung Connected Truck Parking</p><div class="meta"><span>Frankfurt am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000135478572" target="_blank" rel="noopener"><p class="title">Praktikum im Projektmanagement - Sondermaschinenbau</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000135418960" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Sales &amp; Market Intelligence</p><div class="meta"><span>Ulm, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000135406429" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Sales &amp; Market Intelligence</p><div class="meta"><span>Lohr am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000135236804" target="_blank" rel="noopener"><p class="title">Thesis: Entwicklung und Analyse optischer Methoden für laserbearbeitete Halbleiter (w/m/div.)</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000135237666" target="_blank" rel="noopener"><p class="title">Thesis Development and Analysis of Optical Methods for Laser-Processed Semiconductors</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000135223499" target="_blank" rel="noopener"><p class="title">Werkstudent im Bereich Integrationstests (w/m/div.)</p><div class="meta"><span>Erbach, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000135208079" target="_blank" rel="noopener"><p class="title">Werkstudent S/4HANA Project Management Office (w/m/div.)</p><div class="meta"><span>Immenstadt im Allgäu, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000135168409" target="_blank" rel="noopener"><p class="title">Praktikum Data &amp; AI Solutions im industriellen Sondermaschinenbau</p><div class="meta"><span>Immenstadt im Allgäu, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000135165389" target="_blank" rel="noopener"><p class="title">Praktikum im Sondermaschinenbau</p><div class="meta"><span>Immenstadt im Allgäu, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000135018834" target="_blank" rel="noopener"><p class="title">Praktikum in der Entwicklung eines Simulations-Tools zur Optimierung der Dynamik und Akustik in Hydrostaten</p><div class="meta"><span>Horb am Neckar, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000134983169" target="_blank" rel="noopener"><p class="title">Werkstudent Projektleitung für IC Entwicklung (w/m/div.)</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000134982764" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum für Digitalisierungsprojekte im Fertigungsumfeld</p><div class="meta"><span>Immenstadt im Allgäu, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000134982085" target="_blank" rel="noopener"><p class="title">Master Thesis Ambient Sensing for Digital Health Biomarkers</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000134825889" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in Media Relations</p><div class="meta"><span>Gerlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000134815539" target="_blank" rel="noopener"><p class="title">Abschlussarbeit Entwicklung eines hochdynamischen Inertialmesssystems für Kraftfahrzeuge</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000134786239" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Entwicklung von DC- und EC-Motoren für elektrische Bremsregelsysteme</p><div class="meta"><span>Bühl, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000134771507" target="_blank" rel="noopener"><p class="title">Praktikum im Sondermaschinenbau - Bereich Konstruktion</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000134444186" target="_blank" rel="noopener"><p class="title">Praktikum in der Fertigungsplanung - Montage, Hydraulische Prüfung, Lackieren</p><div class="meta"><span>Elchingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000134229319" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Electronic Services</p><div class="meta"><span>Karlsruhe, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000133906900" target="_blank" rel="noopener"><p class="title">Praktikum im Projekteinkauf</p><div class="meta"><span>Plochingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000133548872" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Change Management &amp; Organisationsentwicklung</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000133504109" target="_blank" rel="noopener"><p class="title">Praktikum in der Film- und Videokommunikation</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000133052924" target="_blank" rel="noopener"><p class="title">Praktikum Entwicklung von Fertigungsverfahren für MEMS Inertialsensoren</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000133013224" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich Konzernstrategie</p><div class="meta"><span>Gerlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000132819605" target="_blank" rel="noopener"><p class="title">Praktikum in der Technologieentwicklung</p><div class="meta"><span>Elchingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000132629700" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Führungskräfteentwicklung</p><div class="meta"><span>Gerlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000132590903" target="_blank" rel="noopener"><p class="title">Mandatory Internship in Automation of Process Development with Agentic AI in Manufacturing</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000132575939" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Change Management für Digitale Transformation</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000132194761" target="_blank" rel="noopener"><p class="title">Werkstudent*in in der Hardware-Prototypenentwicklung und -entwicklung (w/m/div.)</p><div class="meta"><span>Kusterdingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000132192802" target="_blank" rel="noopener"><p class="title">Working Student in Hardware Prototyping &amp; Development</p><div class="meta"><span>Kusterdingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000131836934" target="_blank" rel="noopener"><p class="title">Praktikum im Produktmanagement</p><div class="meta"><span>Frankfurt am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000131636512" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Logistik</p><div class="meta"><span>Immenstadt im Allgäu, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000131415599" target="_blank" rel="noopener"><p class="title">Praktikum Lean-Management - Bosch Produktionssystem</p><div class="meta"><span>Lohr am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000131126209" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Werkslogistik Informationsfluss - remote möglich</p><div class="meta"><span>Lohr am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000130376990" target="_blank" rel="noopener"><p class="title">Praktikum in der Prozessentwicklung und -überwachung beim Laserstrahlschweißen</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000130169080" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich Social Media und digitale Kommunikation</p><div class="meta"><span>Schwieberdingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000129692233" target="_blank" rel="noopener"><p class="title">Praktikum Brandschutz und Gefahrenabwehr</p><div class="meta"><span>Dresden, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000129448002" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im strategischen Einkauf – Passive Elektronik</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000129131619" target="_blank" rel="noopener"><p class="title">Praktikum im Einkauf eBike - Projektmanagement</p><div class="meta"><span>Reutlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000129126850" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Unternehmenskommunikation mit Schwerpunkt Redaktion</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000128959239" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Projektmanagement im Technischen Einkauf</p><div class="meta"><span>Schwieberdingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000128956221" target="_blank" rel="noopener"><p class="title">Werkstudententätigkeit im Bereich Beschaffungslogistik</p><div class="meta"><span>Horb am Neckar, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000128884461" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Fertigungsplanung</p><div class="meta"><span>Bietigheim-Bissingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000128649449" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Entwicklung Prozessregelung</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000128553559" target="_blank" rel="noopener"><p class="title">Praktikum Scrum-Master im Agilen Team</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000128473269" target="_blank" rel="noopener"><p class="title">Praktikum Hydraulic Power Steering - Wind-Down</p><div class="meta"><span>Schwäbisch Gmünd, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000127664650" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Einkauf – Schwerpunkt internationale Beschaffung mechanischer Teile</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000127625449" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Bereich Fahrzeugtest - Fahrerassistenzsysteme</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000126325714" target="_blank" rel="noopener"><p class="title">Werkstudent Standardisierung Produktionsabläufe (w/m/div.)</p><div class="meta"><span>Lohr am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000126032800" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Human Resources</p><div class="meta"><span>Schwieberdingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000126024649" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Ausbildung</p><div class="meta"><span>Horb am Neckar, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000126023569" target="_blank" rel="noopener"><p class="title">Praktikum oder Masterarbeit im Bereich Modellierung und Simulation von Hochdruck Hydraulikpumpen</p><div class="meta"><span>Horb am Neckar, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000125786394" target="_blank" rel="noopener"><p class="title">Master Thesis AI-Driven Tolerance Sensitivity Analysis of Worm Gears</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000125259459" target="_blank" rel="noopener"><p class="title">Praktikum in der Entwicklung von Luft-Wasser-Wärmepumpen</p><div class="meta"><span>Wernau (Neckar), Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000124642375" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Entwicklung und Konstruktion</p><div class="meta"><span>Bietigheim-Bissingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000122399669" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im Operativen Sicherheitsmanagement</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000122221232" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum im technischen Einkauf im Bereich des Innovationsmanagements</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000122164048" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Logistik</p><div class="meta"><span>Immenstadt im Allgäu, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000121994503" target="_blank" rel="noopener"><p class="title">Praktikum Business Development – Software Defined Business</p><div class="meta"><span>Lohr am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000121940337" target="_blank" rel="noopener"><p class="title">Praktikum im Bereich Standortkommunikation/interne und externe Kommunikation</p><div class="meta"><span>Eisenach, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000121762367" target="_blank" rel="noopener"><p class="title">Mandatory Internship in Purchasing Automotive Chips</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000121185007" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Fertigungsplanung</p><div class="meta"><span>Lohr am Main, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000120908364" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Zentralcontrolling</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000120861498" target="_blank" rel="noopener"><p class="title">Werkstudent in der Entwicklung mit Fokus Normung (w/m/div.)</p><div class="meta"><span>Wetzlar, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000120680490" target="_blank" rel="noopener"><p class="title">Praktikum im Vorratsbewertung</p><div class="meta"><span>Schwäbisch Gmünd, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000119933647" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum Financial Accounting - General Ledger</p><div class="meta"><span>Gerlingen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000118153914" target="_blank" rel="noopener"><p class="title">Master Thesis Optimized Design of Robotic Assembly Systems</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000117636342" target="_blank" rel="noopener"><p class="title">Master Thesis Automated Driving Systems</p><div class="meta"><span>Renningen, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000104910695" target="_blank" rel="noopener"><p class="title">Praktikum Datenanalyse und Softwaremonitoring</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/744000103233935" target="_blank" rel="noopener"><p class="title">Werkstudent (m/w/d) im Bereich Arbeitssicherheit und Umweltschutz</p><div class="meta"><span>Kalefeld, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/743999976099242" target="_blank" rel="noopener"><p class="title">Werkstudent im Bereich Data Protection Applications (w/m/div.)</p><div class="meta"><span>Stuttgart, Germany</span></div></a>
+<a class="job" href="https://jobs.smartrecruiters.com/BoschGroup/743999958646386" target="_blank" rel="noopener"><p class="title">Pflichtpraktikum in der Fertigungsplanung mit dem Fokus Magnetventil</p><div class="meta"><span>Stuttgart, Germany</span></div></a></div>
+<div class="company"><div class="company-head"><h3>Celonis</h3><span class="count mono">4 open</span></div>
+<a class="job" href="https://job-boards.greenhouse.io/celonis/jobs/7990983003?gh_jid=7990983003" target="_blank" rel="noopener"><p class="title">Intern Deployment Engineer - Data &amp; AI</p><div class="meta"><span>Munich, Germany</span></div></a>
+<a class="job" href="https://job-boards.greenhouse.io/celonis/jobs/7977924003?gh_jid=7977924003" target="_blank" rel="noopener"><p class="title">Intern Technology Consultant - Data &amp; AI</p><div class="meta"><span>Munich, Germany</span></div></a>
+<a class="job" href="https://job-boards.greenhouse.io/celonis/jobs/7886106003?gh_jid=7886106003" target="_blank" rel="noopener"><p class="title">Intern / Working Student Online Training Translation (Korean speaking)</p><div class="meta"><span>Munich, Germany</span></div></a>
+<a class="job" href="https://job-boards.greenhouse.io/celonis/jobs/7813081003?gh_jid=7813081003" target="_blank" rel="noopener"><p class="title">Working Student Corporate Law Specialist</p><div class="meta"><span>Munich, Germany</span></div></a></div>
+<div class="company"><div class="company-head"><h3>HelloFresh</h3><span class="count mono">3 open</span></div>
+<a class="job" href="https://careers.hellofresh.com/global/en/job/8169099?gh_jid=8169099" target="_blank" rel="noopener"><p class="title">Editorial Operations Intern (all genders)</p><div class="meta"><span>Berlin, Berlin, Germany</span></div></a>
+<a class="job" href="https://careers.hellofresh.com/global/en/job/8172859?gh_jid=8172859" target="_blank" rel="noopener"><p class="title">Menu Planner Working Student (all genders)</p><div class="meta"><span>Berlin, Berlin, Germany</span></div></a>
+<a class="job" href="https://careers.hellofresh.com/global/en/job/8120152?gh_jid=8120152" target="_blank" rel="noopener"><p class="title">Werkstudent - Partnerships &amp; Influencer Operations (all genders)</p><div class="meta"><span>Berlin, Berlin, Germany</span></div></a></div>
+<div class="company"><div class="company-head"><h3>Helsing</h3><span class="count mono">1 open</span></div>
+<a class="job" href="https://helsing.ai/jobs/4941957101?gh_jid=4941957101" target="_blank" rel="noopener"><p class="title">AI Research Intern (PhD) – 3D Computer Vision</p><div class="meta"><span>Barcelona; Berlin; London; Munich; Paris</span></div></a></div>
+<div class="company"><div class="company-head"><h3>SAP</h3><span class="count mono">76 open</span></div>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-SAP-iXp-Intern-%28fmd%29-limited-up-to-6-months-Planner-Experience-Center-Walldorf-69190/1426604733/" target="_blank" rel="noopener"><p class="title">SAP iXp Intern (f/m/d) limited up to 6 months - Planner Experience Center Walldorf</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-for-SAP-AIBTP-solutions-for-Experience-Labs-69190/1429634133/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) for SAP AI/BTP solutions for Experience Labs</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Public-Sector-Industry-Team-10557/1425246933/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Public Sector Industry Team</p><div class="meta"><span>Berlin, DE, 10557</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Operations-&amp;amp;-Process-Support-for-Global-Customer-Delivery-68789/1424680533/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Operations &amp; Process Support for Global Customer Delivery</p><div class="meta"><span>St. Leon-Rot, DE, 68789</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-IT-Portfolio-69190/1435712633/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - IT Portfolio</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-IT-Portfolio-69190/1435713633/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - IT Portfolio</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-SAP-iXp-Intern-%28fmd%29-Office-of-the-Head-of-Product-&amp;amp;-Engineering-of-Consumer-Industries-69190/1430340233/" target="_blank" rel="noopener"><p class="title">SAP iXp Intern (f/m/d) - Office of the Head of Product &amp; Engineering  of Consumer Industries</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-SAP-Industries-&amp;amp;-Experience-iXp-Intern-%28fmd%29-Event-Showcase-Operations-Support-69190/1416897233/" target="_blank" rel="noopener"><p class="title">SAP Industries &amp; Experience iXp Intern (f/m/d) - Event Showcase Operations Support</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Operations-and-Project-Management-SAP-Signavio-69190/1434963833/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Operations and Project Management SAP Signavio</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Strategic-Financial-Planning-M&amp;amp;A-Controlling-10557/1435870633/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Strategic Financial Planning / M&amp;A Controlling</p><div class="meta"><span>Berlin, DE, 10557</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-SAP-iXp-Intern-%28fmd%29-Cloud-native-Application-Development-69190/1428252933/" target="_blank" rel="noopener"><p class="title">SAP iXp Intern (f/m/d) - Cloud-native Application Development</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Support-for-customer-portal-SAP-for-Me-69190/1418297233/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Support for customer portal &quot;SAP for Me&quot;</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Berlin-SAP-iXp-Intern-%28fmd%29-Go-To-Market-Strategy-&amp;amp;-Transformation-and-SAP-Executive-Advisory-Board-10557/1434026633/" target="_blank" rel="noopener"><p class="title">SAP iXp Intern (f/m/d) - Go-To-Market Strategy &amp; Transformation and SAP Executive Advisory Board</p><div class="meta"><span>Berlin, DE, 10557</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Project-Management-&amp;amp;-Creative-Media-Design-69190/1422867833/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Project Management &amp; Creative Media Design</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Administrative-&amp;amp;-Operational-Support-for-SAP-Central-Research-Services-69190/1430103633/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Administrative &amp; Operational Support for SAP Central Research Services</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-SAP-Business-AI-Platform-69190/1425303433/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - SAP Business AI Platform</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Optimization-of-Processes-leveraging-AI-in-the-Business-Transformation-69190/1412094533/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Optimization of Processes leveraging AI in the Business Transformation</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Customer-Enablement-for-SAP-Central-Business-Configuration-69190/1418568833/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Customer Enablement for SAP Central Business Configuration</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-InternThesisWorking-Student-%28fmd%29-Evaluating-and-Improving-LLM-based-SE-Solutions-in-SAP-HANA-69190/1427816733/" target="_blank" rel="noopener"><p class="title">Intern/Thesis/Working Student (f/m/d) - Evaluating and Improving LLM-based SE Solutions in SAP HANA</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Industry-AI-Product-Management-Agribusiness-69190/1434058333/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Industry AI - Product Management Agribusiness</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Social-Responsibility%2C-Inclusion-&amp;amp;-Communities-%28fmd%29-69190/1414717433/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Social Responsibility, Inclusion &amp; Communities (f/m/d)</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/St_-Leon-Rot-SAP-Globalization-iXp-Intern-%28fmd%29-User-Assistance-Developer-68789/1387316733/" target="_blank" rel="noopener"><p class="title">SAP Globalization iXp Intern (f/m/d) - User Assistance Developer</p><div class="meta"><span>St. Leon-Rot, DE, 68789</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Berlin-PhD-Internship-%28fmd%29-AI-Research-Foundation-Models-on-Structured-Data-10557/1270207301/" target="_blank" rel="noopener"><p class="title">PhD Internship (f/m/d) - AI Research - Foundation Models on Structured Data</p><div class="meta"><span>Berlin, DE, 10557</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-SAP-Global-Commercial-Finance-Operations-iXp-Intern-%28fmd%29-Working-Student-69190/1422229733/" target="_blank" rel="noopener"><p class="title">SAP Global Commercial Finance Operations iXp Intern (f/m/d) - Working Student</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Dresden-Working-Student-%28fmd%29-Communications-for-SAP-Labs-Dresden-01067/1425247633/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Communications for SAP Labs Dresden</p><div class="meta"><span>Dresden, DE, 01067</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-SAP-iXp-Intern-Compliance-Learning-69190/1428773533/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - SAP iXp Intern - Compliance Learning</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-SAP-MEE-Strategy-&amp;amp;-Operations-iXp-Intern-%28fmd%29-Strategic-Project-Management-Officer-69190/1411000733/" target="_blank" rel="noopener"><p class="title">SAP MEE Strategy &amp; Operations iXp Intern (f/m/d) - Strategic Project Management Officer</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Customer-Advisory-Consumer-Industries-69190/1436242333/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Customer Advisory - Consumer Industries</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/St_Ingbert-Working-Student-%28fmd%29-SAP-Signavio-Product-Marketing-66386/1406876933/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - SAP Signavio Product Marketing</p><div class="meta"><span>St.Ingbert, DE, 66386</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Record-To-Report-Solutions-Team-Support-69190/1223330601/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Record-To-Report Solutions Team Support</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/St_-Leon-Rot-SAP-iXp-Intern-%28fmd%29-Communication-for-Customer-Engagement-Tools-68789/1382711533/" target="_blank" rel="noopener"><p class="title">SAP iXp Intern (f/m/d) - Communication for Customer Engagement Tools</p><div class="meta"><span>St. Leon-Rot, DE, 68789</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Occupational-Safety-Support-69190/1419654633/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Occupational Safety Support</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-S4HANA-Public-Cloud-Revenue-Recognition-69190/1433232933/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - S4/HANA Public Cloud Revenue Recognition</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Partner-Ecosystem-Development-BTM-10557/1425503933/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Partner Ecosystem Development BTM</p><div class="meta"><span>Berlin, DE, 10557</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/St_Ingbert-Working-Student-%28fmd%29-Retail-Industry-Development-66386/1432487533/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Retail Industry Development</p><div class="meta"><span>St.Ingbert, DE, 66386</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Team-Coordinator-at-SAP-Signavio_Next-10557/1426078633/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Team Coordinator at SAP Signavio.Next</p><div class="meta"><span>Berlin, DE, 10557</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Cloud-Software-SAP-SuccessFactors-68789/1423320233/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Cloud Software SAP SuccessFactors</p><div class="meta"><span>St. Leon-Rot, DE, 68789</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Content%2C-Communication-and-Engagement-68789/1425961633/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Content, Communication and Engagement</p><div class="meta"><span>St. Leon-Rot, DE, 68789</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Reporting-&amp;amp;-Coordination-68789/1425957433/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Reporting &amp; Coordination</p><div class="meta"><span>St. Leon-Rot, DE, 68789</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Customer-Success-Management-SAP-Finance-&amp;amp;-Spend-Management-MEE-69190/1434787933/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Customer Success Management - SAP Finance &amp; Spend Management MEE</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-DH_SAP-iXp-Intern-%28wmd%29-Partner-Driven-Vertrieb-f%C3%BCr-den-Corporate-Bereich-69190/1428606633/" target="_blank" rel="noopener"><p class="title">DH_SAP iXp Intern (w/m/d) - Partner-Driven Vertrieb für den Corporate Bereich</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Customer-Success-Management-SAP-Finance-&amp;amp;-Spend-Management-MEE-69190/1434787733/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Customer Success Management - SAP Finance &amp; Spend Management MEE</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-Intern-%28fmd%29-Autonomous-Suite-Transformation-Office-69190/1434781133/" target="_blank" rel="noopener"><p class="title">Working Student / Intern (f/m/d) - Autonomous Suite Transformation Office</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Chief-of-Staff-Office-Business-Data-Cloud-Fabric-&amp;amp;-Data-69190/1425336933/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Chief of Staff Office - Business Data Cloud Fabric &amp; Data</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Sales-Development-&amp;amp;-Demand-Generation-%28SAP-Customer-Experience%29-10557/1432430633/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Sales Development &amp; Demand Generation (SAP Customer Experience)</p><div class="meta"><span>Berlin, DE, 10557</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Operations-&amp;amp;-Automation-for-SAP-Signavio-Value-Accelerators-10557/1434973333/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Operations &amp; Automation for SAP Signavio Value Accelerators</p><div class="meta"><span>Berlin, DE, 10557</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Strategic-Finance-69190/1430847433/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Strategic Finance</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-SAP-Customer-Experience-Solution-Advisory-Team-69190/1423884533/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - SAP Customer Experience Solution Advisory Team</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Discrete-Manufacturing-Industries-Backoffice-Support-69190/1433991033/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Discrete Manufacturing Industries Backoffice Support</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Sustainability-Controlling-Support-69190/1424336333/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Sustainability Controlling Support</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Continuous-Delivery-Toolset-for-Mobile-Apps-69190/1428760333/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Continuous Delivery Toolset for Mobile Apps</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-CX-Customer-Engagement-&amp;amp;-Webcast-Management-69190/1422337633/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - CX Customer Engagement &amp; Webcast Management</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Potsdam-SAP-HR-Working-Student-%28fmd%29-STAR-program-PotsdamBerlin-14469/1420122833/" target="_blank" rel="noopener"><p class="title">SAP HR Working Student (f/m/d) - STAR-program Potsdam/Berlin</p><div class="meta"><span>Potsdam, DE, 14469</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Airlines-&amp;amp;-Airports-Go-To-Market-Assistant-69190/1425934433/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Airlines &amp; Airports - Go-To-Market Assistant</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-SAP-Customer-Evolution-Germany-69190/1436106933/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - SAP Customer Evolution Germany</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Operations-Team-for-SAP&amp;amp;apos;s-Data-&amp;amp;-Analytics-69190/1428734133/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d): Operations Team for SAP&#x27;s Data &amp; Analytics</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Visual-Communications-Designer-69190/1435167633/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Visual Communications Designer</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Working-student-for-Cloud-native-Application-Development-69190/1435651433/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Working student for Cloud-native Application Development</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Demand-Management-Office-MEE-69190/1405969333/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Demand Management Office MEE</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Compliance-Document-Publication-&amp;amp;-Distribution-69190/1434336133/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Compliance Document Publication &amp; Distribution</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Industry-University-Collaboration-%40-SAP-Labs-Germany-69190/1412308333/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Industry-University Collaboration @ SAP Labs Germany</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Social-Media-&amp;amp;-Community-69190/1430755233/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Social Media &amp; Community</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-UX-Design-69190/1413720533/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - UX Design</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Berlin-Startup-Werkstudent-%28wmd%29-Winning-Startups-for-SAP-10557/1427519233/" target="_blank" rel="noopener"><p class="title">Startup Werkstudent (w/m/d): Winning Startups for SAP</p><div class="meta"><span>Berlin, DE, 10557</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-XR-Design-for-Strategic-Innovation-Projects-10557/1428770433/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - XR Design for Strategic Innovation Projects</p><div class="meta"><span>Berlin, DE, 10557</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Quantum-Machine-Learing-Researcher-69190/1419127333/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Quantum Machine Learing Researcher</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Policy-Management-%2C-Ethics-and-Compliance-69190/1428285133/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Policy Management , Ethics and Compliance</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-User-Experience-Design-for-AI-at-Customer-Experience-&amp;amp;-Solutions-%28CXS%29-68789/1387322933/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - User Experience Design for AI at Customer Experience &amp; Solutions (CXS)</p><div class="meta"><span>St. Leon-Rot, DE, 68789</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Werkstudent-%28wmd%29-Customer-Advisory%2C-Innovation-&amp;amp;-Incubation-Team%2C-Deutschland-69190/1434014933/" target="_blank" rel="noopener"><p class="title">Werkstudent (w/m/d) - Customer Advisory, Innovation &amp; Incubation Team, Deutschland</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Software-Development-for-SAP-Sailing-Analytics-69190/1387969433/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Software Development for SAP Sailing Analytics</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Cloud-Delivery-Architecture-%28CDA%29-Team-69190/1428360433/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Cloud Delivery Architecture (CDA) Team</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Cloud-Delivery-Architecture-%28CDA%29-Team-69190/1428363133/" target="_blank" rel="noopener"><p class="title">Working Student (f/m/d) - Cloud Delivery Architecture (CDA) Team</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Werkstudent-%28fmd%29-Field-Marketing-SAP-Business-Transformation-Management-69190/1427772233/" target="_blank" rel="noopener"><p class="title">Werkstudent (f/m/d) Field Marketing - SAP Business Transformation Management</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Werkstudentin-%28wmd%29-GRF-GER-Infrastructural-Facility-Management-69190/1427501333/" target="_blank" rel="noopener"><p class="title">Werkstudent:in (w/m/d) GRF GER - Infrastructural Facility Management</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Walldorf-Herbstpraktikum-f%C3%BCr-Sch%C3%BClerinnen-%28mwd%29-Standort-Walldorf-27_10-30_10_2026-%28STAR%29-69190/1424636533/" target="_blank" rel="noopener"><p class="title">Herbstpraktikum für Schüler:innen (m/w/d) Standort Walldorf 27.10 - 30.10.2026 (STAR)</p><div class="meta"><span>Walldorf, DE, 69190</span></div></a>
+<a class="job" href="https://jobs.sap.com/job/Dresden-Betriebspraktikum-f%C3%BCr-Sch%C3%BClerinnen-20262027-%28mwd%29-Standort-Dresden-%28STAR%29-01067/1046197201/" target="_blank" rel="noopener"><p class="title">Betriebspraktikum für Schüler:innen 2026/2027 (m/w/d) Standort Dresden (STAR)</p><div class="meta"><span>Dresden, DE, 01067</span></div></a></div>
+<div class="company"><div class="company-head"><h3>Zalando</h3><span class="count mono">1 open</span></div>
+<a class="job" href="https://zalando.wd3.myworkdayjobs.com/ZalandoSiteWD/job/Berlin/Partner-Onboarding-Intern--all-genders----ZEOS_2725579-1" target="_blank" rel="noopener"><p class="title">Partner Onboarding Intern (all genders) - ZEOS</p><div class="meta"><span>Berlin</span></div></a></div>
+    </section>
+
+    <aside>
+      <h2>Source health</h2>
+      <ul class="sources">
+        <li><span class="dot ok"></span>Amazon<span class="n mono">4 matches</span></li>
+<li><span class="dot ok"></span>Bosch<span class="n mono">309 matches</span></li>
+<li><span class="dot ok"></span>Celonis<span class="n mono">4 matches</span></li>
+<li><span class="dot ok"></span>Cloudflare<span class="n mono">0 matches</span></li>
+<li><span class="dot ok"></span>Datadog<span class="n mono">0 matches</span></li>
+<li><span class="dot ok"></span>HelloFresh<span class="n mono">3 matches</span></li>
+<li><span class="dot ok"></span>Helsing<span class="n mono">1 match</span></li>
+<li><span class="dot ok"></span>Intel<span class="n mono">0 matches</span></li>
+<li><span class="dot ok"></span>JetBrains<span class="n mono">0 matches</span></li>
+<li><span class="dot ok"></span>N26<span class="n mono">0 matches</span></li>
+<li><span class="dot ok"></span>Nvidia<span class="n mono">0 matches</span></li>
+<li><span class="dot ok"></span>Palantir<span class="n mono">0 matches</span></li>
+<li><span class="dot ok"></span>SAP<span class="n mono">76 matches</span></li>
+<li><span class="dot ok"></span>Salesforce<span class="n mono">0 matches</span></li>
+<li><span class="dot ok"></span>Spotify<span class="n mono">0 matches</span></li>
+<li><span class="dot ok"></span>Stripe<span class="n mono">0 matches</span></li>
+<li><span class="dot ok"></span>Zalando<span class="n mono">1 match</span></li>
+      </ul>
+
+      <h2>Watched pages</h2>
+      <div class="manual-list">
+        <a class="manual-link" data-key="AMD" href="https://careers.amd.com/careers-home/jobs?country=Germany&amp;tags2=Intern" target="_blank" rel="noopener">AMD<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="Adobe" href="https://careers.adobe.com/us/en/search-results?keywords=intern&amp;location=Germany" target="_blank" rel="noopener">Adobe<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="Aleph Alpha" href="https://alephalpha.jobs.personio.de/" target="_blank" rel="noopener">Aleph Alpha<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="Apple" href="https://jobs.apple.com/en-us/search?search=intern&amp;location=germany-DEU" target="_blank" rel="noopener">Apple<span class="signal-count mono">10 mentions</span><span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="BMW Group" href="https://www.bmwgroup.jobs/de/en/jobfinder.html?fq=jobLevel:(%22Internship%22%20OR%20%22Student%22)" target="_blank" rel="noopener">BMW Group<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="CARIAD (VW Software)" href="https://cariad.technology/de/en/career/jobs.html" target="_blank" rel="noopener">CARIAD (VW Software)<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="Cisco" href="https://jobs.cisco.com/jobs/SearchJobs/intern?locationsstring=Germany" target="_blank" rel="noopener">Cisco<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="Continental" href="https://jobs.continental.com/en/search-jobs/Germany/" target="_blank" rel="noopener">Continental<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="DeepL" href="https://jobs.deepl.com/" target="_blank" rel="noopener">DeepL<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="Deutsche Telekom" href="https://careers.telekom.com/en/jobs?query=intern" target="_blank" rel="noopener">Deutsche Telekom<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="Google" href="https://www.google.com/about/careers/applications/jobs/results?target_level=INTERN&amp;location=Germany" target="_blank" rel="noopener">Google<span class="signal-count mono">3 mentions</span><span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="IBM" href="https://www.ibm.com/careers/search?field_keyword_18[0]=Internship&amp;field_keyword_08[0]=Germany" target="_blank" rel="noopener">IBM<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="Infineon" href="https://www.infineon.com/cms/en/careers/working-at-infineon/students/" target="_blank" rel="noopener">Infineon<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="JetBrains Internship Program" href="https://internship.jetbrains.com/" target="_blank" rel="noopener">JetBrains Internship Program<span class="signal-count mono">8 mentions</span><span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="Mercedes-Benz Tech Innovation" href="https://www.mercedes-benz-techinnovation.com/en/careers/vacancies/" target="_blank" rel="noopener">Mercedes-Benz Tech Innovation<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="Meta" href="https://www.metacareers.com/jobs?is_leadership=false&amp;offices[0]=Germany" target="_blank" rel="noopener">Meta<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="Microsoft" href="https://jobs.careers.microsoft.com/global/en/search?q=intern&amp;lc=Germany" target="_blank" rel="noopener">Microsoft<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="Oracle" href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/jobs?keyword=intern&amp;location=Germany" target="_blank" rel="noopener">Oracle<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="Porsche Digital" href="https://jobs.porsche.com/index.php?ac=search_result&amp;search_criterion_channel%5B%5D=12" target="_blank" rel="noopener">Porsche Digital<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="Qualcomm" href="https://careers.qualcomm.com/careers?location=Germany" target="_blank" rel="noopener">Qualcomm<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="Siemens" href="https://jobs.siemens.com/careers?query=intern&amp;location=Germany" target="_blank" rel="noopener">Siemens<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="Tesla" href="https://www.tesla.com/careers/search/?type=2&amp;site=DE" target="_blank" rel="noopener">Tesla<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+<a class="manual-link" data-key="TikTok / ByteDance" href="https://lifeattiktok.com/search?location_code_list=1108443&amp;recruitment_id_list=202" target="_blank" rel="noopener">TikTok / ByteDance<span class="visited mono"></span><span class="arrow">check &#8599;</span></a>
+      </div>
+      <p class="side-note">No usable job API here, so each page is monitored for
+      changes: new internship-related text triggers an email alert. Pages that
+      render only via JavaScript can't be watched &mdash; click through
+      occasionally. Links remember when you last visited them (on this device).</p>
+    </aside>
+  </div>
+
+  <script>
+  (function () {
+    var links = document.querySelectorAll(".manual-link[data-key]");
+    var DAY = 86400000;
+    links.forEach(function (a) {
+      var key = "visited:" + a.dataset.key;
+      var el = a.querySelector(".visited");
+      var ts = localStorage.getItem(key);
+      if (ts && el) {
+        var days = Math.floor((Date.now() - Number(ts)) / DAY);
+        el.textContent = days === 0 ? "seen today" : "seen " + days + "d ago";
+      }
+      a.addEventListener("click", function () {
+        localStorage.setItem(key, String(Date.now()));
+        if (el) el.textContent = "seen today";
+      });
+    });
+  })();
+  </script>
+
+  <footer>
+    Generated by the internship finder &middot; postings filtered for
+    internship / working-student keywords (EN + DE) and German locations &middot;
+    LinkedIn intentionally excluded (ToS).
+  </footer>
+</div>
+
+</body>
+</html>

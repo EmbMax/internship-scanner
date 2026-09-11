@@ -1,0 +1,38 @@
+name: Check Germany internships
+
+on:
+  schedule:
+    # Every hour, 06:00-22:00 UTC (roughly 07:00-23:00 CET / 08:00-00:00 CEST).
+    # Tighten this (e.g. "*/30 6-22 * * *" for every 30 min) once you've confirmed
+    # the run works - just be reasonable about load on the sites you're polling.
+    - cron: "0 6-22 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - run: python main.py
+        env:
+          EMAIL_ADDRESS: ${{ secrets.EMAIL_ADDRESS }}
+          EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+
+      - name: Save updated state
+        run: |
+          git config user.name "internship-finder-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/seen_jobs.json overview.md dashboard.html
+          git diff --cached --quiet || git commit -m "Update internship listings [skip ci]"
+          git push

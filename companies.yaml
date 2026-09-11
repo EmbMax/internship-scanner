@@ -1,0 +1,309 @@
+# Configuration for the internship finder.
+#
+# platform types:
+#   amazon      - Amazon's public jobs.json search API. Confirmed working live (Sep 2026).
+#   greenhouse  - Greenhouse job boards. Confirmed working live. Works for ANY company
+#                 on Greenhouse - just find their board_token (see README).
+#   lever       - Lever job boards. Officially documented public API. Works for ANY
+#                 company on Lever - just find their company slug (see README).
+#   workday     - Workday-hosted career sites. Confirmed working live for Zalando; the
+#                 same adapter drives Salesforce and Nvidia below. Works for ANY
+#                 Workday tenant - just find tenant/wd_host/site (see README).
+#   successfactors - SuccessFactors career sites (server-rendered HTML, parsed
+#                 directly). Confirmed working live for SAP.
+#   smartrecruiters - SmartRecruiters documented public API. Confirmed working
+#                 live for Bosch (BoschGroup).
+#   watch       - No usable job API: the page itself is fetched each run and
+#                 internship-related text is diffed between runs; new text
+#                 triggers an alert linking to the page. Soft-fails (JS-only or
+#                 bot-blocked pages simply never alert - the link still appears
+#                 on the dashboard). skip_location_filter is set because these
+#                 URLs are already Germany-filtered searches.
+#   manual      - Link-only, never fetched. Currently unused (watch replaced it).
+#
+# apple/microsoft adapters exist in adapters.py but are NOT wired to any company below:
+# both were tried live and failed (Apple's reverse-engineered endpoint now 404s, and
+# Microsoft's gcsservices.careers.microsoft.com hostname presents the wrong TLS cert -
+# the domain looks stale). Both employers run as "watch" entries instead - and Apple's
+# search page turns out to be server-rendered, so the watcher extracts its real job
+# titles anyway. See README's "Adapter status" section before resurrecting either.
+
+companies:
+  - name: Amazon
+    platform: amazon
+    params:
+      country_code: DEU
+
+  - name: Celonis
+    platform: greenhouse
+    params:
+      board_token: celonis
+
+  - name: JetBrains
+    platform: greenhouse
+    params:
+      board_token: jetbrains
+
+  - name: Helsing
+    platform: greenhouse
+    params:
+      board_token: helsing
+
+  - name: N26
+    platform: greenhouse
+    params:
+      board_token: n26
+
+  - name: HelloFresh
+    platform: greenhouse
+    params:
+      board_token: hellofresh
+
+  - name: Stripe
+    platform: greenhouse
+    params:
+      board_token: stripe
+
+  - name: Datadog
+    platform: greenhouse
+    params:
+      board_token: datadog
+
+  - name: Cloudflare
+    platform: greenhouse
+    params:
+      board_token: cloudflare
+
+  - name: Palantir
+    platform: lever
+    params:
+      company: palantir
+
+  - name: Spotify
+    platform: lever
+    params:
+      company: spotify
+
+  - name: Intel
+    platform: workday
+    params:
+      tenant: intel
+      wd_host: wd1
+      site: External
+
+  - name: Zalando
+    platform: workday
+    params:
+      tenant: zalando
+      wd_host: wd3
+      site: ZalandoSiteWD
+
+  - name: Salesforce
+    platform: workday
+    params:
+      tenant: salesforce
+      wd_host: wd12
+      site: External_Career_Site
+
+  - name: Nvidia
+    platform: workday
+    params:
+      tenant: nvidia
+      wd_host: wd5
+      site: NVIDIAExternalCareerSite
+
+  # --- Needs a manual look: no confirmed public API as of Sep 2026 ---
+  # (Apple and Microsoft were tried live and moved here after their reverse-engineered
+  # endpoints failed against the real service - see README "Adapter status" section.)
+  - name: Google
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://www.google.com/about/careers/applications/jobs/results?target_level=INTERN&location=Germany"
+
+  - name: Apple
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU"
+
+  - name: Microsoft
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://jobs.careers.microsoft.com/global/en/search?q=intern&lc=Germany"
+
+  # SuccessFactors career sites render server-side HTML - parsed directly.
+  # SAP's iXp internship program (Walldorf/Berlin/Munich) all flows through here.
+  - name: SAP
+    platform: successfactors
+    skip_location_filter: true   # search URL is already Germany-scoped
+    params:
+      base_url: "https://jobs.sap.com"
+      search_paths:
+        - "/search/?q=intern&locationsearch=Germany"
+        - "/search/?q=werkstudent&locationsearch=Germany"
+        - "/search/?q=praktikum&locationsearch=Germany"
+
+  - name: Siemens
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://jobs.siemens.com/careers?query=intern&location=Germany"
+
+  # SmartRecruiters' documented public API - 700+ German postings.
+  - name: Bosch
+    platform: smartrecruiters
+    params:
+      company: BoschGroup
+      country: de
+
+  - name: Infineon
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://www.infineon.com/cms/en/careers/working-at-infineon/students/"
+
+  - name: Deutsche Telekom
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://careers.telekom.com/en/jobs?query=intern"
+
+  - name: Cisco
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://jobs.cisco.com/jobs/SearchJobs/intern?locationsstring=Germany"
+
+  - name: Adobe
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://careers.adobe.com/us/en/search-results?keywords=intern&location=Germany"
+
+  - name: IBM
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://www.ibm.com/careers/search?field_keyword_18[0]=Internship&field_keyword_08[0]=Germany"
+
+  - name: Oracle
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/jobs?keyword=intern&location=Germany"
+
+  - name: Meta
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://www.metacareers.com/jobs?is_leadership=false&offices[0]=Germany"
+
+  # JetBrains is ALSO tracked automatically via Greenhouse above; this extra entry
+  # covers their seasonal internship program, which has its own site and may be
+  # announced there before any posting lands on the Greenhouse board.
+  - name: JetBrains Internship Program
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://internship.jetbrains.com/"
+
+  - name: BMW Group
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://www.bmwgroup.jobs/de/en/jobfinder.html?fq=jobLevel:(%22Internship%22%20OR%20%22Student%22)"
+
+  - name: Mercedes-Benz Tech Innovation
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://www.mercedes-benz-techinnovation.com/en/careers/vacancies/"
+
+  - name: CARIAD (VW Software)
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://cariad.technology/de/en/career/jobs.html"
+
+  - name: Porsche Digital
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://jobs.porsche.com/index.php?ac=search_result&search_criterion_channel%5B%5D=12"
+
+  - name: Continental
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://jobs.continental.com/en/search-jobs/Germany/"
+
+  - name: DeepL
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://jobs.deepl.com/"
+
+  - name: Aleph Alpha
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://alephalpha.jobs.personio.de/"
+
+  - name: Tesla
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://www.tesla.com/careers/search/?type=2&site=DE"
+
+  - name: TikTok / ByteDance
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://lifeattiktok.com/search?location_code_list=1108443&recruitment_id_list=202"
+
+  - name: AMD
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://careers.amd.com/careers-home/jobs?country=Germany&tags2=Intern"
+
+  - name: Qualcomm
+    platform: watch
+    skip_location_filter: true
+    params:
+      url: "https://careers.qualcomm.com/careers?location=Germany"
+
+# Case-insensitive regexes matched against job titles. Plain words behave as
+# substring matches. "intern" is anchored with word boundaries so it matches
+# "Intern" / "Internship(s)" but NOT "Internal" or "International".
+keywords:
+  - '\bintern(ship)?s?\b'
+  - praktik        # Praktikum, Praktikant(in), Pflichtpraktikum
+  - werkstudent
+  - working student
+  - '\bthesis\b'   # anchored: avoids "synthesis"
+  - abschlussarbeit
+
+germany_locations:
+  - germany
+  - ", de,"       # SuccessFactors format: "Walldorf, DE, 69190"
+  - deutschland
+  - berlin
+  - munich
+  - münchen
+  - frankfurt
+  - hamburg
+  - walldorf
+  - stuttgart
+  - cologne
+  - köln
+  - düsseldorf
+  - dresden
+  - leipzig
+  - karlsruhe
+  - heidelberg
+  - bonn
+  - erlangen
+  - garching

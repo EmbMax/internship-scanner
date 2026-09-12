@@ -1,6 +1,6 @@
 # Germany internship overview
 
-_Last updated: 2026-09-11 23:58 UTC_
+_Last updated: 2026-09-12 10:21 UTC_
 
 ## Automated matches (398)
 
@@ -372,13 +372,13 @@ _Last updated: 2026-09-11 23:58 UTC_
 - [Working Student (f/m/d) - Partner Ecosystem Development BTM](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Partner-Ecosystem-Development-BTM-10557/1425503933/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - Retail Industry Development](https://jobs.sap.com/job/St_Ingbert-Working-Student-%28fmd%29-Retail-Industry-Development-66386/1432487533/) — St.Ingbert, DE, 66386
 - [Working Student (f/m/d) - Team Coordinator at SAP Signavio.Next](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Team-Coordinator-at-SAP-Signavio_Next-10557/1426078633/) — Berlin, DE, 10557
-- [Working Student (f/m/d) - Cloud Software SAP SuccessFactors](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Cloud-Software-SAP-SuccessFactors-68789/1423320233/) — St. Leon-Rot, DE, 68789
-- [Working Student (f/m/d) - Content, Communication and Engagement](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Content%2C-Communication-and-Engagement-68789/1425961633/) — St. Leon-Rot, DE, 68789
-- [Working Student (f/m/d) - Reporting & Coordination](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Reporting-&amp;-Coordination-68789/1425957433/) — St. Leon-Rot, DE, 68789
 - [Working Student (f/m/d) - Customer Success Management - SAP Finance & Spend Management MEE](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Customer-Success-Management-SAP-Finance-&amp;-Spend-Management-MEE-69190/1434787933/) — Walldorf, DE, 69190
 - [DH_SAP iXp Intern (w/m/d) - Partner-Driven Vertrieb für den Corporate Bereich](https://jobs.sap.com/job/Walldorf-DH_SAP-iXp-Intern-%28wmd%29-Partner-Driven-Vertrieb-f%C3%BCr-den-Corporate-Bereich-69190/1428606633/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Customer Success Management - SAP Finance & Spend Management MEE](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Customer-Success-Management-SAP-Finance-&amp;-Spend-Management-MEE-69190/1434787733/) — Walldorf, DE, 69190
 - [Working Student / Intern (f/m/d) - Autonomous Suite Transformation Office](https://jobs.sap.com/job/Walldorf-Working-Student-Intern-%28fmd%29-Autonomous-Suite-Transformation-Office-69190/1434781133/) — Walldorf, DE, 69190
+- [Working Student (f/m/d) - Cloud Software SAP SuccessFactors](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Cloud-Software-SAP-SuccessFactors-68789/1423320233/) — St. Leon-Rot, DE, 68789
+- [Working Student (f/m/d) - Content, Communication and Engagement](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Content%2C-Communication-and-Engagement-68789/1425961633/) — St. Leon-Rot, DE, 68789
+- [Working Student (f/m/d) - Reporting & Coordination](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Reporting-&amp;-Coordination-68789/1425957433/) — St. Leon-Rot, DE, 68789
 - [Working Student (f/m/d) - Chief of Staff Office - Business Data Cloud Fabric & Data](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Chief-of-Staff-Office-Business-Data-Cloud-Fabric-&amp;-Data-69190/1425336933/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Sales Development & Demand Generation (SAP Customer Experience)](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Sales-Development-&amp;-Demand-Generation-%28SAP-Customer-Experience%29-10557/1432430633/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - Operations & Automation for SAP Signavio Value Accelerators](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Operations-&amp;-Automation-for-SAP-Signavio-Value-Accelerators-10557/1434973333/) — Berlin, DE, 10557

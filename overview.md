@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-09-14 12:13 UTC_
+_Last updated: 2026-09-14 18:27 UTC_
 
-## Automated matches (391)
+## Automated matches (389)
 
 ### Amazon
 - [Public Policy Manager Intern - Q3 2027, EU Public Policy team ](https://www.amazon.jobs/en/jobs/10533938/public-policy-manager-intern-q3-2027-eu-public-policy-team) — Berlin, Berlin, DEU
@@ -11,6 +11,10 @@ _Last updated: 2026-09-14 12:13 UTC_
 - [Working Student — Knowledge Management & AI Content Operations (Arabic)](https://www.amazon.jobs/en/jobs/10535932/working-student-knowledge-management-ai-content-operations-arabic) — Berlin, Berlin, DEU
 
 ### Bosch
+- [Master Thesis Evaluation of Hardware-Accelerated MACsec for Secure gPTP in Automotive TSN Networks](https://jobs.smartrecruiters.com/BoschGroup/744000149348659) — Schwieberdingen, Germany
+- [Werkstudent im Bereich Materialfeldeinkauf (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000149341954) — Lohr am Main, Germany
+- [Praktikum Logistik und Supply Chain Design](https://jobs.smartrecruiters.com/BoschGroup/744000149343389) — Stuttgart, Germany
+- [Pflichtpraktikum im Bereich Softwareentwicklung (Full-Stack)](https://jobs.smartrecruiters.com/BoschGroup/744000149337115) — Stuttgart, Germany
 - [Praktikum Logistics Warehouse Management](https://jobs.smartrecruiters.com/BoschGroup/744000149315349) — Kusterdingen, Germany
 - [Praktikum im B2B-Kundenmarketing](https://jobs.smartrecruiters.com/BoschGroup/744000149303939) — Karlsruhe, Germany
 - [Werkstudent Digitale Lernumgebung für Produkt- und Sales-Trainings (w/m/div.) ](https://jobs.smartrecruiters.com/BoschGroup/744000149277290) — Karlsruhe, Germany
@@ -32,12 +36,10 @@ _Last updated: 2026-09-14 12:13 UTC_
 - [Pflichtpraktikum in der Aus- und Weiterbildung](https://jobs.smartrecruiters.com/BoschGroup/744000148742810) — Salzgitter, Germany
 - [Internship 3D Scene Editing and Generation](https://jobs.smartrecruiters.com/BoschGroup/744000148728704) — Hildesheim, Germany
 - [Werkstudententätigkeit in der technischen Funktionsabteilung (m/w/d) Teilzeit 10 Stunden/Woche](https://jobs.smartrecruiters.com/BoschGroup/744000148701789) — Kalefeld, Germany
-- [Praktikum im Bereich Context Engineering für KI-Coding-Assistenten (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000148682489) — München, Germany
 - [Pflichtpraktikum Data Engineering & Data Analytics im Akustik-Testing](https://jobs.smartrecruiters.com/BoschGroup/744000148680064) — Bühlertal, Germany
 - [Internship in Software Testing - Bosch eBike Systems](https://jobs.smartrecruiters.com/BoschGroup/744000148678479) — Reutlingen, Germany
 - [Praktikum Controlling, Projektmanagement & SAP S/4 HANA](https://jobs.smartrecruiters.com/BoschGroup/744000148672629) — Lohr am Main, Germany
 - [Pflichtpraktikum im Bereich Fertigungsplanung Stanztechnik](https://jobs.smartrecruiters.com/BoschGroup/744000148503779) — Waiblingen, Germany
-- [Internship in Context Engineering for AI Coding Assistants](https://jobs.smartrecruiters.com/BoschGroup/744000148477499) — München, Germany
 - [Werkstudent für Health, Safety and Environment (w/m/div.) ](https://jobs.smartrecruiters.com/BoschGroup/744000148476049) — Plochingen, Germany
 - [Werkstudent im Bereich Sales, Prozesse und Innovationen (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000148471120) — Lohr am Main, Germany
 - [Pflichtpraktikum in der Fertigungslogistik](https://jobs.smartrecruiters.com/BoschGroup/744000148459499) — Salzgitter, Germany
@@ -162,8 +164,6 @@ _Last updated: 2026-09-14 12:13 UTC_
 - [Pflichtpraktikum in der Personalabteilung (m/w/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000143034605) — Waiblingen, Germany
 - [Working Student 3D Animation of Sensors Technical Content (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000143030949) — Kusterdingen, Germany
 - [Pflichtpraktikum im Bereich Human Resources](https://jobs.smartrecruiters.com/BoschGroup/744000142843355) — Schweinfurt, Germany
-- [Mandatory Internship Global Communication and Brand - Bosch Global Real Estate](https://jobs.smartrecruiters.com/BoschGroup/744000142840459) — Gerlingen, Germany
-- [Praktikum Globale Kommunikation und Marke – Bosch Global Real Estate (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000142838579) — Gerlingen, Germany
 - [Praktikum in HR, Social Media und digitales Lernen](https://jobs.smartrecruiters.com/BoschGroup/744000142809305) — Lohr am Main, Germany
 - [Praktikum in der Kundenauftragsabwicklung und Programmplanung](https://jobs.smartrecruiters.com/BoschGroup/744000142792529) — Haßfurt, Germany
 - [Praktikum im Bereich KI & Digital Transformation im Projektmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000142789009) — Lohr am Main, Germany
@@ -181,7 +181,6 @@ _Last updated: 2026-09-14 12:13 UTC_
 - [Pflichtpraktikum im Bereich neuartiger By-Wire-Lenksysteme](https://jobs.smartrecruiters.com/BoschGroup/744000141843119) — Renningen, Germany
 - [Praktikum - Ingenieurwissenschaften im Bereich H2-Erzeugnisse](https://jobs.smartrecruiters.com/BoschGroup/744000141752813) — Bamberg, Germany
 - [Praktikum im Bereich Einkauf - Elektronik](https://jobs.smartrecruiters.com/BoschGroup/744000141698999) — Wernau (Neckar), Germany
-- [Pflichtpraktikum im Bereich Softwareentwicklung (Full-Stack)](https://jobs.smartrecruiters.com/BoschGroup/744000141682414) — Stuttgart, Germany
 - [Praktikum im Bereich Data Science in der Fertigung (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000141677630) — Reutlingen, Germany
 - [Internship Data Science in Manufacturing](https://jobs.smartrecruiters.com/BoschGroup/744000141677619) — Reutlingen, Germany
 - [Praktikum New Business und Prozessmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000141665619) — Murrhardt, Germany
@@ -208,7 +207,6 @@ _Last updated: 2026-09-14 12:13 UTC_
 - [Praktikum im Bereich HR – Training & Digital Learning](https://jobs.smartrecruiters.com/BoschGroup/744000139301305) — Stuttgart, Germany
 - [Werkstudent im Bereich Inspektion (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000139224709) — Dresden, Germany
 - [Pflichtpraktikum im Bereich KI-Portfolio & Wissensmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000139206679) — Stuttgart, Germany
-- [Praktikum in User Experience](https://jobs.smartrecruiters.com/BoschGroup/744000139064419) — Bietigheim-Bissingen, Germany
 - [Abschlussarbeit Belastungseinheit für die Arbeitshydraulik am Rollenprüfstand](https://jobs.smartrecruiters.com/BoschGroup/744000138850939) — Elchingen, Germany
 - [Pflichtpraktikum im Key Account Management ](https://jobs.smartrecruiters.com/BoschGroup/744000138809069) — Hamburg, Germany
 - [Abschlussarbeit Untersuchung zu Theorie und Anwendungsgrenzen von Näherungsverfahren zur Simulation der Schallabstrahlung](https://jobs.smartrecruiters.com/BoschGroup/744000138627839) — Renningen, Germany
@@ -367,13 +365,13 @@ _Last updated: 2026-09-14 12:13 UTC_
 - [Working Student (f/m/d) - Partner Ecosystem Development BTM](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Partner-Ecosystem-Development-BTM-10557/1425503933/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - Retail Industry Development](https://jobs.sap.com/job/St_Ingbert-Working-Student-%28fmd%29-Retail-Industry-Development-66386/1432487533/) — St.Ingbert, DE, 66386
 - [Working Student (f/m/d) - Team Coordinator at SAP Signavio.Next](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Team-Coordinator-at-SAP-Signavio_Next-10557/1426078633/) — Berlin, DE, 10557
-- [Working Student (f/m/d) - Cloud Software SAP SuccessFactors](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Cloud-Software-SAP-SuccessFactors-68789/1423320233/) — St. Leon-Rot, DE, 68789
-- [Working Student (f/m/d) - Content, Communication and Engagement](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Content%2C-Communication-and-Engagement-68789/1425961633/) — St. Leon-Rot, DE, 68789
-- [Working Student (f/m/d) - Reporting & Coordination](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Reporting-&amp;-Coordination-68789/1425957433/) — St. Leon-Rot, DE, 68789
 - [Working Student (f/m/d) - Customer Success Management - SAP Finance & Spend Management MEE](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Customer-Success-Management-SAP-Finance-&amp;-Spend-Management-MEE-69190/1434787933/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Customer Success Management - SAP Finance & Spend Management MEE](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Customer-Success-Management-SAP-Finance-&amp;-Spend-Management-MEE-69190/1434787733/) — Walldorf, DE, 69190
 - [Working Student / Intern (f/m/d) - Autonomous Suite Transformation Office](https://jobs.sap.com/job/Walldorf-Working-Student-Intern-%28fmd%29-Autonomous-Suite-Transformation-Office-69190/1434781133/) — Walldorf, DE, 69190
 - [DH_SAP iXp Intern (w/m/d) - Partner-Driven Vertrieb für den Corporate Bereich](https://jobs.sap.com/job/Walldorf-DH_SAP-iXp-Intern-%28wmd%29-Partner-Driven-Vertrieb-f%C3%BCr-den-Corporate-Bereich-69190/1428606633/) — Walldorf, DE, 69190
+- [Working Student (f/m/d) - Cloud Software SAP SuccessFactors](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Cloud-Software-SAP-SuccessFactors-68789/1423320233/) — St. Leon-Rot, DE, 68789
+- [Working Student (f/m/d) - Content, Communication and Engagement](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Content%2C-Communication-and-Engagement-68789/1425961633/) — St. Leon-Rot, DE, 68789
+- [Working Student (f/m/d) - Reporting & Coordination](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Reporting-&amp;-Coordination-68789/1425957433/) — St. Leon-Rot, DE, 68789
 - [Working Student (f/m/d) - Chief of Staff Office - Business Data Cloud Fabric & Data](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Chief-of-Staff-Office-Business-Data-Cloud-Fabric-&amp;-Data-69190/1425336933/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Sales Development & Demand Generation (SAP Customer Experience)](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Sales-Development-&amp;-Demand-Generation-%28SAP-Customer-Experience%29-10557/1432430633/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - Global Car Fleet & Mobility](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Global-Car-Fleet-&amp;-Mobility-69190/1436563233/) — Walldorf, DE, 69190

@@ -1,6 +1,6 @@
 # Germany internship overview
 
-_Last updated: 2026-09-15 16:35 UTC_
+_Last updated: 2026-09-15 20:05 UTC_
 
 ## Automated matches (384)
 
@@ -338,8 +338,8 @@ _Last updated: 2026-09-15 16:35 UTC_
 - [Working Student (f/m/d) - Support for customer portal "SAP for Me"](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Support-for-customer-portal-SAP-for-Me-69190/1418297233/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Administrative & Operational Support for SAP Central Research Services](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Administrative-&amp;-Operational-Support-for-SAP-Central-Research-Services-69190/1430103633/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Project Management & Creative Media Design](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Project-Management-&amp;-Creative-Media-Design-69190/1422867833/) — Walldorf, DE, 69190
-- [PhD Internship (f/m/d) - AI Research - Foundation Models on Structured Data](https://jobs.sap.com/job/Berlin-PhD-Internship-%28fmd%29-AI-Research-Foundation-Models-on-Structured-Data-10557/1270207301/) — Berlin, DE, 10557
 - [SAP iXp Intern (f/m/d) - Go-To-Market Strategy & Transformation and SAP Executive Advisory Board](https://jobs.sap.com/job/Berlin-SAP-iXp-Intern-%28fmd%29-Go-To-Market-Strategy-&amp;-Transformation-and-SAP-Executive-Advisory-Board-10557/1434026633/) — Berlin, DE, 10557
+- [PhD Internship (f/m/d) - AI Research - Foundation Models on Structured Data](https://jobs.sap.com/job/Berlin-PhD-Internship-%28fmd%29-AI-Research-Foundation-Models-on-Structured-Data-10557/1270207301/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - SAP iXp Intern - Compliance Learning](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-SAP-iXp-Intern-Compliance-Learning-69190/1428773533/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - SAP Business AI Platform](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-SAP-Business-AI-Platform-69190/1425303433/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Optimization of Processes leveraging AI in the Business Transformation](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Optimization-of-Processes-leveraging-AI-in-the-Business-Transformation-69190/1412094533/) — Walldorf, DE, 69190

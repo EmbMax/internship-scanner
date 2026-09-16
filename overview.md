@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-09-16 16:27 UTC_
+_Last updated: 2026-09-16 19:54 UTC_
 
-## Automated matches (385)
+## Automated matches (386)
 
 ### Amazon
 - [Business Developer Intern - 2027 - 6 months](https://www.amazon.jobs/en/jobs/10544726/business-developer-intern-2027-6-months) — Munich, Bavaria, DEU
@@ -326,7 +326,12 @@ _Last updated: 2026-09-16 16:27 UTC_
 ### Helsing
 - [AI Research Intern (PhD) – 3D Computer Vision](https://helsing.ai/jobs/4941957101?gh_jid=4941957101) — Barcelona; Berlin; London; Munich; Paris
 
+### Nvidia
+- [Software Engineering Intern — Replay Tooling and Test Automation - Autonomous Driving](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern---Replay-Tooling---Test-Automation--Autonomous-Driving_JR2022086) — Germany, Munich
+
 ### SAP
+- [Working Student (f/m/d) - IT Portfolio](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-IT-Portfolio-69190/1435713633/) — Walldorf, DE, 69190
+- [Working Student (f/m/d) - IT Portfolio](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-IT-Portfolio-69190/1435712633/) — Walldorf, DE, 69190
 - [SAP Global Delivery Hub MEE SCM SAP Transportation Management Intern (f/m/d) limited up to 6 months](https://jobs.sap.com/job/St_-Leon-Rot-SAP-Global-Delivery-Hub-MEE-SCM-SAP-Transportation-Management-Intern-%28fmd%29-limited-up-to-6-months-68789/1437153333/) — St. Leon-Rot, DE, 68789
 - [SAP iXp Intern (f/m/d) limited up to 6 months - Planner Experience Center Walldorf](https://jobs.sap.com/job/Walldorf-SAP-iXp-Intern-%28fmd%29-limited-up-to-6-months-Planner-Experience-Center-Walldorf-69190/1426604733/) — Walldorf, DE, 69190
 - [SAP Industries & Experience iXp Intern (f/m/d) - Event Showcase Operations Support](https://jobs.sap.com/job/Walldorf-SAP-Industries-&amp;-Experience-iXp-Intern-%28fmd%29-Event-Showcase-Operations-Support-69190/1416897233/) — Walldorf, DE, 69190
@@ -334,8 +339,6 @@ _Last updated: 2026-09-16 16:27 UTC_
 - [Working Student (f/m/d) - Operations & Process Support for Global Customer Delivery](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Operations-&amp;-Process-Support-for-Global-Customer-Delivery-68789/1424680533/) — St. Leon-Rot, DE, 68789
 - [Working Student (f/m/d) - Support for customer portal "SAP for Me"](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Support-for-customer-portal-SAP-for-Me-69190/1418297233/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Public Sector Industry Team](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Public-Sector-Industry-Team-10557/1425246933/) — Berlin, DE, 10557
-- [Working Student (f/m/d) - IT Portfolio](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-IT-Portfolio-69190/1435712633/) — Walldorf, DE, 69190
-- [Working Student (f/m/d) - IT Portfolio](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-IT-Portfolio-69190/1435713633/) — Walldorf, DE, 69190
 - [SAP iXp Intern (f/m/d) - Office of the Head of Product & Engineering  of Consumer Industries](https://jobs.sap.com/job/Walldorf-SAP-iXp-Intern-%28fmd%29-Office-of-the-Head-of-Product-&amp;-Engineering-of-Consumer-Industries-69190/1430340233/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Operations and Project Management SAP Signavio](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Operations-and-Project-Management-SAP-Signavio-69190/1434963833/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Policy-as-Code Consultant in Hyperspace](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Policy-as-Code-Consultant-in-Hyperspace-69190/1437280833/) — Walldorf, DE, 69190

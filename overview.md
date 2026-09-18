@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-09-18 21:31 UTC_
+_Last updated: 2026-09-18 23:59 UTC_
 
-## Automated matches (387)
+## Automated matches (386)
 
 ### Amazon
 - [Operations Human Resources Partner Intern (6 Months) - 2027](https://www.amazon.jobs/en/jobs/10553670/operations-human-resources-partner-intern-6-months-2027) — Leipzig, Saxony, DEU
@@ -403,9 +403,6 @@ _Last updated: 2026-09-18 21:31 UTC_
 - [Werkstudent (w/m/d) - im Neukunden-Vertrieb für den Mittelstand](https://jobs.sap.com/job/Walldorf-Werkstudent-%28wmd%29-im-Neukunden-Vertrieb-f%C3%BCr-den-Mittelstand-69190/1438422833/) — Walldorf, DE, 69190
 - [Herbstpraktikum für Schüler:innen (m/w/d) Standort Walldorf 27.10 - 30.10.2026 (STAR)](https://jobs.sap.com/job/Walldorf-Herbstpraktikum-f%C3%BCr-Sch%C3%BClerinnen-%28mwd%29-Standort-Walldorf-27_10-30_10_2026-%28STAR%29-69190/1424636533/) — Walldorf, DE, 69190
 - [Betriebspraktikum für Schüler:innen 2026/2027 (m/w/d) Standort Dresden (STAR)](https://jobs.sap.com/job/Dresden-Betriebspraktikum-f%C3%BCr-Sch%C3%BClerinnen-20262027-%28mwd%29-Standort-Dresden-%28STAR%29-01067/1046197201/) — Dresden, DE, 01067
-
-### Zalando
-- [Intern Buying & Partner Consultant (all genders)](https://zalando.wd3.myworkdayjobs.com/ZalandoSiteWD/job/Berlin/Intern-Buying---Partner-Consultant--all-genders-_2725313-1) — Berlin
 
 ## Watched pages (23)
 

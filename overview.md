@@ -1,6 +1,6 @@
 # Germany internship overview
 
-_Last updated: 2026-09-18 23:59 UTC_
+_Last updated: 2026-09-19 10:33 UTC_
 
 ## Automated matches (386)
 
@@ -332,6 +332,7 @@ _Last updated: 2026-09-18 23:59 UTC_
 - [SAP iXp Intern (f/m/d) limited up to 6 months - Planner Experience Center Walldorf](https://jobs.sap.com/job/Walldorf-SAP-iXp-Intern-%28fmd%29-limited-up-to-6-months-Planner-Experience-Center-Walldorf-69190/1426604733/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) for SAP AI/BTP solutions for Experience Labs](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-for-SAP-AIBTP-solutions-for-Experience-Labs-69190/1429634133/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Operations & Process Support for Global Customer Delivery](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Operations-&amp;-Process-Support-for-Global-Customer-Delivery-68789/1424680533/) — St. Leon-Rot, DE, 68789
+- [Working Student (f/m/d) - Support for customer portal "SAP for Me"](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Support-for-customer-portal-SAP-for-Me-69190/1418297233/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Public Sector Industry Team](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Public-Sector-Industry-Team-10557/1425246933/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - IT Portfolio](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-IT-Portfolio-69190/1435712633/) — Walldorf, DE, 69190
 - [SAP Global Delivery Hub MEE SCM SAP Transportation Management Intern (f/m/d) limited up to 6 months](https://jobs.sap.com/job/St_-Leon-Rot-SAP-Global-Delivery-Hub-MEE-SCM-SAP-Transportation-Management-Intern-%28fmd%29-limited-up-to-6-months-68789/1437153333/) — St. Leon-Rot, DE, 68789
@@ -339,10 +340,10 @@ _Last updated: 2026-09-18 23:59 UTC_
 - [SAP Industries & Experience iXp Intern (f/m/d) - Event Showcase Operations Support](https://jobs.sap.com/job/Walldorf-SAP-Industries-&amp;-Experience-iXp-Intern-%28fmd%29-Event-Showcase-Operations-Support-69190/1416897233/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Strategic Financial Planning / M&A Controlling](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Strategic-Financial-Planning-M&amp;A-Controlling-10557/1435870633/) — Berlin, DE, 10557
 - [SAP iXp Intern (f/m/d) - Cloud-native Application Development](https://jobs.sap.com/job/Walldorf-SAP-iXp-Intern-%28fmd%29-Cloud-native-Application-Development-69190/1428252933/) — Walldorf, DE, 69190
-- [Working Student (f/m/d) - Support for customer portal "SAP for Me"](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Support-for-customer-portal-SAP-for-Me-69190/1418297233/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Project Management & Creative Media Design](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Project-Management-&amp;-Creative-Media-Design-69190/1422867833/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Administrative & Operational Support for SAP Central Research Services](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Administrative-&amp;-Operational-Support-for-SAP-Central-Research-Services-69190/1430103633/) — Walldorf, DE, 69190
 - [SAP iXp Intern (f/m/d) - Go-To-Market Strategy & Transformation and SAP Executive Advisory Board](https://jobs.sap.com/job/Berlin-SAP-iXp-Intern-%28fmd%29-Go-To-Market-Strategy-&amp;-Transformation-and-SAP-Executive-Advisory-Board-10557/1434026633/) — Berlin, DE, 10557
+- [Working Student (f/m/d) - SAP iXp Intern - Compliance Learning](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-SAP-iXp-Intern-Compliance-Learning-69190/1428773533/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - SAP Business AI Platform](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-SAP-Business-AI-Platform-69190/1425303433/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Optimization of Processes leveraging AI in the Business Transformation](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Optimization-of-Processes-leveraging-AI-in-the-Business-Transformation-69190/1412094533/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Social Responsibility, Inclusion & Communities (f/m/d)](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Social-Responsibility%2C-Inclusion-&amp;-Communities-%28fmd%29-69190/1414717433/) — Walldorf, DE, 69190
@@ -351,11 +352,10 @@ _Last updated: 2026-09-18 23:59 UTC_
 - [Working Student (f/m/d) - Industry AI - Product Management Agribusiness](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Industry-AI-Product-Management-Agribusiness-69190/1434058333/) — Walldorf, DE, 69190
 - [SAP Globalization iXp Intern (f/m/d) - User Assistance Developer](https://jobs.sap.com/job/St_-Leon-Rot-SAP-Globalization-iXp-Intern-%28fmd%29-User-Assistance-Developer-68789/1387316733/) — St. Leon-Rot, DE, 68789
 - [SAP Global Commercial Finance Operations iXp Intern (f/m/d) - Working Student](https://jobs.sap.com/job/Walldorf-SAP-Global-Commercial-Finance-Operations-iXp-Intern-%28fmd%29-Working-Student-69190/1422229733/) — Walldorf, DE, 69190
-- [PhD Internship (f/m/d) - AI Research - Foundation Models on Structured Data](https://jobs.sap.com/job/Berlin-PhD-Internship-%28fmd%29-AI-Research-Foundation-Models-on-Structured-Data-10557/1270207301/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - Communications for SAP Labs Dresden](https://jobs.sap.com/job/Dresden-Working-Student-%28fmd%29-Communications-for-SAP-Labs-Dresden-01067/1425247633/) — Dresden, DE, 01067
-- [Working Student (f/m/d) - SAP iXp Intern - Compliance Learning](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-SAP-iXp-Intern-Compliance-Learning-69190/1428773533/) — Walldorf, DE, 69190
 - [SAP MEE Strategy & Operations iXp Intern (f/m/d) - Strategic Project Management Officer](https://jobs.sap.com/job/Walldorf-SAP-MEE-Strategy-&amp;-Operations-iXp-Intern-%28fmd%29-Strategic-Project-Management-Officer-69190/1411000733/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Customer Advisory - Consumer Industries](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Customer-Advisory-Consumer-Industries-69190/1436242333/) — Walldorf, DE, 69190
+- [PhD Internship (f/m/d) - AI Research - Foundation Models on Structured Data](https://jobs.sap.com/job/Berlin-PhD-Internship-%28fmd%29-AI-Research-Foundation-Models-on-Structured-Data-10557/1270207301/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - HR Learning & Development](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-HR-Learning-&amp;-Development-69190/1437947533/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - SAP Signavio Product Marketing](https://jobs.sap.com/job/St_Ingbert-Working-Student-%28fmd%29-SAP-Signavio-Product-Marketing-66386/1406876933/) — St.Ingbert, DE, 66386
 - [Working Student (f/m/d) - Record-To-Report Solutions Team Support](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Record-To-Report-Solutions-Team-Support-69190/1223330601/) — Walldorf, DE, 69190
@@ -373,6 +373,7 @@ _Last updated: 2026-09-18 23:59 UTC_
 - [Working Student (f/m/d) - Chief of Staff Office - Business Data Cloud Fabric & Data](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Chief-of-Staff-Office-Business-Data-Cloud-Fabric-&amp;-Data-69190/1425336933/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Global Car Fleet & Mobility](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Global-Car-Fleet-&amp;-Mobility-69190/1436563233/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Sales Development & Demand Generation (SAP Customer Experience)](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Sales-Development-&amp;-Demand-Generation-%28SAP-Customer-Experience%29-10557/1432430633/) — Berlin, DE, 10557
+- [Working Student (f/m/d) - XR Design for Strategic Innovation Projects](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-XR-Design-for-Strategic-Innovation-Projects-10557/1428770433/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - Discrete Manufacturing Industries Backoffice Support](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Discrete-Manufacturing-Industries-Backoffice-Support-69190/1433991033/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - SAP Customer Experience Solution Advisory Team](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-SAP-Customer-Experience-Solution-Advisory-Team-69190/1423884533/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Operations & Automation for SAP Signavio Value Accelerators](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Operations-&amp;-Automation-for-SAP-Signavio-Value-Accelerators-10557/1434973333/) — Berlin, DE, 10557
@@ -393,7 +394,6 @@ _Last updated: 2026-09-18 23:59 UTC_
 - [Startup Werkstudent (w/m/d): Winning Startups for SAP](https://jobs.sap.com/job/Berlin-Startup-Werkstudent-%28wmd%29-Winning-Startups-for-SAP-10557/1427519233/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - Quantum Machine Learing Researcher](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Quantum-Machine-Learing-Researcher-69190/1419127333/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Policy Management , Ethics and Compliance](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Policy-Management-%2C-Ethics-and-Compliance-69190/1428285133/) — Walldorf, DE, 69190
-- [Working Student (f/m/d) - XR Design for Strategic Innovation Projects](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-XR-Design-for-Strategic-Innovation-Projects-10557/1428770433/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - User Experience Design for AI at Customer Experience & Solutions (CXS)](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-User-Experience-Design-for-AI-at-Customer-Experience-&amp;-Solutions-%28CXS%29-68789/1387322933/) — St. Leon-Rot, DE, 68789
 - [Working Student (f/m/d) - Software Development for SAP Sailing Analytics](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Software-Development-for-SAP-Sailing-Analytics-69190/1387969433/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Cloud Delivery Architecture (CDA) Team](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Cloud-Delivery-Architecture-%28CDA%29-Team-69190/1428360433/) — Walldorf, DE, 69190

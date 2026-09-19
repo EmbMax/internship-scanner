@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-09-19 14:14 UTC_
+_Last updated: 2026-09-19 17:51 UTC_
 
-## Automated matches (384)
+## Automated matches (383)
 
 ### Amazon
 - [Operations Human Resources Partner Intern (6 Months) - 2027](https://www.amazon.jobs/en/jobs/10553670/operations-human-resources-partner-intern-6-months-2027) — Leipzig, Saxony, DEU
@@ -15,7 +15,6 @@ _Last updated: 2026-09-19 14:14 UTC_
 - [Operations Engineering Intern -  start date Q1 2027 ](https://www.amazon.jobs/en/jobs/10541497/operations-engineering-intern-start-date-q1-2027) — Berlin, Berlin, DEU
 - [Public Policy Manager Intern - Q3 2027, EU Public Policy team ](https://www.amazon.jobs/en/jobs/10533938/public-policy-manager-intern-q3-2027-eu-public-policy-team) — Berlin, Berlin, DEU
 - [Public Policy Manager Intern - Q1 2027, EU Public Policy team ](https://www.amazon.jobs/en/jobs/10531455/public-policy-manager-intern-q1-2027-eu-public-policy-team) — Berlin, Berlin, DEU
-- [Working Student — Knowledge Management & AI Content Operations (Nordic Languages)](https://www.amazon.jobs/en/jobs/10535933/working-student-knowledge-management-ai-content-operations-nordic-languages) — Berlin, Berlin, DEU
 
 ### Bosch
 - [Werkstudent*in 3D-Animation von Sensoren – Technische Inhalte (f/m/div.) (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000150395577) — Kusterdingen, Germany
@@ -333,9 +332,9 @@ _Last updated: 2026-09-19 14:14 UTC_
 - [Working Student (f/m/d) for SAP AI/BTP solutions for Experience Labs](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-for-SAP-AIBTP-solutions-for-Experience-Labs-69190/1429634133/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Operations & Process Support for Global Customer Delivery](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Operations-&amp;-Process-Support-for-Global-Customer-Delivery-68789/1424680533/) — St. Leon-Rot, DE, 68789
 - [Working Student (f/m/d) - Public Sector Industry Team](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Public-Sector-Industry-Team-10557/1425246933/) — Berlin, DE, 10557
-- [Working Student (f/m/d) - Support for customer portal "SAP for Me"](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Support-for-customer-portal-SAP-for-Me-69190/1418297233/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - IT Portfolio](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-IT-Portfolio-69190/1435712633/) — Walldorf, DE, 69190
 - [SAP Global Delivery Hub MEE SCM SAP Transportation Management Intern (f/m/d) limited up to 6 months](https://jobs.sap.com/job/St_-Leon-Rot-SAP-Global-Delivery-Hub-MEE-SCM-SAP-Transportation-Management-Intern-%28fmd%29-limited-up-to-6-months-68789/1437153333/) — St. Leon-Rot, DE, 68789
+- [Working Student (f/m/d) - Support for customer portal "SAP for Me"](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Support-for-customer-portal-SAP-for-Me-69190/1418297233/) — Walldorf, DE, 69190
 - [SAP iXp Intern (f/m/d) - Office of the Head of Product & Engineering  of Consumer Industries](https://jobs.sap.com/job/Walldorf-SAP-iXp-Intern-%28fmd%29-Office-of-the-Head-of-Product-&amp;-Engineering-of-Consumer-Industries-69190/1430340233/) — Walldorf, DE, 69190
 - [SAP Industries & Experience iXp Intern (f/m/d) - Event Showcase Operations Support](https://jobs.sap.com/job/Walldorf-SAP-Industries-&amp;-Experience-iXp-Intern-%28fmd%29-Event-Showcase-Operations-Support-69190/1416897233/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Strategic Financial Planning / M&A Controlling](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Strategic-Financial-Planning-M&amp;A-Controlling-10557/1435870633/) — Berlin, DE, 10557
@@ -374,8 +373,8 @@ _Last updated: 2026-09-19 14:14 UTC_
 - [Working Student (f/m/d) - Sales Development & Demand Generation (SAP Customer Experience)](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Sales-Development-&amp;-Demand-Generation-%28SAP-Customer-Experience%29-10557/1432430633/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - Discrete Manufacturing Industries Backoffice Support](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Discrete-Manufacturing-Industries-Backoffice-Support-69190/1433991033/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - SAP Customer Experience Solution Advisory Team](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-SAP-Customer-Experience-Solution-Advisory-Team-69190/1423884533/) — Walldorf, DE, 69190
-- [Working Student (f/m/d) - XR Design for Strategic Innovation Projects](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-XR-Design-for-Strategic-Innovation-Projects-10557/1428770433/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - Operations & Automation for SAP Signavio Value Accelerators](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Operations-&amp;-Automation-for-SAP-Signavio-Value-Accelerators-10557/1434973333/) — Berlin, DE, 10557
+- [Working Student (f/m/d) - XR Design for Strategic Innovation Projects](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-XR-Design-for-Strategic-Innovation-Projects-10557/1428770433/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - Machine Translation/Natural Language Processing](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Machine-TranslationNatural-Language-Processing-68789/1437176333/) — St. Leon-Rot, DE, 68789
 - [SAP HR Working Student (f/m/d) - STAR-program Potsdam/Berlin](https://jobs.sap.com/job/Potsdam-SAP-HR-Working-Student-%28fmd%29-STAR-program-PotsdamBerlin-14469/1420122833/) — Potsdam, DE, 14469
 - [Working Student (f/m/d) - CX Customer Engagement & Webcast Management](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-CX-Customer-Engagement-&amp;-Webcast-Management-69190/1422337633/) — Walldorf, DE, 69190

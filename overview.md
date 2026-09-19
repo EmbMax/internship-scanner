@@ -1,6 +1,6 @@
 # Germany internship overview
 
-_Last updated: 2026-09-19 20:16 UTC_
+_Last updated: 2026-09-19 22:46 UTC_
 
 ## Automated matches (383)
 
@@ -371,9 +371,9 @@ _Last updated: 2026-09-19 20:16 UTC_
 - [Working Student (f/m/d) - Customer Success Management - SAP Finance & Spend Management MEE](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Customer-Success-Management-SAP-Finance-&amp;-Spend-Management-MEE-69190/1434787933/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Global Car Fleet & Mobility](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Global-Car-Fleet-&amp;-Mobility-69190/1436563233/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Sales Development & Demand Generation (SAP Customer Experience)](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Sales-Development-&amp;-Demand-Generation-%28SAP-Customer-Experience%29-10557/1432430633/) — Berlin, DE, 10557
+- [Working Student (f/m/d) - XR Design for Strategic Innovation Projects](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-XR-Design-for-Strategic-Innovation-Projects-10557/1428770433/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - Discrete Manufacturing Industries Backoffice Support](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Discrete-Manufacturing-Industries-Backoffice-Support-69190/1433991033/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - SAP Customer Experience Solution Advisory Team](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-SAP-Customer-Experience-Solution-Advisory-Team-69190/1423884533/) — Walldorf, DE, 69190
-- [Working Student (f/m/d) - XR Design for Strategic Innovation Projects](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-XR-Design-for-Strategic-Innovation-Projects-10557/1428770433/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - Operations & Automation for SAP Signavio Value Accelerators](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Operations-&amp;-Automation-for-SAP-Signavio-Value-Accelerators-10557/1434973333/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - Machine Translation/Natural Language Processing](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Machine-TranslationNatural-Language-Processing-68789/1437176333/) — St. Leon-Rot, DE, 68789
 - [SAP HR Working Student (f/m/d) - STAR-program Potsdam/Berlin](https://jobs.sap.com/job/Potsdam-SAP-HR-Working-Student-%28fmd%29-STAR-program-PotsdamBerlin-14469/1420122833/) — Potsdam, DE, 14469

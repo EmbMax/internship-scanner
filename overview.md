@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-09-20 21:17 UTC_
+_Last updated: 2026-09-20 23:58 UTC_
 
-## Automated matches (383)
+## Automated matches (382)
 
 ### Amazon
 - [Operations Human Resources Partner Intern (6 Months) - 2027](https://www.amazon.jobs/en/jobs/10553670/operations-human-resources-partner-intern-6-months-2027) — Leipzig, Saxony, DEU
@@ -374,7 +374,6 @@ _Last updated: 2026-09-20 21:17 UTC_
 - [Working Student (f/m/d) - IT Portfolio](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-IT-Portfolio-69190/1435713633/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Discrete Manufacturing Industries Backoffice Support](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Discrete-Manufacturing-Industries-Backoffice-Support-69190/1433991033/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - SAP Customer Experience Solution Advisory Team](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-SAP-Customer-Experience-Solution-Advisory-Team-69190/1423884533/) — Walldorf, DE, 69190
-- [Working Student (f/m/d) - XR Design for Strategic Innovation Projects](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-XR-Design-for-Strategic-Innovation-Projects-10557/1428770433/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - Operations & Automation for SAP Signavio Value Accelerators](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Operations-&amp;-Automation-for-SAP-Signavio-Value-Accelerators-10557/1434973333/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - Machine Translation/Natural Language Processing](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Machine-TranslationNatural-Language-Processing-68789/1437176333/) — St. Leon-Rot, DE, 68789
 - [SAP HR Working Student (f/m/d) - STAR-program Potsdam/Berlin](https://jobs.sap.com/job/Potsdam-SAP-HR-Working-Student-%28fmd%29-STAR-program-PotsdamBerlin-14469/1420122833/) — Potsdam, DE, 14469

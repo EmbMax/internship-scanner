@@ -1,11 +1,12 @@
 # Germany internship overview
 
-_Last updated: 2026-09-21 12:22 UTC_
+_Last updated: 2026-09-21 18:33 UTC_
 
-## Automated matches (368)
+## Automated matches (366)
 
 ### Amazon
 - [Construction Manager Intern (6 months) - 2027](https://www.amazon.jobs/en/jobs/10554440/construction-manager-intern-6-months-2027) — Berlin, Berlin, DEU
+- [Operations Human Resources Partner Intern (6 Months) - 2027](https://www.amazon.jobs/en/jobs/10554575/operations-human-resources-partner-intern-6-months-2027) — Munich, Bavaria, DEU
 - [Operations Human Resources Partner Intern (6 Months) - 2027](https://www.amazon.jobs/en/jobs/10553670/operations-human-resources-partner-intern-6-months-2027) — Leipzig, Saxony, DEU
 - [MBA/MSc / MEng Leadership Internship 2027 Germany](https://www.amazon.jobs/en/jobs/10554336/mba-msc-meng-leadership-internship-2027-germany) — Leipzig, Saxony, DEU
 - [General Marketing Manager Intern- 2027](https://www.amazon.jobs/en/jobs/10553316/general-marketing-manager-intern-2027) — Munich, Bavaria, DEU
@@ -18,6 +19,8 @@ _Last updated: 2026-09-21 12:22 UTC_
 - [Public Policy Manager Intern - Q1 2027, EU Public Policy team ](https://www.amazon.jobs/en/jobs/10531455/public-policy-manager-intern-q1-2027-eu-public-policy-team) — Berlin, Berlin, DEU
 
 ### Bosch
+- [Pflichtpraktikum im weltweiten Angebotscontrolling](https://jobs.smartrecruiters.com/BoschGroup/744000150703210) — Stuttgart, Germany
+- [Praktikum im Vertriebscontrolling für den Bereich Projekte/Key Account-Kunden](https://jobs.smartrecruiters.com/BoschGroup/744000150701039) — München, Germany
 - [Pflichtpraktikum in der Organisationsentwicklung - Mobility Purchasing](https://jobs.smartrecruiters.com/BoschGroup/744000150677080) — Stuttgart, Germany
 - [Praktikum im Bereich Digital Engineering & AI](https://jobs.smartrecruiters.com/BoschGroup/744000150675159) — Leinfelden-Echterdingen, Germany
 - [Pflichtpraktikum im Learning & Skill Management - Bosch Global Real Estate Academy](https://jobs.smartrecruiters.com/BoschGroup/744000150641861) — Gerlingen, Germany
@@ -229,12 +232,9 @@ _Last updated: 2026-09-21 12:22 UTC_
 - [Pflichtpraktikum Change Management für Digitale Transformation](https://jobs.smartrecruiters.com/BoschGroup/744000137660523) — Reutlingen, Germany
 - [Praktikum in der Kundenplanung](https://jobs.smartrecruiters.com/BoschGroup/744000137364579) — Elchingen, Germany
 - [Pflichtpraktikum - UX in der Digitalen Transformation](https://jobs.smartrecruiters.com/BoschGroup/744000136804010) — Reutlingen, Germany
-- [Werkstudent im Bereich Vertrieb Automatisierungstechnik (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000136770026) — Ratingen, Germany
-- [Werkstudent im Bereich Vertrieb Automatisierungstechnik (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000136772589) — Bietigheim-Bissingen, Germany
 - [Pflichtpraktikum Logistik - Schwerpunkt Data & Analytics ](https://jobs.smartrecruiters.com/BoschGroup/744000136455353) — Immenstadt im Allgäu, Germany
 - [Praktikum in der Entwicklung Simulationsmodelle für MEMS-Drucksensoren](https://jobs.smartrecruiters.com/BoschGroup/744000136449471) — Reutlingen, Germany
 - [Werkstudent im Bereich Software Quality Engineering / Software Testing (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000136441454) — Gießen, Germany
-- [Praktikum im Bereich Complaint Management](https://jobs.smartrecruiters.com/BoschGroup/744000136211779) — Wernau (Neckar), Germany
 - [Pflichtpraktikum im Bereich Technischer Service / Instandhaltung](https://jobs.smartrecruiters.com/BoschGroup/744000136200339) — Bühl, Germany
 - [Werkstudent in der technischen Kommunikation (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000136194219) — Stuttgart, Germany
 - [Praktikum Strategische Organisationsentwicklung und Change Management](https://jobs.smartrecruiters.com/BoschGroup/744000136174158) — Lohr am Main, Germany
@@ -329,7 +329,6 @@ _Last updated: 2026-09-21 12:22 UTC_
 - [SAP Industries & Experience iXp Intern (f/m/d) - Event Showcase Operations Support](https://jobs.sap.com/job/Walldorf-SAP-Industries-&amp;-Experience-iXp-Intern-%28fmd%29-Event-Showcase-Operations-Support-69190/1416897233/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Customer Enablement for SAP Central Business Configuration](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Customer-Enablement-for-SAP-Central-Business-Configuration-69190/1418568833/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Policy-as-Code Consultant in Hyperspace](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Policy-as-Code-Consultant-in-Hyperspace-69190/1437280833/) — Walldorf, DE, 69190
-- [Working Student (f/m/d) - Strategic Financial Planning / M&A Controlling](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Strategic-Financial-Planning-M&amp;A-Controlling-10557/1435870633/) — Berlin, DE, 10557
 - [SAP iXp Intern (f/m/d) - Cloud-native Application Development](https://jobs.sap.com/job/Walldorf-SAP-iXp-Intern-%28fmd%29-Cloud-native-Application-Development-69190/1428252933/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Project Management & Creative Media Design](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Project-Management-&amp;-Creative-Media-Design-69190/1422867833/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Administrative & Operational Support for SAP Central Research Services](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Administrative-&amp;-Operational-Support-for-SAP-Central-Research-Services-69190/1430103633/) — Walldorf, DE, 69190
@@ -341,7 +340,6 @@ _Last updated: 2026-09-21 12:22 UTC_
 - [Working Student (f/m/d) - Social Responsibility, Inclusion & Communities (f/m/d)](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Social-Responsibility%2C-Inclusion-&amp;-Communities-%28fmd%29-69190/1414717433/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Industry AI - Product Management Agribusiness](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Industry-AI-Product-Management-Agribusiness-69190/1434058333/) — Walldorf, DE, 69190
 - [SAP Globalization iXp Intern (f/m/d) - User Assistance Developer](https://jobs.sap.com/job/St_-Leon-Rot-SAP-Globalization-iXp-Intern-%28fmd%29-User-Assistance-Developer-68789/1387316733/) — St. Leon-Rot, DE, 68789
-- [SAP Global Commercial Finance Operations iXp Intern (f/m/d) - Working Student](https://jobs.sap.com/job/Walldorf-SAP-Global-Commercial-Finance-Operations-iXp-Intern-%28fmd%29-Working-Student-69190/1422229733/) — Walldorf, DE, 69190
 - [PhD Internship (f/m/d) - AI Research - Foundation Models on Structured Data](https://jobs.sap.com/job/Berlin-PhD-Internship-%28fmd%29-AI-Research-Foundation-Models-on-Structured-Data-10557/1270207301/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - Communications for SAP Labs Dresden](https://jobs.sap.com/job/Dresden-Working-Student-%28fmd%29-Communications-for-SAP-Labs-Dresden-01067/1425247633/) — Dresden, DE, 01067
 - [SAP MEE Strategy & Operations iXp Intern (f/m/d) - Strategic Project Management Officer](https://jobs.sap.com/job/Walldorf-SAP-MEE-Strategy-&amp;-Operations-iXp-Intern-%28fmd%29-Strategic-Project-Management-Officer-69190/1411000733/) — Walldorf, DE, 69190
@@ -350,6 +348,7 @@ _Last updated: 2026-09-21 12:22 UTC_
 - [Working Student (f/m/d) - Record-To-Report Solutions Team Support](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Record-To-Report-Solutions-Team-Support-69190/1223330601/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Strategic Project Support AI Rollout Evaluation](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Strategic-Project-Support-AI-Rollout-Evaluation-69190/1438370933/) — Walldorf, DE, 69190
 - [SAP iXp Intern (f/m/d) - Communication for Customer Engagement Tools](https://jobs.sap.com/job/St_-Leon-Rot-SAP-iXp-Intern-%28fmd%29-Communication-for-Customer-Engagement-Tools-68789/1382711533/) — St. Leon-Rot, DE, 68789
+- [Working Student (f/m/d) - Customer Success Management - SAP Finance & Spend Management MEE](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Customer-Success-Management-SAP-Finance-&amp;-Spend-Management-MEE-69190/1434787933/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Occupational Safety Support](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Occupational-Safety-Support-69190/1437184433/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Marketing, Content & Communications | Academic Partnerships](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Marketing%2C-Content-&amp;-Communications-Academic-Partnerships-69190/1439389833/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - S4/HANA Public Cloud Revenue Recognition](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-S4HANA-Public-Cloud-Revenue-Recognition-69190/1433232933/) — Walldorf, DE, 69190
@@ -358,11 +357,10 @@ _Last updated: 2026-09-21 12:22 UTC_
 - [Working Student (f/m/d) - Reporting & Coordination](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Reporting-&amp;-Coordination-68789/1425957433/) — St. Leon-Rot, DE, 68789
 - [Working Student (f/m/d) - Content, Communication and Engagement](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Content%2C-Communication-and-Engagement-68789/1425961633/) — St. Leon-Rot, DE, 68789
 - [Working Student (f/m/d) - Customer Success Management - SAP Finance & Spend Management MEE](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Customer-Success-Management-SAP-Finance-&amp;-Spend-Management-MEE-69190/1434787733/) — Walldorf, DE, 69190
-- [Working Student (f/m/d) - Customer Success Management - SAP Finance & Spend Management MEE](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Customer-Success-Management-SAP-Finance-&amp;-Spend-Management-MEE-69190/1434787933/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Discrete Manufacturing Industries Backoffice Support](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Discrete-Manufacturing-Industries-Backoffice-Support-69190/1433991033/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Global Car Fleet & Mobility](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-Global-Car-Fleet-&amp;-Mobility-69190/1436563233/) — Walldorf, DE, 69190
-- [Working Student (f/m/d) - IT Portfolio](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-IT-Portfolio-69190/1435713633/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Sales Development & Demand Generation (SAP Customer Experience)](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Sales-Development-&amp;-Demand-Generation-%28SAP-Customer-Experience%29-10557/1432430633/) — Berlin, DE, 10557
+- [Working Student (f/m/d) - IT Portfolio](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-IT-Portfolio-69190/1435713633/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - SAP Customer Experience Solution Advisory Team](https://jobs.sap.com/job/Walldorf-Working-Student-%28fmd%29-SAP-Customer-Experience-Solution-Advisory-Team-69190/1423884533/) — Walldorf, DE, 69190
 - [Working Student (f/m/d) - Operations & Automation for SAP Signavio Value Accelerators](https://jobs.sap.com/job/Berlin-Working-Student-%28fmd%29-Operations-&amp;-Automation-for-SAP-Signavio-Value-Accelerators-10557/1434973333/) — Berlin, DE, 10557
 - [Working Student (f/m/d) - Machine Translation/Natural Language Processing](https://jobs.sap.com/job/St_-Leon-Rot-Working-Student-%28fmd%29-Machine-TranslationNatural-Language-Processing-68789/1437176333/) — St. Leon-Rot, DE, 68789
@@ -400,7 +398,7 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Continental](https://jobs.continental.com/en/search-jobs/Germany/)
 - [DeepL](https://jobs.deepl.com/)
 - [Deutsche Telekom](https://careers.telekom.com/en/jobs?query=intern)
-- [Google](https://www.google.com/about/careers/applications/jobs/results?target_level=INTERN&location=Germany) — 3 internship mention(s) on page
+- [Google](https://www.google.com/about/careers/applications/jobs/results?target_level=INTERN&location=Germany)
 - [IBM](https://www.ibm.com/careers/search?field_keyword_18[0]=Internship&field_keyword_08[0]=Germany)
 - [Infineon](https://www.infineon.com/cms/en/careers/working-at-infineon/students/)
 - [JetBrains Internship Program](https://internship.jetbrains.com/) — 8 internship mention(s) on page

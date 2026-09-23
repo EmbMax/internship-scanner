@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-09-23 16:26 UTC_
+_Last updated: 2026-09-23 20:01 UTC_
 
-## Automated matches (314)
+## Automated matches (315)
 
 ### Amazon
 - [Account Representative Intern, Early Career - 2027](https://www.amazon.jobs/en/jobs/10557548/account-representative-intern-early-career-2027) — Munich, Bavaria, DEU
@@ -321,6 +321,7 @@ _Last updated: 2026-09-23 16:26 UTC_
 ### HelloFresh
 - [Culinary Operations Working Student (all genders)](https://careers.hellofresh.com/global/en/job/8210829?gh_jid=8210829) — Berlin, Berlin, Germany
 - [Editorial Operations Intern (all genders)](https://careers.hellofresh.com/global/en/job/8169099?gh_jid=8169099) — Berlin, Berlin, Germany
+- [Menu Planner Working Student (all genders)](https://careers.hellofresh.com/global/en/job/8172859?gh_jid=8172859) — Berlin, Berlin, Germany
 - [Werkstudent Rezeptmanagement (all genders)](https://careers.hellofresh.com/global/en/job/8226101?gh_jid=8226101) — Berlin, Berlin, Germany
 
 ### Helsing

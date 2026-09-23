@@ -1,10 +1,12 @@
 # Germany internship overview
 
-_Last updated: 2026-09-23 11:04 UTC_
+_Last updated: 2026-09-23 16:26 UTC_
 
-## Automated matches (310)
+## Automated matches (314)
 
 ### Amazon
+- [Account Representative Intern, Early Career - 2027](https://www.amazon.jobs/en/jobs/10557548/account-representative-intern-early-career-2027) — Munich, Bavaria, DEU
+- [Account Representative Intern 6 months](https://www.amazon.jobs/en/jobs/10557497/account-representative-intern-6-months) — Berlin, Berlin, DEU
 - [Process Improvement Specialist Intern - 2027  ](https://www.amazon.jobs/en/jobs/10555801/process-improvement-specialist-intern-2027) — Munich, Bavaria, DEU
 - [Construction Manager Intern (6 months) - 2027](https://www.amazon.jobs/en/jobs/10554440/construction-manager-intern-6-months-2027) — Berlin, Berlin, DEU
 - [Operations Human Resources Partner Intern (6 Months) - 2027](https://www.amazon.jobs/en/jobs/10554575/operations-human-resources-partner-intern-6-months-2027) — Munich, Bavaria, DEU
@@ -18,6 +20,9 @@ _Last updated: 2026-09-23 11:04 UTC_
 - [Operations Engineering Intern -  start date Q1 2027 ](https://www.amazon.jobs/en/jobs/10541497/operations-engineering-intern-start-date-q1-2027) — Berlin, Berlin, DEU
 
 ### Bosch
+- [Werkstudent im Betrieblichen Mobilitätsmanagement (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000151391424) — Reutlingen, Germany
+- [Pflichtpraktikum im Werkscontrolling](https://jobs.smartrecruiters.com/BoschGroup/744000151378729) — Stuttgart, Germany
+- [Praktikum im Bereich International Sales für Bosch eBike Systems](https://jobs.smartrecruiters.com/BoschGroup/744000151370011) — Reutlingen, Germany
 - [Praktikum Manufacturing Engineering für Humanoide Robotik](https://jobs.smartrecruiters.com/BoschGroup/744000151330650) — Ansbach, Germany
 - [Praktikum Marketing und Vertrieb mit Fokus auf POS](https://jobs.smartrecruiters.com/BoschGroup/744000151329379) — Leinfelden-Echterdingen, Germany
 - [Praktikum in der Montage- und Prüfplanung für Hydraulikpumpen](https://jobs.smartrecruiters.com/BoschGroup/744000151329139) — Horb am Neckar, Germany
@@ -36,7 +41,6 @@ _Last updated: 2026-09-23 11:04 UTC_
 - [Mandatory Internship in the Strategic Purchasing of Logistics Services](https://jobs.smartrecruiters.com/BoschGroup/744000151022049) — Stuttgart, Germany
 - [Praktikum im Controlling](https://jobs.smartrecruiters.com/BoschGroup/744000151018469) — Bietigheim-Bissingen, Germany
 - [Praktikum Prozessoptimierung in der hochautomatisierten Fertigung](https://jobs.smartrecruiters.com/BoschGroup/744000151015440) — Immenstadt im Allgäu, Germany
-- [Praktikum im Bereich International Sales für Bosch eBike System](https://jobs.smartrecruiters.com/BoschGroup/744000150995349) — Reutlingen, Germany
 - [Pflichtpraktikum Fertigungsbereich Qualitätsmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000150991125) — Salzgitter, Germany
 - [Praktikum in der internen Kommunikation und kontinuierlichen Verbesserung](https://jobs.smartrecruiters.com/BoschGroup/744000150988719) — Immenstadt im Allgäu, Germany
 - [Werkstudent:in – Service Design mit Fokus auf Customer Journey Management bei Bosch eBike Systems (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000150984090) — Frankfurt am Main, Germany
@@ -233,7 +237,6 @@ _Last updated: 2026-09-23 11:04 UTC_
 - [Werkstudent im Bereich Vertrieb und Technik (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000138314349) — Augsburg, Germany
 - [Praktikum im Vertrieb für Automatisierungssoftware](https://jobs.smartrecruiters.com/BoschGroup/744000138091211) — Ulm, Germany
 - [Praktikum Business Operations Connected Parking](https://jobs.smartrecruiters.com/BoschGroup/744000138043309) — Frankfurt am Main, Germany
-- [Praktikum im technischen Vertrieb Automatisierungstechnik und Robotik](https://jobs.smartrecruiters.com/BoschGroup/744000138026749) — Mörfelden-Walldorf, Germany
 - [Pflichtpraktikum in der Automatisierung der Prozessentwicklung mit agentischer KI in der Fertigung (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000137824828) — Renningen, Germany
 - [Pflichtpraktikum im Change Management & Organisationsentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000137824092) — Stuttgart, Germany
 - [Praktikum in der Prozessentwicklung und -überwachung beim Laserstrahlschweißen](https://jobs.smartrecruiters.com/BoschGroup/744000137823668) — Stuttgart, Germany
@@ -272,7 +275,6 @@ _Last updated: 2026-09-23 11:04 UTC_
 - [Praktikum im Sondermaschinenbau - Bereich Konstruktion](https://jobs.smartrecruiters.com/BoschGroup/744000134771507) — Stuttgart, Germany
 - [Praktikum in der Fertigungsplanung - Montage, Hydraulische Prüfung, Lackieren](https://jobs.smartrecruiters.com/BoschGroup/744000134444186) — Elchingen, Germany
 - [Praktikum im Bereich Electronic Services](https://jobs.smartrecruiters.com/BoschGroup/744000134229319) — Karlsruhe, Germany
-- [Praktikum im Projekteinkauf](https://jobs.smartrecruiters.com/BoschGroup/744000133906900) — Plochingen, Germany
 - [Pflichtpraktikum im Change Management & Organisationsentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000133548872) — Stuttgart, Germany
 - [Praktikum in der Film- und Videokommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000133504109) — Stuttgart, Germany
 - [Pflichtpraktikum im Bereich Konzernstrategie](https://jobs.smartrecruiters.com/BoschGroup/744000133013224) — Gerlingen, Germany
@@ -317,7 +319,9 @@ _Last updated: 2026-09-23 11:04 UTC_
 - [Working Student Corporate Law Specialist](https://job-boards.greenhouse.io/celonis/jobs/7813081003?gh_jid=7813081003) — Munich, Germany
 
 ### HelloFresh
+- [Culinary Operations Working Student (all genders)](https://careers.hellofresh.com/global/en/job/8210829?gh_jid=8210829) — Berlin, Berlin, Germany
 - [Editorial Operations Intern (all genders)](https://careers.hellofresh.com/global/en/job/8169099?gh_jid=8169099) — Berlin, Berlin, Germany
+- [Werkstudent Rezeptmanagement (all genders)](https://careers.hellofresh.com/global/en/job/8226101?gh_jid=8226101) — Berlin, Berlin, Germany
 
 ### Helsing
 - [AI Research Intern (PhD) – 3D Computer Vision](https://helsing.ai/jobs/4941957101?gh_jid=4941957101) — Barcelona; Berlin; London; Munich; Paris
@@ -335,7 +339,7 @@ These employers have no usable job API, so their career pages are monitored for 
 - [AMD](https://careers.amd.com/careers-home/jobs?country=Germany&tags2=Intern)
 - [Adobe](https://careers.adobe.com/us/en/search-results?keywords=intern&location=Germany)
 - [Aleph Alpha](https://alephalpha.jobs.personio.de/)
-- [Apple](https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU) — 10 internship mention(s) on page
+- [Apple](https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU) — 6 internship mention(s) on page
 - [BMW Group](https://www.bmwgroup.jobs/de/en/jobfinder.html?fq=jobLevel:(%22Internship%22%20OR%20%22Student%22))
 - [CARIAD (VW Software)](https://cariad.technology/de/en/career/jobs.html)
 - [Cisco](https://jobs.cisco.com/jobs/SearchJobs/intern?locationsstring=Germany)

@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-09-24 11:22 UTC_
+_Last updated: 2026-09-24 16:47 UTC_
 
-## Automated matches (309)
+## Automated matches (310)
 
 ### Amazon
 - [Program Manager Intern 6 Months - 2027 ](https://www.amazon.jobs/en/jobs/10558945/program-manager-intern-6-months-2027) — Berlin, Berlin, DEU
@@ -21,6 +21,8 @@ _Last updated: 2026-09-24 11:22 UTC_
 - [Operations Engineering Intern -  start date Q1 2027 ](https://www.amazon.jobs/en/jobs/10541497/operations-engineering-intern-start-date-q1-2027) — Berlin, Berlin, DEU
 
 ### Bosch
+- [Praktikum in der Logistikplanung](https://jobs.smartrecruiters.com/BoschGroup/744000151610609) — Karlsruhe, Germany
+- [Praktikum im Bereich Human Resources bei Bosch Smart Home](https://jobs.smartrecruiters.com/BoschGroup/744000151601899) — Stuttgart, Germany
 - [Praktikum im Bereich International Sales bei Bosch eBike Systems](https://jobs.smartrecruiters.com/BoschGroup/744000151563196) — Reutlingen, Germany
 - [Pflichtpraktikum im Vertrieb – Customer Team BMW Automotive (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000151544369) — Leonberg, Germany
 - [Mandatory Internship Sales Customer Team BMW Automotive](https://jobs.smartrecruiters.com/BoschGroup/744000151543674) — Leonberg, Germany
@@ -169,7 +171,6 @@ _Last updated: 2026-09-24 11:22 UTC_
 - [Abschlussarbeit: Entwicklung einer automatischen Sensorkalibrierung für eine Echtzeit-Messtechnik-Plattform](https://jobs.smartrecruiters.com/BoschGroup/744000145741689) — Homburg, Germany
 - [Mandatory Internship in the international Sales Team for Mercedes-Benz](https://jobs.smartrecruiters.com/BoschGroup/744000145724319) — Leonberg, Germany
 - [Pflichtpraktikum im Sales Customer Team bei Mercedes-Benz Automotive (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000145717159) — Leonberg, Germany
-- [Werkstudent Connected Devices / Requirement Engineering bei Bosch eBike Systems (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000145712879) — Reutlingen, Germany
 - [Master Thesis AI-based Power Electronics Control ](https://jobs.smartrecruiters.com/BoschGroup/744000145673749) — Renningen, Germany
 - [Praktikum im Business Process Management](https://jobs.smartrecruiters.com/BoschGroup/744000145663084) — Karlsruhe, Germany
 - [Praktikum UX/UI & AI Design für Digital Logistics Solutions](https://jobs.smartrecruiters.com/BoschGroup/744000145651839) — Reutlingen, Germany
@@ -310,12 +311,12 @@ _Last updated: 2026-09-24 11:22 UTC_
 - [Field Marketing (DACH Region) Working Student](https://job-boards.greenhouse.io/celonis/jobs/8002256003?gh_jid=8002256003) — Munich, Germany
 - [Intern Deployment Engineer - Data & AI](https://job-boards.greenhouse.io/celonis/jobs/7990983003?gh_jid=7990983003) — Munich, Germany
 - [Intern Technology Consultant - Data & AI](https://job-boards.greenhouse.io/celonis/jobs/7977924003?gh_jid=7977924003) — Munich, Germany
-- [Working Student Corporate Law Specialist](https://job-boards.greenhouse.io/celonis/jobs/7813081003?gh_jid=7813081003) — Munich, Germany
 
 ### HelloFresh
 - [Culinary Operations Working Student (all genders)](https://careers.hellofresh.com/global/en/job/8210829?gh_jid=8210829) — Berlin, Berlin, Germany
 - [Editorial Operations Intern (all genders)](https://careers.hellofresh.com/global/en/job/8169099?gh_jid=8169099) — Berlin, Berlin, Germany
 - [Menu Planner Working Student (all genders)](https://careers.hellofresh.com/global/en/job/8172859?gh_jid=8172859) — Berlin, Berlin, Germany
+- [Supply Chain Planning Working Student (all genders)](https://careers.hellofresh.com/global/en/job/8230924?gh_jid=8230924) — Berlin, Berlin, Germany
 - [Werkstudent Rezeptmanagement (all genders)](https://careers.hellofresh.com/global/en/job/8226101?gh_jid=8226101) — Berlin, Berlin, Germany
 
 ### Helsing

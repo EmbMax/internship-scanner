@@ -1,10 +1,11 @@
 # Germany internship overview
 
-_Last updated: 2026-09-23 23:29 UTC_
+_Last updated: 2026-09-24 11:22 UTC_
 
-## Automated matches (315)
+## Automated matches (309)
 
 ### Amazon
+- [Program Manager Intern 6 Months - 2027 ](https://www.amazon.jobs/en/jobs/10558945/program-manager-intern-6-months-2027) — Berlin, Berlin, DEU
 - [Account Representative Intern, Early Career - 2027](https://www.amazon.jobs/en/jobs/10557548/account-representative-intern-early-career-2027) — Munich, Bavaria, DEU
 - [Account Representative Intern 6 months](https://www.amazon.jobs/en/jobs/10557497/account-representative-intern-6-months) — Berlin, Berlin, DEU
 - [Process Improvement Specialist Intern - 2027  ](https://www.amazon.jobs/en/jobs/10555801/process-improvement-specialist-intern-2027) — Munich, Bavaria, DEU
@@ -20,9 +21,12 @@ _Last updated: 2026-09-23 23:29 UTC_
 - [Operations Engineering Intern -  start date Q1 2027 ](https://www.amazon.jobs/en/jobs/10541497/operations-engineering-intern-start-date-q1-2027) — Berlin, Berlin, DEU
 
 ### Bosch
+- [Praktikum im Bereich International Sales bei Bosch eBike Systems](https://jobs.smartrecruiters.com/BoschGroup/744000151563196) — Reutlingen, Germany
+- [Pflichtpraktikum im Vertrieb – Customer Team BMW Automotive (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000151544369) — Leonberg, Germany
+- [Mandatory Internship Sales Customer Team BMW Automotive](https://jobs.smartrecruiters.com/BoschGroup/744000151543674) — Leonberg, Germany
+- [Praktikum Qualität im Einkauf](https://jobs.smartrecruiters.com/BoschGroup/744000151535239) — Ansbach, Germany
 - [Werkstudent im Betrieblichen Mobilitätsmanagement (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000151391424) — Reutlingen, Germany
 - [Pflichtpraktikum im Werkscontrolling](https://jobs.smartrecruiters.com/BoschGroup/744000151378729) — Stuttgart, Germany
-- [Praktikum im Bereich International Sales für Bosch eBike Systems](https://jobs.smartrecruiters.com/BoschGroup/744000151370011) — Reutlingen, Germany
 - [Praktikum Manufacturing Engineering für Humanoide Robotik](https://jobs.smartrecruiters.com/BoschGroup/744000151330650) — Ansbach, Germany
 - [Praktikum Marketing und Vertrieb mit Fokus auf POS](https://jobs.smartrecruiters.com/BoschGroup/744000151329379) — Leinfelden-Echterdingen, Germany
 - [Praktikum in der Montage- und Prüfplanung für Hydraulikpumpen](https://jobs.smartrecruiters.com/BoschGroup/744000151329139) — Horb am Neckar, Germany
@@ -56,7 +60,6 @@ _Last updated: 2026-09-23 23:29 UTC_
 - [Werkstudent*in 3D-Animation von Sensoren – Technische Inhalte (f/m/div.) (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000150395577) — Kusterdingen, Germany
 - [Working Student 3D Animation of Sensors Technical Content (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000150398990) — Kusterdingen, Germany
 - [Praktikum im Vertrieb - Sales Excellence & Projektmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000150363929) — Leinfelden-Echterdingen, Germany
-- [Werkstudent im Bereich Regierungs- und Politikbeziehungen (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000150347209) — Berlin, Germany
 - [Praktikum Vorratsbewertung](https://jobs.smartrecruiters.com/BoschGroup/744000150318179) — Schwäbisch Gmünd, Germany
 - [Praktikum Defektdichte Technologie](https://jobs.smartrecruiters.com/BoschGroup/744000150300018) — Dresden, Germany
 - [Praktikum im Bereich Controlling](https://jobs.smartrecruiters.com/BoschGroup/744000150287719) — Elchingen, Germany
@@ -88,7 +91,6 @@ _Last updated: 2026-09-23 23:29 UTC_
 - [Praktikum Logistics Warehouse Management](https://jobs.smartrecruiters.com/BoschGroup/744000149315349) — Kusterdingen, Germany
 - [Praktikum im B2B-Kundenmarketing](https://jobs.smartrecruiters.com/BoschGroup/744000149303939) — Karlsruhe, Germany
 - [Werkstudent im Bereich Gebäudesicherheit (w/m/div.) ](https://jobs.smartrecruiters.com/BoschGroup/744000149273755) — Rostock, Germany
-- [Pflichtpraktikum Software Development für datenbasierte Anwendungen im industriellen Umfeld](https://jobs.smartrecruiters.com/BoschGroup/744000149260619) — Bühl, Germany
 - [Praktikum im Bereich Controlling](https://jobs.smartrecruiters.com/BoschGroup/744000148987260) — Elchingen, Germany
 - [Praktikum in Personalmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000148985020) — Reutlingen, Germany
 - [Pflichtpraktikum in HR Personalentwicklung und Skill Management](https://jobs.smartrecruiters.com/BoschGroup/744000148978099) — Hildesheim, Germany
@@ -123,7 +125,6 @@ _Last updated: 2026-09-23 23:29 UTC_
 - [Pflichtpraktikum im Bereich Applikation Steuergeräte im Fahrzeug](https://jobs.smartrecruiters.com/BoschGroup/744000147958599) — Schwieberdingen, Germany
 - [Praktikum Softwareentwicklung und Datenanalyse](https://jobs.smartrecruiters.com/BoschGroup/744000147895909) — Ansbach, Germany
 - [Praktikum Elektrotechnik, hardwarenahe Softwareentwicklung auf embedded Systems](https://jobs.smartrecruiters.com/BoschGroup/744000147892629) — Ansbach, Germany
-- [Praktikum in der Wärmepumpenentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000147878685) — Wernau (Neckar), Germany
 - [Werkstudent im Bereich Fertigungsplanung – Montage und Prüfen (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000147851309) — Lohr am Main, Germany
 - [Praktikum in der Personalentwicklung und Recruiting](https://jobs.smartrecruiters.com/BoschGroup/744000147517579) — München, Germany
 - [Praktikum Preventive Quality Management](https://jobs.smartrecruiters.com/BoschGroup/744000147485474) — Immenstadt im Allgäu, Germany
@@ -188,7 +189,6 @@ _Last updated: 2026-09-23 23:29 UTC_
 - [Working Student for Automation of Circuit Diagram Creation Using Microsoft Visio (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000144483229) — Reutlingen, Germany
 - [Pflichtpraktikum im Projekteinkauf](https://jobs.smartrecruiters.com/BoschGroup/744000144064779) — Bietigheim-Bissingen, Germany
 - [Praktikum in der Entwicklung für Reinigung und Oberflächentechnologie](https://jobs.smartrecruiters.com/BoschGroup/744000144003759) — Reutlingen, Germany
-- [Werkstudent im Vertrieb (w/m/div.) ](https://jobs.smartrecruiters.com/BoschGroup/744000143996119) — Reutlingen, Germany
 - [Werkstudent im Qualitätsmanagement (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000143983399) — Gunzenhausen, Germany
 - [Praktikum im Projektcontrolling/-management](https://jobs.smartrecruiters.com/BoschGroup/744000143979739) — Berlin, Germany
 - [Praktikum in Support, Abwicklung & Standortthemen](https://jobs.smartrecruiters.com/BoschGroup/744000143838839) — Wetzlar, Germany
@@ -197,8 +197,6 @@ _Last updated: 2026-09-23 23:29 UTC_
 - [Pflichtpraktikum im strategischen Supply Chain Management - Purchasing/Einkauf, Automotive Electronics und Innovation](https://jobs.smartrecruiters.com/BoschGroup/744000143755650) — Stuttgart, Germany
 - [Master Thesis Modelling Leakage in a Rough Contact by Considering Multiscale Topography](https://jobs.smartrecruiters.com/BoschGroup/744000143501419) — Renningen, Germany
 - [Werkstudent in der mechanischen Konstruktion (w/m/div.) ](https://jobs.smartrecruiters.com/BoschGroup/744000143302419) — Gunzenhausen, Germany
-- [Praktikum Internationaler Technischer Vertrieb](https://jobs.smartrecruiters.com/BoschGroup/744000143236929) — Karlsruhe, Germany
-- [Pflichtpraktikum Content Creation & Mediendesign - Foto, Video und Grafik  ](https://jobs.smartrecruiters.com/BoschGroup/744000143232279) — Renningen, Germany
 - [Werkstudent Computer Vision & Python (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000143071344) — Reutlingen, Germany
 - [Pflichtpraktikum in der Personalabteilung (m/w/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000143034605) — Waiblingen, Germany
 - [Pflichtpraktikum im Bereich Human Resources](https://jobs.smartrecruiters.com/BoschGroup/744000142843355) — Schweinfurt, Germany
@@ -212,8 +210,6 @@ _Last updated: 2026-09-23 23:29 UTC_
 - [Werkstudent in der Digitalen Bildung - webbasierte Trainings (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000141846890) — Plochingen, Germany
 - [Pflichtpraktikum im Bereich neuartiger By-Wire-Lenksysteme](https://jobs.smartrecruiters.com/BoschGroup/744000141843119) — Renningen, Germany
 - [Praktikum im Bereich Einkauf - Elektronik](https://jobs.smartrecruiters.com/BoschGroup/744000141698999) — Wernau (Neckar), Germany
-- [Praktikum im Bereich Data Science in der Fertigung (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000141677630) — Reutlingen, Germany
-- [Internship Data Science in Manufacturing](https://jobs.smartrecruiters.com/BoschGroup/744000141677619) — Reutlingen, Germany
 - [Praktikum New Business und Prozessmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000141665619) — Murrhardt, Germany
 - [Praktikum im Business Digital Office - IT-Kostenmanagement und Interne Kommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000141648779) — Hildesheim, Germany
 - [Pflichtpraktikum in der Full-Stack-Entwicklung zur Release-Automatisierung von Embedded-Middleware-Software im Automobilbereich (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000141479585) — Abstatt, Germany
@@ -247,7 +243,6 @@ _Last updated: 2026-09-23 23:29 UTC_
 - [Praktikum in der Kundenplanung](https://jobs.smartrecruiters.com/BoschGroup/744000137364579) — Elchingen, Germany
 - [Pflichtpraktikum - UX in der Digitalen Transformation](https://jobs.smartrecruiters.com/BoschGroup/744000136804010) — Reutlingen, Germany
 - [Pflichtpraktikum Logistik - Schwerpunkt Data & Analytics ](https://jobs.smartrecruiters.com/BoschGroup/744000136455353) — Immenstadt im Allgäu, Germany
-- [Praktikum in der Entwicklung Simulationsmodelle für MEMS-Drucksensoren](https://jobs.smartrecruiters.com/BoschGroup/744000136449471) — Reutlingen, Germany
 - [Werkstudent im Bereich Software Quality Engineering / Software Testing (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000136441454) — Gießen, Germany
 - [Pflichtpraktikum im Bereich Technischer Service / Instandhaltung](https://jobs.smartrecruiters.com/BoschGroup/744000136200339) — Bühl, Germany
 - [Werkstudent in der technischen Kommunikation (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000136194219) — Stuttgart, Germany
@@ -308,7 +303,6 @@ _Last updated: 2026-09-23 23:29 UTC_
 - [Pflichtpraktikum im Operativen Sicherheitsmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000122399669) — Renningen, Germany
 - [Praktikum im Bereich Standortkommunikation/interne und externe Kommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000121940337) — Eisenach, Germany
 - [Praktikum Datenanalyse und Softwaremonitoring](https://jobs.smartrecruiters.com/BoschGroup/744000104910695) — Stuttgart, Germany
-- [Werkstudent (m/w/d) im Bereich Arbeitssicherheit und Umweltschutz](https://jobs.smartrecruiters.com/BoschGroup/744000103233935) — Kalefeld, Germany
 - [Werkstudent im Bereich Data Protection Applications (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/743999976099242) — Stuttgart, Germany
 
 ### Celonis

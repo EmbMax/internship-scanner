@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-09-25 16:52 UTC_
+_Last updated: 2026-09-25 20:20 UTC_
 
-## Automated matches (314)
+## Automated matches (313)
 
 ### Amazon
 - [Program Manager Intern 6 Months - 2027 ](https://www.amazon.jobs/en/jobs/10558945/program-manager-intern-6-months-2027) — Berlin, Berlin, DEU
@@ -18,7 +18,6 @@ _Last updated: 2026-09-25 16:52 UTC_
 - [Praktikum im Bereich Logistik - Berlin - Start 2027](https://www.amazon.jobs/en/jobs/10544234/praktikum-im-bereich-logistik-berlin-start-2027) — Berlin, Berlin, DEU
 - [Praktikum im Bereich Logistik - München - 2027](https://www.amazon.jobs/en/jobs/10541924/praktikum-im-bereich-logistik-munchen-2027) — Munich, Bavaria, DEU
 - [Operations Engineering Intern -  start date Q3 2027 ](https://www.amazon.jobs/en/jobs/10541498/operations-engineering-intern-start-date-q3-2027) — Berlin, Berlin, DEU
-- [Operations Engineering Intern -  start date Q1 2027 ](https://www.amazon.jobs/en/jobs/10541497/operations-engineering-intern-start-date-q1-2027) — Berlin, Berlin, DEU
 
 ### Bosch
 - [Pflichtpraktikum im Bereich Benchmark Consulting](https://jobs.smartrecruiters.com/BoschGroup/744000151840555) — Leonberg, Germany

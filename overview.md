@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-09-25 20:20 UTC_
+_Last updated: 2026-09-25 23:54 UTC_
 
-## Automated matches (313)
+## Automated matches (314)
 
 ### Amazon
 - [Program Manager Intern 6 Months - 2027 ](https://www.amazon.jobs/en/jobs/10558945/program-manager-intern-6-months-2027) — Berlin, Berlin, DEU
@@ -328,6 +328,9 @@ _Last updated: 2026-09-25 20:20 UTC_
 ### Nvidia
 - [Software Engineering Intern — Replay Tooling and Test Automation - Autonomous Driving](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern---Replay-Tooling---Test-Automation--Autonomous-Driving_JR2022086) — Germany, Munich
 
+### Salesforce
+- [Sales Intern (North)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Germany---Munich/Sales-Intern--North-_JR335815) — Germany - Munich
+
 ### Zalando
 - [Intern Buying & Partner Consultant (all genders)](https://zalando.wd3.myworkdayjobs.com/ZalandoSiteWD/job/Berlin/Intern-Buying---Partner-Consultant--all-genders-_2725313-1) — Berlin
 
@@ -345,7 +348,7 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Continental](https://jobs.continental.com/en/search-jobs/Germany/)
 - [DeepL](https://jobs.deepl.com/)
 - [Deutsche Telekom](https://careers.telekom.com/en/jobs?query=intern)
-- [Google](https://www.google.com/about/careers/applications/jobs/results?target_level=INTERN&location=Germany)
+- [Google](https://www.google.com/about/careers/applications/jobs/results?target_level=INTERN&location=Germany) — 3 internship mention(s) on page
 - [IBM](https://www.ibm.com/careers/search?field_keyword_18[0]=Internship&field_keyword_08[0]=Germany)
 - [Infineon](https://www.infineon.com/cms/en/careers/working-at-infineon/students/)
 - [JetBrains Internship Program](https://internship.jetbrains.com/) — 8 internship mention(s) on page

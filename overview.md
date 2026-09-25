@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-09-25 11:27 UTC_
+_Last updated: 2026-09-25 16:52 UTC_
 
-## Automated matches (309)
+## Automated matches (314)
 
 ### Amazon
 - [Program Manager Intern 6 Months - 2027 ](https://www.amazon.jobs/en/jobs/10558945/program-manager-intern-6-months-2027) — Berlin, Berlin, DEU
@@ -21,6 +21,9 @@ _Last updated: 2026-09-25 11:27 UTC_
 - [Operations Engineering Intern -  start date Q1 2027 ](https://www.amazon.jobs/en/jobs/10541497/operations-engineering-intern-start-date-q1-2027) — Berlin, Berlin, DEU
 
 ### Bosch
+- [Pflichtpraktikum im Bereich Benchmark Consulting](https://jobs.smartrecruiters.com/BoschGroup/744000151840555) — Leonberg, Germany
+- [Praktikum in der Produktentwicklung neuer Bremssysteme](https://jobs.smartrecruiters.com/BoschGroup/744000151829679) — Immenstadt im Allgäu, Germany
+- [Praktikum – Fertigungsplanung – Automatisierte Optische Prüfung ](https://jobs.smartrecruiters.com/BoschGroup/744000151829278) — Bamberg, Germany
 - [Praktikum im Bereich Sales Performance Management](https://jobs.smartrecruiters.com/BoschGroup/744000151816009) — Gunzenhausen, Germany
 - [Abschlussarbeit Kreislaufwirtschaft](https://jobs.smartrecruiters.com/BoschGroup/744000151810599) — Reutlingen, Germany
 - [Pflichtpraktikum SAP-Prozessabläufe in S/4](https://jobs.smartrecruiters.com/BoschGroup/744000151791635) — Lohr am Main, Germany
@@ -309,13 +312,15 @@ _Last updated: 2026-09-25 11:27 UTC_
 - [Field Marketing (DACH Region) Intern](https://job-boards.greenhouse.io/celonis/jobs/7998271003?gh_jid=7998271003) — Munich, Germany
 - [Field Marketing (DACH Region) Working Student](https://job-boards.greenhouse.io/celonis/jobs/8002256003?gh_jid=8002256003) — Munich, Germany
 - [Intern Deployment Engineer - Data & AI](https://job-boards.greenhouse.io/celonis/jobs/7990983003?gh_jid=7990983003) — Munich, Germany
+- [Intern External Communications](https://job-boards.greenhouse.io/celonis/jobs/8005202003?gh_jid=8005202003) — Munich, Germany
 - [Intern Technology Consultant - Data & AI](https://job-boards.greenhouse.io/celonis/jobs/7977924003?gh_jid=7977924003) — Munich, Germany
+- [Working Student External Communications](https://job-boards.greenhouse.io/celonis/jobs/8005144003?gh_jid=8005144003) — Munich, Germany
 
 ### HelloFresh
 - [Culinary Operations Working Student (all genders)](https://careers.hellofresh.com/global/en/job/8210829?gh_jid=8210829) — Berlin, Berlin, Germany
 - [Editorial Operations Intern (all genders)](https://careers.hellofresh.com/global/en/job/8169099?gh_jid=8169099) — Berlin, Berlin, Germany
 - [Menu Planner Working Student (all genders)](https://careers.hellofresh.com/global/en/job/8172859?gh_jid=8172859) — Berlin, Berlin, Germany
-- [Supply Chain Planning Working Student (all genders)](https://careers.hellofresh.com/global/en/job/8230924?gh_jid=8230924) — Berlin, Berlin, Germany
+- [Physical Product Planning Intern (all genders)](https://careers.hellofresh.com/global/en/job/8232841?gh_jid=8232841) — Berlin, Berlin, Germany
 - [Werkstudent Rezeptmanagement (all genders)](https://careers.hellofresh.com/global/en/job/8226101?gh_jid=8226101) — Berlin, Berlin, Germany
 
 ### Helsing

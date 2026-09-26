@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-09-26 19:37 UTC_
+_Last updated: 2026-09-26 22:31 UTC_
 
-## Automated matches (314)
+## Automated matches (313)
 
 ### Amazon
 - [Program Manager Intern 6 Months - 2027 ](https://www.amazon.jobs/en/jobs/10558945/program-manager-intern-6-months-2027) — Berlin, Berlin, DEU
@@ -330,9 +330,6 @@ _Last updated: 2026-09-26 19:37 UTC_
 
 ### Salesforce
 - [Sales Intern (North)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Germany---Munich/Sales-Intern--North-_JR335815) — Germany - Munich
-
-### Zalando
-- [Intern Buying & Partner Consultant (all genders)](https://zalando.wd3.myworkdayjobs.com/ZalandoSiteWD/job/Berlin/Intern-Buying---Partner-Consultant--all-genders-_2725313-1) — Berlin
 
 ## Watched pages (23)
 

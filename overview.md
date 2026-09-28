@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-09-27 22:58 UTC_
+_Last updated: 2026-09-28 13:18 UTC_
 
-## Automated matches (313)
+## Automated matches (314)
 
 ### Amazon
 - [Program Manager Intern 6 Months - 2027 ](https://www.amazon.jobs/en/jobs/10558945/program-manager-intern-6-months-2027) — Berlin, Berlin, DEU
@@ -17,9 +17,15 @@ _Last updated: 2026-09-27 22:58 UTC_
 - [Praktikum im Bereich Logistik - Berlin - Start 2027](https://www.amazon.jobs/en/jobs/10544240/praktikum-im-bereich-logistik-berlin-start-2027) — Berlin, Berlin, DEU
 - [Praktikum im Bereich Logistik - Berlin - Start 2027](https://www.amazon.jobs/en/jobs/10544234/praktikum-im-bereich-logistik-berlin-start-2027) — Berlin, Berlin, DEU
 - [Praktikum im Bereich Logistik - München - 2027](https://www.amazon.jobs/en/jobs/10541924/praktikum-im-bereich-logistik-munchen-2027) — Munich, Bavaria, DEU
-- [Operations Engineering Intern -  start date Q3 2027 ](https://www.amazon.jobs/en/jobs/10541498/operations-engineering-intern-start-date-q3-2027) — Berlin, Berlin, DEU
 
 ### Bosch
+- [Praktikum Marketing - Event- und Messemanagement](https://jobs.smartrecruiters.com/BoschGroup/744000152163319) — Karlsruhe, Germany
+- [Praktikum im Bereich Standortkommunikation/interne und externe Kommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000152162949) — Eisenach, Germany
+- [Pflichtpraktikum im Bereich Kommunikation und Design](https://jobs.smartrecruiters.com/BoschGroup/744000152156679) — Gerlingen, Germany
+- [Pflichtpraktikum im Betrieblichen Gesundheitsmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000152134515) — Gerlingen, Germany
+- [Praktikum in der Entwicklung mechanischer Fertigungstechnologien](https://jobs.smartrecruiters.com/BoschGroup/744000152135689) — Immenstadt im Allgäu, Germany
+- [Praktikum im Projektmanagement Einkauf New Braking Systems](https://jobs.smartrecruiters.com/BoschGroup/744000152113000) — Abstatt, Germany
+- [Abschlussarbeit experimentelle Untersuchung und Optimierung der akustischen Eigenschaften eines Luftkühlsystems für Elektronik](https://jobs.smartrecruiters.com/BoschGroup/744000152111769) — Renningen, Germany
 - [Pflichtpraktikum im Bereich Benchmark Consulting](https://jobs.smartrecruiters.com/BoschGroup/744000151840555) — Leonberg, Germany
 - [Praktikum in der Produktentwicklung neuer Bremssysteme](https://jobs.smartrecruiters.com/BoschGroup/744000151829679) — Immenstadt im Allgäu, Germany
 - [Praktikum – Fertigungsplanung – Automatisierte Optische Prüfung ](https://jobs.smartrecruiters.com/BoschGroup/744000151829278) — Bamberg, Germany
@@ -60,7 +66,6 @@ _Last updated: 2026-09-27 22:58 UTC_
 - [Werkstudent:in – Service Design mit Fokus auf Customer Journey Management bei Bosch eBike Systems (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000150984090) — Frankfurt am Main, Germany
 - [Working Student – Service Design with a Customer Journey Management Focus at Bosch eBike Systems (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000150986869) — Frankfurt am Main, Germany
 - [Werkstudent in der SiC-Epitaxie (w/m/div.) ](https://jobs.smartrecruiters.com/BoschGroup/744000150950859) — Reutlingen, Germany
-- [Pflichtpraktikum im Betrieblichen Gesundheitsmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000150935879) — Gerlingen, Germany
 - [Werkstudent für das Thema Klimawandel (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000150934829) — Berlin, Germany
 - [Pflichtpraktikum im weltweiten Angebotscontrolling](https://jobs.smartrecruiters.com/BoschGroup/744000150703210) — Stuttgart, Germany
 - [Praktikum im Vertriebscontrolling für den Bereich Projekte/Key Account-Kunden](https://jobs.smartrecruiters.com/BoschGroup/744000150701039) — München, Germany
@@ -232,7 +237,6 @@ _Last updated: 2026-09-27 22:58 UTC_
 - [Praktikum im Bereich HR – Training & Digital Learning](https://jobs.smartrecruiters.com/BoschGroup/744000139301305) — Stuttgart, Germany
 - [Pflichtpraktikum im Bereich KI-Portfolio & Wissensmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000139206679) — Stuttgart, Germany
 - [Pflichtpraktikum im Key Account Management ](https://jobs.smartrecruiters.com/BoschGroup/744000138809069) — Hamburg, Germany
-- [Werkstudent im Bereich Vertrieb und Technik (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000138314349) — Augsburg, Germany
 - [Praktikum im Vertrieb für Automatisierungssoftware](https://jobs.smartrecruiters.com/BoschGroup/744000138091211) — Ulm, Germany
 - [Praktikum Business Operations Connected Parking](https://jobs.smartrecruiters.com/BoschGroup/744000138043309) — Frankfurt am Main, Germany
 - [Pflichtpraktikum in der Automatisierung der Prozessentwicklung mit agentischer KI in der Fertigung (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000137824828) — Renningen, Germany
@@ -265,7 +269,6 @@ _Last updated: 2026-09-27 22:58 UTC_
 - [Praktikum in der Entwicklung eines Simulations-Tools zur Optimierung der Dynamik und Akustik in Hydrostaten                     ](https://jobs.smartrecruiters.com/BoschGroup/744000135018834) — Horb am Neckar, Germany
 - [Werkstudent Projektleitung für IC Entwicklung (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000134983169) — Reutlingen, Germany
 - [ Pflichtpraktikum für Digitalisierungsprojekte im Fertigungsumfeld](https://jobs.smartrecruiters.com/BoschGroup/744000134982764) — Immenstadt im Allgäu, Germany
-- [Master Thesis Ambient Sensing for Digital Health Biomarkers](https://jobs.smartrecruiters.com/BoschGroup/744000134982085) — Renningen, Germany
 - [Pflichtpraktikum in Media Relations  ](https://jobs.smartrecruiters.com/BoschGroup/744000134825889) — Gerlingen, Germany
 - [Abschlussarbeit Entwicklung eines hochdynamischen Inertialmesssystems für Kraftfahrzeuge](https://jobs.smartrecruiters.com/BoschGroup/744000134815539) — Renningen, Germany
 - [Pflichtpraktikum in der Entwicklung von DC- und EC-Motoren für elektrische Bremsregelsysteme](https://jobs.smartrecruiters.com/BoschGroup/744000134786239) — Bühl, Germany
@@ -303,7 +306,6 @@ _Last updated: 2026-09-27 22:58 UTC_
 - [Praktikum in der Entwicklung von Luft-Wasser-Wärmepumpen](https://jobs.smartrecruiters.com/BoschGroup/744000125259459) — Wernau (Neckar), Germany
 - [Pflichtpraktikum in der Entwicklung und Konstruktion](https://jobs.smartrecruiters.com/BoschGroup/744000124642375) — Bietigheim-Bissingen, Germany
 - [Pflichtpraktikum im Operativen Sicherheitsmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000122399669) — Renningen, Germany
-- [Praktikum im Bereich Standortkommunikation/interne und externe Kommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000121940337) — Eisenach, Germany
 - [Praktikum Datenanalyse und Softwaremonitoring](https://jobs.smartrecruiters.com/BoschGroup/744000104910695) — Stuttgart, Germany
 - [Werkstudent im Bereich Data Protection Applications (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/743999976099242) — Stuttgart, Germany
 
@@ -319,7 +321,6 @@ _Last updated: 2026-09-27 22:58 UTC_
 - [Culinary Operations Working Student (all genders)](https://careers.hellofresh.com/global/en/job/8210829?gh_jid=8210829) — Berlin, Berlin, Germany
 - [Editorial Operations Intern (all genders)](https://careers.hellofresh.com/global/en/job/8169099?gh_jid=8169099) — Berlin, Berlin, Germany
 - [Menu Planner Working Student (all genders)](https://careers.hellofresh.com/global/en/job/8172859?gh_jid=8172859) — Berlin, Berlin, Germany
-- [Physical Product Planning Intern (all genders)](https://careers.hellofresh.com/global/en/job/8232841?gh_jid=8232841) — Berlin, Berlin, Germany
 - [Werkstudent Rezeptmanagement (all genders)](https://careers.hellofresh.com/global/en/job/8226101?gh_jid=8226101) — Berlin, Berlin, Germany
 
 ### Helsing

@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-09-29 12:25 UTC_
+_Last updated: 2026-09-29 18:31 UTC_
 
-## Automated matches (303)
+## Automated matches (305)
 
 ### Amazon
 - [Program Manager Working Student 2027](https://www.amazon.jobs/en/jobs/10562381/program-manager-working-student-2027) — Munich, Bavaria, DEU
@@ -17,6 +17,9 @@ _Last updated: 2026-09-29 12:25 UTC_
 - [General Marketing Manager Intern- 2027](https://www.amazon.jobs/en/jobs/10553316/general-marketing-manager-intern-2027) — Munich, Bavaria, DEU
 
 ### Bosch
+- [Praktikum im Bereich Einkauf - Elektronik](https://jobs.smartrecruiters.com/BoschGroup/744000152443945) — Wernau (Neckar), Germany
+- [Praktikum in der Transportlogistik](https://jobs.smartrecruiters.com/BoschGroup/744000152427823) — Karlsruhe, Germany
+- [Praktikum in der Softwareentwicklung – Low-Code oder Rich-Code](https://jobs.smartrecruiters.com/BoschGroup/744000152410271) — Blaichach, Germany
 - [Pflichtpraktikum im Bereich Softwareentwicklung (Full-Stack)](https://jobs.smartrecruiters.com/BoschGroup/744000152402639) — Stuttgart, Germany
 - [Pflichtpraktikum in Social Media](https://jobs.smartrecruiters.com/BoschGroup/744000152399259) — Gerlingen, Germany
 - [Pflichtpraktikum in der Planungslogistik](https://jobs.smartrecruiters.com/BoschGroup/744000152379990) — Waiblingen, Germany
@@ -215,7 +218,6 @@ _Last updated: 2026-09-29 12:25 UTC_
 - [Praktikum Marketing und Vertrieb - Werkstattausrüstung](https://jobs.smartrecruiters.com/BoschGroup/744000141860214) — Karlsruhe, Germany
 - [Werkstudent in der Digitalen Bildung - webbasierte Trainings (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000141846890) — Plochingen, Germany
 - [Pflichtpraktikum im Bereich neuartiger By-Wire-Lenksysteme](https://jobs.smartrecruiters.com/BoschGroup/744000141843119) — Renningen, Germany
-- [Praktikum im Bereich Einkauf - Elektronik](https://jobs.smartrecruiters.com/BoschGroup/744000141698999) — Wernau (Neckar), Germany
 - [Praktikum New Business und Prozessmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000141665619) — Murrhardt, Germany
 - [Pflichtpraktikum in der Full-Stack-Entwicklung zur Release-Automatisierung von Embedded-Middleware-Software im Automobilbereich (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000141479585) — Abstatt, Germany
 - [Mandatory Internship Full-Stack Development for Release Automation of Automotive Embedded Middleware Software](https://jobs.smartrecruiters.com/BoschGroup/744000141476667) — Abstatt, Germany
@@ -326,14 +328,14 @@ These employers have no usable job API, so their career pages are monitored for 
 - [AMD](https://careers.amd.com/careers-home/jobs?country=Germany&tags2=Intern)
 - [Adobe](https://careers.adobe.com/us/en/search-results?keywords=intern&location=Germany)
 - [Aleph Alpha](https://alephalpha.jobs.personio.de/)
-- [Apple](https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU) — 8 internship mention(s) on page
+- [Apple](https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU) — 12 internship mention(s) on page
 - [BMW Group](https://www.bmwgroup.jobs/de/en/jobfinder.html?fq=jobLevel:(%22Internship%22%20OR%20%22Student%22))
 - [CARIAD (VW Software)](https://cariad.technology/de/en/career/jobs.html)
 - [Cisco](https://jobs.cisco.com/jobs/SearchJobs/intern?locationsstring=Germany)
 - [Continental](https://jobs.continental.com/en/search-jobs/Germany/)
 - [DeepL](https://jobs.deepl.com/)
 - [Deutsche Telekom](https://careers.telekom.com/en/jobs?query=intern)
-- [Google](https://www.google.com/about/careers/applications/jobs/results?target_level=INTERN&location=Germany) — 3 internship mention(s) on page
+- [Google](https://www.google.com/about/careers/applications/jobs/results?target_level=INTERN&location=Germany)
 - [IBM](https://www.ibm.com/careers/search?field_keyword_18[0]=Internship&field_keyword_08[0]=Germany)
 - [Infineon](https://www.infineon.com/cms/en/careers/working-at-infineon/students/)
 - [JetBrains Internship Program](https://internship.jetbrains.com/) — 8 internship mention(s) on page
@@ -346,3 +348,9 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Siemens](https://jobs.siemens.com/careers?query=intern&location=Germany)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 - [TikTok / ByteDance](https://lifeattiktok.com/search?location_code_list=1108443&recruitment_id_list=202)
+
+## Sources that failed this run (1)
+
+These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
+
+- **JetBrains**: ReadTimeout: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Read timed out. (read timeout=20)

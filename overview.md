@@ -1,6 +1,6 @@
 # Germany internship overview
 
-_Last updated: 2026-09-29 18:31 UTC_
+_Last updated: 2026-09-29 22:53 UTC_
 
 ## Automated matches (305)
 
@@ -348,9 +348,3 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Siemens](https://jobs.siemens.com/careers?query=intern&location=Germany)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 - [TikTok / ByteDance](https://lifeattiktok.com/search?location_code_list=1108443&recruitment_id_list=202)
-
-## Sources that failed this run (1)
-
-These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
-
-- **JetBrains**: ReadTimeout: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Read timed out. (read timeout=20)

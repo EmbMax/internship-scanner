@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-09-30 12:10 UTC_
+_Last updated: 2026-09-30 18:19 UTC_
 
-## Automated matches (308)
+## Automated matches (306)
 
 ### Amazon
 - [Program Manager Working Student 2027](https://www.amazon.jobs/en/jobs/10562381/program-manager-working-student-2027) — Munich, Bavaria, DEU
@@ -158,7 +158,6 @@ _Last updated: 2026-09-30 12:10 UTC_
 - [Praktikum im Bereich Marketing und Kommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000147423359) — München, Germany
 - [Master Thesis Stability Analysis of Running-In Processes Using Entropy-Based Methods](https://jobs.smartrecruiters.com/BoschGroup/744000147214099) — Renningen, Germany
 - [Pflichtpraktikum Kommunikation & Transformation in der Elektromobilität](https://jobs.smartrecruiters.com/BoschGroup/744000147191629) — Schwieberdingen, Germany
-- [Werkstudent im Bereich Mechanische Simulation für Bosch eBike Systems (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000147175004) — Reutlingen, Germany
 - [Master Thesis AI-based Sensorless Edrive Control](https://jobs.smartrecruiters.com/BoschGroup/744000147155080) — Renningen, Germany
 - [Mandatory Internship Packaging Purchasing](https://jobs.smartrecruiters.com/BoschGroup/744000147012239) — Stuttgart, Germany
 - [Werkstudent Service Management & Kommunikation (w/m/div.) ](https://jobs.smartrecruiters.com/BoschGroup/744000146977039) — Wetzlar, Germany
@@ -277,7 +276,6 @@ _Last updated: 2026-09-30 12:10 UTC_
 - [Pflichtpraktikum im Change Management & Organisationsentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000133548872) — Stuttgart, Germany
 - [Praktikum in der Film- und Videokommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000133504109) — Stuttgart, Germany
 - [Pflichtpraktikum im Bereich Konzernstrategie](https://jobs.smartrecruiters.com/BoschGroup/744000133013224) — Gerlingen, Germany
-- [Praktikum in der Technologieentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000132819605) — Elchingen, Germany
 - [Pflichtpraktikum in der Führungskräfteentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000132629700) — Gerlingen, Germany
 - [Mandatory Internship in Automation of Process Development with Agentic AI in Manufacturing](https://jobs.smartrecruiters.com/BoschGroup/744000132590903) — Renningen, Germany
 - [Werkstudent*in in der Hardware-Prototypenentwicklung und -entwicklung (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000132194761) — Kusterdingen, Germany
@@ -331,7 +329,7 @@ These employers have no usable job API, so their career pages are monitored for 
 - [AMD](https://careers.amd.com/careers-home/jobs?country=Germany&tags2=Intern)
 - [Adobe](https://careers.adobe.com/us/en/search-results?keywords=intern&location=Germany)
 - [Aleph Alpha](https://alephalpha.jobs.personio.de/)
-- [Apple](https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU) — 12 internship mention(s) on page
+- [Apple](https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU) — 14 internship mention(s) on page
 - [BMW Group](https://www.bmwgroup.jobs/de/en/jobfinder.html?fq=jobLevel:(%22Internship%22%20OR%20%22Student%22))
 - [CARIAD (VW Software)](https://cariad.technology/de/en/career/jobs.html)
 - [Cisco](https://jobs.cisco.com/jobs/SearchJobs/intern?locationsstring=Germany)

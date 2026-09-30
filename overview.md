@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-09-29 22:53 UTC_
+_Last updated: 2026-09-30 12:10 UTC_
 
-## Automated matches (305)
+## Automated matches (308)
 
 ### Amazon
 - [Program Manager Working Student 2027](https://www.amazon.jobs/en/jobs/10562381/program-manager-working-student-2027) — Munich, Bavaria, DEU
@@ -17,6 +17,14 @@ _Last updated: 2026-09-29 22:53 UTC_
 - [General Marketing Manager Intern- 2027](https://www.amazon.jobs/en/jobs/10553316/general-marketing-manager-intern-2027) — Munich, Bavaria, DEU
 
 ### Bosch
+- [Praktikum im Bereich Human Resources](https://jobs.smartrecruiters.com/BoschGroup/744000152649229) — Wetzlar, Germany
+- [Pflichtpraktikum Software Development für datenbasierte Anwendungen im industriellen Umfeld](https://jobs.smartrecruiters.com/BoschGroup/744000152648009) — Bühl, Germany
+- [Pflichtpraktikum in Human Resources bei Bosch Global Real Estate](https://jobs.smartrecruiters.com/BoschGroup/744000152643746) — Gerlingen, Germany
+- [Master Thesis Agentic AI System for a Semiconductor Database](https://jobs.smartrecruiters.com/BoschGroup/744000152642229) — Renningen, Germany
+- [Praktikum im Einkauf mit Schwerpunkt Projekteinkauf](https://jobs.smartrecruiters.com/BoschGroup/744000152636659) — Stuttgart, Germany
+- [Pflichtpraktikum Product Compliance and Environment, Health and Safety ](https://jobs.smartrecruiters.com/BoschGroup/744000152626969) — Würzburg, Germany
+- [Pflichtpraktikum in der Fertigungsplanung - ECA](https://jobs.smartrecruiters.com/BoschGroup/744000152619939) — Bühl, Germany
+- [Pflichtpraktikum in Bosch Management Consulting](https://jobs.smartrecruiters.com/BoschGroup/744000152586579) — Ludwigsburg, Germany
 - [Praktikum im Bereich Einkauf - Elektronik](https://jobs.smartrecruiters.com/BoschGroup/744000152443945) — Wernau (Neckar), Germany
 - [Praktikum in der Transportlogistik](https://jobs.smartrecruiters.com/BoschGroup/744000152427823) — Karlsruhe, Germany
 - [Praktikum in der Softwareentwicklung – Low-Code oder Rich-Code](https://jobs.smartrecruiters.com/BoschGroup/744000152410271) — Blaichach, Germany
@@ -95,8 +103,6 @@ _Last updated: 2026-09-29 22:53 UTC_
 - [Pflichtpraktikum Data Engineering & Data Analytics im Akustik-Testing](https://jobs.smartrecruiters.com/BoschGroup/744000149861229) — Bühlertal, Germany
 - [Master Thesis Impact of Operating Conditions on Membrane Degradation in PEM Water Electrolysis](https://jobs.smartrecruiters.com/BoschGroup/744000149846619) — Renningen, Germany
 - [Pflichtpraktikum im Lean Management](https://jobs.smartrecruiters.com/BoschGroup/744000149838109) — Bühl, Germany
-- [Working Student in Innovation Management (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000149831414) — Kusterdingen, Germany
-- [Werkstudent im Bereich Innovationsmanagement (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000149831349) — Kusterdingen, Germany
 - [Pflichtpraktikum in der Entwicklung - Versuche und Prozesse](https://jobs.smartrecruiters.com/BoschGroup/744000149807720) — Schwäbisch Gmünd, Germany
 - [Working Student in Automotive Security (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000149794345) — Stuttgart, Germany
 - [Werkstudent*in im Bereich Automotive Security (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000149647900) — Stuttgart, Germany
@@ -150,8 +156,6 @@ _Last updated: 2026-09-29 22:53 UTC_
 - [Praktikum Beschaffungsplanung in der Logistik (Supply Chain)](https://jobs.smartrecruiters.com/BoschGroup/744000147439805) — Ansbach, Germany
 - [Praktikum in Digital Order Management ](https://jobs.smartrecruiters.com/BoschGroup/744000147437759) — Lohr am Main, Germany
 - [Praktikum im Bereich Marketing und Kommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000147423359) — München, Germany
-- [Abschlussarbeit im Sales Customer Team bei Mercedes-Benz Automotive (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000147255319) — Leonberg, Germany
-- [Thesis in Sales Customer Team at Mercedes-Benz Automotive](https://jobs.smartrecruiters.com/BoschGroup/744000147251197) — Leonberg, Germany
 - [Master Thesis Stability Analysis of Running-In Processes Using Entropy-Based Methods](https://jobs.smartrecruiters.com/BoschGroup/744000147214099) — Renningen, Germany
 - [Pflichtpraktikum Kommunikation & Transformation in der Elektromobilität](https://jobs.smartrecruiters.com/BoschGroup/744000147191629) — Schwieberdingen, Germany
 - [Werkstudent im Bereich Mechanische Simulation für Bosch eBike Systems (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000147175004) — Reutlingen, Germany
@@ -251,7 +255,6 @@ _Last updated: 2026-09-29 22:53 UTC_
 - [Werkstudent in der technischen Kommunikation (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000136194219) — Stuttgart, Germany
 - [Praktikum Strategische Organisationsentwicklung und Change Management](https://jobs.smartrecruiters.com/BoschGroup/744000136174158) — Lohr am Main, Germany
 - [Pflichtpraktikum im Vertrieb - Key-Account-Bereich für Mercedes-Benz](https://jobs.smartrecruiters.com/BoschGroup/744000136171236) — Stuttgart, Germany
-- [Pflichtpraktikum Product Compliance and Environment, Health and Safety ](https://jobs.smartrecruiters.com/BoschGroup/744000135991630) — Würzburg, Germany
 - [Pflichtpraktikum HR Digital Content Management](https://jobs.smartrecruiters.com/BoschGroup/744000135969050) — Gerlingen, Germany
 - [Werkstudent im Bereich technisches Zeichnen (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000135754989) — Köln, Germany
 - [Praktikum Versuche und Berechnungen im Bereich Wälzermüdung und Tribologie](https://jobs.smartrecruiters.com/BoschGroup/744000135725022) — Renningen, Germany

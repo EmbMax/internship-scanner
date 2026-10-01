@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-09-30 22:52 UTC_
+_Last updated: 2026-10-01 12:44 UTC_
 
-## Automated matches (306)
+## Automated matches (304)
 
 ### Amazon
 - [Program Manager Working Student 2027](https://www.amazon.jobs/en/jobs/10562381/program-manager-working-student-2027) — Munich, Bavaria, DEU
@@ -10,13 +10,18 @@ _Last updated: 2026-09-30 22:52 UTC_
 - [Account Representative Intern, Early Career - 2027](https://www.amazon.jobs/en/jobs/10557548/account-representative-intern-early-career-2027) — Munich, Bavaria, DEU
 - [Account Representative Intern 6 months](https://www.amazon.jobs/en/jobs/10557497/account-representative-intern-6-months) — Berlin, Berlin, DEU
 - [Process Improvement Specialist Intern - 2027  ](https://www.amazon.jobs/en/jobs/10555801/process-improvement-specialist-intern-2027) — Munich, Bavaria, DEU
+- [Financial Analyst Intern 2027](https://www.amazon.jobs/en/jobs/10554485/financial-analyst-intern-2027) — Munich, Bavaria, DEU
 - [Construction Manager Intern (6 months) - 2027](https://www.amazon.jobs/en/jobs/10554440/construction-manager-intern-6-months-2027) — Berlin, Berlin, DEU
 - [Operations Human Resources Partner Intern (6 Months) - 2027](https://www.amazon.jobs/en/jobs/10554575/operations-human-resources-partner-intern-6-months-2027) — Munich, Bavaria, DEU
 - [Operations Human Resources Partner Intern (6 Months) - 2027](https://www.amazon.jobs/en/jobs/10553670/operations-human-resources-partner-intern-6-months-2027) — Leipzig, Saxony, DEU
+- [Financial Analyst Working Student 2027](https://www.amazon.jobs/en/jobs/10554375/financial-analyst-working-student-2027) — Munich, Bavaria, DEU
 - [MBA/MSc / MEng Leadership Internship 2027 Germany](https://www.amazon.jobs/en/jobs/10554336/mba-msc-meng-leadership-internship-2027-germany) — Leipzig, Saxony, DEU
 - [General Marketing Manager Intern- 2027](https://www.amazon.jobs/en/jobs/10553316/general-marketing-manager-intern-2027) — Munich, Bavaria, DEU
 
 ### Bosch
+- [Master Thesis Physically Informed Machine Learning Based System Identification in MEMS Gyroscopes](https://jobs.smartrecruiters.com/BoschGroup/744000152913528) — Reutlingen, Germany
+- [Praktikum in der Fertigungsplanung der Nachfolgegeneration Integrated Power Brake 2](https://jobs.smartrecruiters.com/BoschGroup/744000152870669) — Immenstadt im Allgäu, Germany
+- [Praktikum Technischer Einkauf](https://jobs.smartrecruiters.com/BoschGroup/744000152856093) — Lollar, Germany
 - [Praktikum im Bereich Human Resources](https://jobs.smartrecruiters.com/BoschGroup/744000152649229) — Wetzlar, Germany
 - [Pflichtpraktikum Software Development für datenbasierte Anwendungen im industriellen Umfeld](https://jobs.smartrecruiters.com/BoschGroup/744000152648009) — Bühl, Germany
 - [Pflichtpraktikum in Human Resources bei Bosch Global Real Estate](https://jobs.smartrecruiters.com/BoschGroup/744000152643746) — Gerlingen, Germany
@@ -67,7 +72,6 @@ _Last updated: 2026-09-30 22:52 UTC_
 - [Praktikum im Bereich Human Resources](https://jobs.smartrecruiters.com/BoschGroup/744000151314379) — Horb am Neckar, Germany
 - [Pflichtpraktikum im operativen und strategischen Controlling](https://jobs.smartrecruiters.com/BoschGroup/744000151302274) — Stuttgart, Germany
 - [Master Thesis Data-Driven Identification and Forecasting of Thermal Flexibility in Residential Heat Pump Systems](https://jobs.smartrecruiters.com/BoschGroup/744000151297029) — Renningen, Germany
-- [Internship Machine Learning for Predictive Reliability Analytics - Heat Pumps](https://jobs.smartrecruiters.com/BoschGroup/744000151296789) — Wernau (Neckar), Germany
 - [Pflichtpraktikum im kommerziellen Einkauf](https://jobs.smartrecruiters.com/BoschGroup/744000151295609) — Stuttgart, Germany
 - [Werkstudent (w/m/div.) im Bereich International Product Business – Standort Verl](https://jobs.smartrecruiters.com/BoschGroup/744000151040679) — Verl, Germany
 - [Pflichtpraktikum im strategischen Einkauf von Logistikdienstleistungen (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000151019814) — Stuttgart, Germany
@@ -180,8 +184,6 @@ _Last updated: 2026-09-30 22:52 UTC_
 - [Internship Global Area Sales and Distribution Management](https://jobs.smartrecruiters.com/BoschGroup/744000146185085) — Ulm, Germany
 - [Werkstudent für den Bereich Bildung (w/m/div.) ](https://jobs.smartrecruiters.com/BoschGroup/744000146175280) — Berlin, Germany
 - [Praktikum Agile Transformation](https://jobs.smartrecruiters.com/BoschGroup/744000146161040) — Ulm, Germany
-- [Pflichtpraktikum im Controlling – Schwerpunkt BU-Strategie & Digitalisierung (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000145959909) — Schwäbisch Gmünd, Germany
-- [Mandatory Internship Controlling - Focus BU Strategy & Digitalization](https://jobs.smartrecruiters.com/BoschGroup/744000145959789) — Schwäbisch Gmünd, Germany
 - [Praktikum Assistenz im Management des Senior Vice Presidents der Business Unit Building Solutions](https://jobs.smartrecruiters.com/BoschGroup/744000145953049) — München, Germany
 - [Praktikum Gestaltung Web Based Trainings / e-Learning Inhalte](https://jobs.smartrecruiters.com/BoschGroup/744000145942659) — Dresden, Germany
 - [Pflichtpraktikum Data Engineering – CAD-Visualisierung ](https://jobs.smartrecruiters.com/BoschGroup/744000145898759) — Renningen, Germany
@@ -224,7 +226,6 @@ _Last updated: 2026-09-30 22:52 UTC_
 - [Praktikum New Business und Prozessmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000141665619) — Murrhardt, Germany
 - [Pflichtpraktikum in der Full-Stack-Entwicklung zur Release-Automatisierung von Embedded-Middleware-Software im Automobilbereich (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000141479585) — Abstatt, Germany
 - [Mandatory Internship Full-Stack Development for Release Automation of Automotive Embedded Middleware Software](https://jobs.smartrecruiters.com/BoschGroup/744000141476667) — Abstatt, Germany
-- [Master Thesis Physically Informed Machine Learning Based System Identification in MEMS Gyroscopes](https://jobs.smartrecruiters.com/BoschGroup/744000141467579) — Reutlingen, Germany
 - [Praktikum im Bereich technisches Marketing (Technical Content Creation) ](https://jobs.smartrecruiters.com/BoschGroup/744000141466979) — Schwäbisch Gmünd, Germany
 - [Praktikum Produktions- und Logistikmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000141217076) — Reutlingen, Germany
 - [Praktikum in der Technologieentwicklung – KI-basierte Sensorauswertung](https://jobs.smartrecruiters.com/BoschGroup/744000140897752) — Reutlingen, Germany
@@ -252,7 +253,6 @@ _Last updated: 2026-09-30 22:52 UTC_
 - [Werkstudent im Bereich Software Quality Engineering / Software Testing (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000136441454) — Gießen, Germany
 - [Pflichtpraktikum im Bereich Technischer Service / Instandhaltung](https://jobs.smartrecruiters.com/BoschGroup/744000136200339) — Bühl, Germany
 - [Werkstudent in der technischen Kommunikation (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000136194219) — Stuttgart, Germany
-- [Praktikum Strategische Organisationsentwicklung und Change Management](https://jobs.smartrecruiters.com/BoschGroup/744000136174158) — Lohr am Main, Germany
 - [Pflichtpraktikum im Vertrieb - Key-Account-Bereich für Mercedes-Benz](https://jobs.smartrecruiters.com/BoschGroup/744000136171236) — Stuttgart, Germany
 - [Pflichtpraktikum HR Digital Content Management](https://jobs.smartrecruiters.com/BoschGroup/744000135969050) — Gerlingen, Germany
 - [Werkstudent im Bereich technisches Zeichnen (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000135754989) — Köln, Germany
@@ -304,8 +304,6 @@ _Last updated: 2026-09-30 22:52 UTC_
 - [Werkstudent im Bereich Data Protection Applications (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/743999976099242) — Stuttgart, Germany
 
 ### Celonis
-- [Field Marketing (DACH Region) Intern](https://job-boards.greenhouse.io/celonis/jobs/7998271003?gh_jid=7998271003) — Munich, Germany
-- [Field Marketing (DACH Region) Working Student](https://job-boards.greenhouse.io/celonis/jobs/8002256003?gh_jid=8002256003) — Munich, Germany
 - [Intern Deployment Engineer - Data & AI](https://job-boards.greenhouse.io/celonis/jobs/7990983003?gh_jid=7990983003) — Munich, Germany
 - [Intern External Communications](https://job-boards.greenhouse.io/celonis/jobs/8005202003?gh_jid=8005202003) — Munich, Germany
 - [Intern Technology Consultant - Data & AI](https://job-boards.greenhouse.io/celonis/jobs/7977924003?gh_jid=7977924003) — Munich, Germany
@@ -329,7 +327,7 @@ These employers have no usable job API, so their career pages are monitored for 
 - [AMD](https://careers.amd.com/careers-home/jobs?country=Germany&tags2=Intern)
 - [Adobe](https://careers.adobe.com/us/en/search-results?keywords=intern&location=Germany)
 - [Aleph Alpha](https://alephalpha.jobs.personio.de/)
-- [Apple](https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU) — 14 internship mention(s) on page
+- [Apple](https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU) — 16 internship mention(s) on page
 - [BMW Group](https://www.bmwgroup.jobs/de/en/jobfinder.html?fq=jobLevel:(%22Internship%22%20OR%20%22Student%22))
 - [CARIAD (VW Software)](https://cariad.technology/de/en/career/jobs.html)
 - [Cisco](https://jobs.cisco.com/jobs/SearchJobs/intern?locationsstring=Germany)

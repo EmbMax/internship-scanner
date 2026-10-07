@@ -1,6 +1,6 @@
 # Germany internship overview
 
-_Last updated: 2026-10-07 12:56 UTC_
+_Last updated: 2026-10-07 19:15 UTC_
 
 ## Automated matches (322)
 
@@ -20,9 +20,9 @@ _Last updated: 2026-10-07 12:56 UTC_
 - [2027 Software Dev Engineer Intern - Germany](https://www.amazon.jobs/en/jobs/10554701/2027-software-dev-engineer-intern-germany) — Berlin, Berlin, DEU
 - [2027 Software Dev Engineer Intern - Germany](https://www.amazon.jobs/en/jobs/10554717/2027-software-dev-engineer-intern-germany) — Berlin, Berlin, DEU
 - [Financial Analyst Intern 2027](https://www.amazon.jobs/en/jobs/10554485/financial-analyst-intern-2027) — Munich, Bavaria, DEU
-- [Construction Manager Intern (6 months) - 2027](https://www.amazon.jobs/en/jobs/10554440/construction-manager-intern-6-months-2027) — Berlin, Berlin, DEU
 
 ### Bosch
+- [Praktikum Change-Management im Facility Management](https://jobs.smartrecruiters.com/BoschGroup/744000154101299) — Dresden, Germany
 - [Pflichtpraktikum im Projektmanagement – Markenstrategie, Wissensmanagement und Digitalisierung](https://jobs.smartrecruiters.com/BoschGroup/744000154089011) — Gerlingen, Germany
 - [Pflichtpraktikum Entwicklung - Kalibrierequipment für Fahrerassistenzsysteme](https://jobs.smartrecruiters.com/BoschGroup/744000154086739) — Plochingen, Germany
 - [Pflichtpraktikum im Bereich Change Management, Kommunikation und Design](https://jobs.smartrecruiters.com/BoschGroup/744000154074936) — Gerlingen, Germany
@@ -343,7 +343,7 @@ These employers have no usable job API, so their career pages are monitored for 
 - [AMD](https://careers.amd.com/careers-home/jobs?country=Germany&tags2=Intern)
 - [Adobe](https://careers.adobe.com/us/en/search-results?keywords=intern&location=Germany)
 - [Aleph Alpha](https://alephalpha.jobs.personio.de/)
-- [Apple](https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU) — 18 internship mention(s) on page
+- [Apple](https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU) — 20 internship mention(s) on page
 - [BMW Group](https://www.bmwgroup.jobs/de/en/jobfinder.html?fq=jobLevel:(%22Internship%22%20OR%20%22Student%22))
 - [CARIAD (VW Software)](https://cariad.technology/de/en/career/jobs.html)
 - [Cisco](https://jobs.cisco.com/jobs/SearchJobs/intern?locationsstring=Germany)

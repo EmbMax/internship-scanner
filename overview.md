@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-10-08 13:04 UTC_
+_Last updated: 2026-10-08 19:44 UTC_
 
-## Automated matches (315)
+## Automated matches (314)
 
 ### Amazon
 - [General Marketing Manager Intern- 2027](https://www.amazon.jobs/en/jobs/10572992/general-marketing-manager-intern-2027) — Munich, Bavaria, DEU
@@ -19,6 +19,7 @@ _Last updated: 2026-10-08 13:04 UTC_
 - [Process Improvement Specialist Intern - 2027  ](https://www.amazon.jobs/en/jobs/10555801/process-improvement-specialist-intern-2027) — Munich, Bavaria, DEU
 
 ### Bosch
+- [Praktikum - Projekt- & Prozessmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000154441820) — Bamberg, Germany
 - [Werkstudent im Bereich Sales Marketing für Bosch eBike Systems (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000154411049) — Reutlingen, Germany
 - [Praktikum Projektmanagement Einkauf eBike](https://jobs.smartrecruiters.com/BoschGroup/744000154410022) — Reutlingen, Germany
 - [Praktikum in der internationalen Logistik – Supply Chain für Halbleiter](https://jobs.smartrecruiters.com/BoschGroup/744000154400299) — Reutlingen, Germany
@@ -156,7 +157,6 @@ _Last updated: 2026-10-08 13:04 UTC_
 - [Master Thesis Impact of Operating Conditions on Membrane Degradation in PEM Water Electrolysis](https://jobs.smartrecruiters.com/BoschGroup/744000149846619) — Renningen, Germany
 - [Pflichtpraktikum im Lean Management](https://jobs.smartrecruiters.com/BoschGroup/744000149838109) — Bühl, Germany
 - [Pflichtpraktikum in der Entwicklung - Versuche und Prozesse](https://jobs.smartrecruiters.com/BoschGroup/744000149807720) — Schwäbisch Gmünd, Germany
-- [Werkstudent Agile Transformation (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000149565399) — Ulm, Germany
 - [Praktikum im Bereich Marketing und Kommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000149536959) — Stuttgart, Germany
 - [Pflichtpraktikum in der Fertigungsplanung Oberflächenbeschichtung](https://jobs.smartrecruiters.com/BoschGroup/744000149517574) — Stuttgart, Germany
 - [Master Thesis Evaluation of Hardware-Accelerated MACsec for Secure gPTP in Automotive TSN Networks](https://jobs.smartrecruiters.com/BoschGroup/744000149348659) — Schwieberdingen, Germany
@@ -218,7 +218,6 @@ _Last updated: 2026-10-08 13:04 UTC_
 - [Praktikum im globalen Vertriebs- und Distributionsmanagement (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000146186329) — Ulm, Germany
 - [Internship Global Area Sales and Distribution Management](https://jobs.smartrecruiters.com/BoschGroup/744000146185085) — Ulm, Germany
 - [Werkstudent für den Bereich Bildung (w/m/div.) ](https://jobs.smartrecruiters.com/BoschGroup/744000146175280) — Berlin, Germany
-- [Praktikum Agile Transformation](https://jobs.smartrecruiters.com/BoschGroup/744000146161040) — Ulm, Germany
 - [Pflichtpraktikum Data Engineering – CAD-Visualisierung ](https://jobs.smartrecruiters.com/BoschGroup/744000145898759) — Renningen, Germany
 - [Abschlussarbeit: Entwicklung einer automatischen Sensorkalibrierung für eine Echtzeit-Messtechnik-Plattform](https://jobs.smartrecruiters.com/BoschGroup/744000145741689) — Homburg, Germany
 - [Mandatory Internship in the international Sales Team for Mercedes-Benz](https://jobs.smartrecruiters.com/BoschGroup/744000145724319) — Leonberg, Germany
@@ -336,7 +335,7 @@ These employers have no usable job API, so their career pages are monitored for 
 - [AMD](https://careers.amd.com/careers-home/jobs?country=Germany&tags2=Intern)
 - [Adobe](https://careers.adobe.com/us/en/search-results?keywords=intern&location=Germany)
 - [Aleph Alpha](https://alephalpha.jobs.personio.de/)
-- [Apple](https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU) — 20 internship mention(s) on page
+- [Apple](https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU) — 22 internship mention(s) on page
 - [BMW Group](https://www.bmwgroup.jobs/de/en/jobfinder.html?fq=jobLevel:(%22Internship%22%20OR%20%22Student%22))
 - [CARIAD (VW Software)](https://cariad.technology/de/en/career/jobs.html)
 - [Cisco](https://jobs.cisco.com/jobs/SearchJobs/intern?locationsstring=Germany)

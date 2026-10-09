@@ -1,6 +1,6 @@
 # Germany internship overview
 
-_Last updated: 2026-10-09 12:50 UTC_
+_Last updated: 2026-10-09 18:42 UTC_
 
 ## Automated matches (314)
 
@@ -15,6 +15,7 @@ _Last updated: 2026-10-09 12:50 UTC_
 - [Business Intelligence Engineer Intern Germany](https://www.amazon.jobs/en/jobs/10567688/business-intelligence-engineer-intern-germany) — Munich, Bavaria, DEU
 
 ### Bosch
+- [Pflichtpraktikum im Bereich Fahrzeugtest - Fahrerassistenzsysteme](https://jobs.smartrecruiters.com/BoschGroup/744000154682429) — Renningen, Germany
 - [Praktikum Leiterplatten- und Materialcharakterisierung](https://jobs.smartrecruiters.com/BoschGroup/744000154657906) — Schwieberdingen, Germany
 - [Internship Printed Circuit Boards Material Characterization](https://jobs.smartrecruiters.com/BoschGroup/744000154658339) — Schwieberdingen, Germany
 - [Pflichtpraktikum im Einkaufscontrolling](https://jobs.smartrecruiters.com/BoschGroup/744000154657101) — Stuttgart, Germany
@@ -220,7 +221,6 @@ _Last updated: 2026-10-09 12:50 UTC_
 - [Internship Global Area Sales and Distribution Management](https://jobs.smartrecruiters.com/BoschGroup/744000146185085) — Ulm, Germany
 - [Werkstudent für den Bereich Bildung (w/m/div.) ](https://jobs.smartrecruiters.com/BoschGroup/744000146175280) — Berlin, Germany
 - [Pflichtpraktikum Data Engineering – CAD-Visualisierung ](https://jobs.smartrecruiters.com/BoschGroup/744000145898759) — Renningen, Germany
-- [Abschlussarbeit: Entwicklung einer automatischen Sensorkalibrierung für eine Echtzeit-Messtechnik-Plattform](https://jobs.smartrecruiters.com/BoschGroup/744000145741689) — Homburg, Germany
 - [Mandatory Internship in the international Sales Team for Mercedes-Benz](https://jobs.smartrecruiters.com/BoschGroup/744000145724319) — Leonberg, Germany
 - [Pflichtpraktikum im Sales Customer Team bei Mercedes-Benz Automotive (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000145717159) — Leonberg, Germany
 - [Praktikum im Business Process Management](https://jobs.smartrecruiters.com/BoschGroup/744000145663084) — Karlsruhe, Germany

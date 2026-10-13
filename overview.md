@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-10-13 13:50 UTC_
+_Last updated: 2026-10-13 20:08 UTC_
 
-## Automated matches (308)
+## Automated matches (325)
 
 ### Amazon
 - [General Marketing Manager Intern (12m) - 2027](https://www.amazon.jobs/en/jobs/10572992/general-marketing-manager-intern-12m-2027) — Munich, Bavaria, DEU
@@ -11,11 +11,30 @@ _Last updated: 2026-10-13 13:50 UTC_
 - [Working Student Business Analyst (12 months) - 2027](https://www.amazon.jobs/en/jobs/10567848/working-student-business-analyst-12-months-2027) — Munich, Bavaria, DEU
 - [Retail Vendor Manager Working Student 2027](https://www.amazon.jobs/en/jobs/10567835/retail-vendor-manager-working-student-2027) — Munich, Bavaria, DEU
 - [Program Manager Working Student 2027](https://www.amazon.jobs/en/jobs/10562381/program-manager-working-student-2027) — Munich, Bavaria, DEU
-- [Business Analyst Intern (6 months) - 2027](https://www.amazon.jobs/en/jobs/10560396/business-analyst-intern-6-months-2027) — Berlin, Berlin, DEU
 
 ### Bosch
+- [Pflichtpraktikum im Controlling – Schwerpunkt BU-Strategie & Digitalisierung (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000155311889) — Schwäbisch Gmünd, Germany
+- [Mandatory Internship Controlling - Focus BU Strategy & Digitalization](https://jobs.smartrecruiters.com/BoschGroup/744000155310405) — Schwäbisch Gmünd, Germany
+- [Praktikum im Bereich Baugruppenvorfertigung](https://jobs.smartrecruiters.com/BoschGroup/744000155272960) — Eisenach, Germany
+- [Praktikum im Bereich der elektrischen Aufbau- und Verbindungstechnik ](https://jobs.smartrecruiters.com/BoschGroup/744000155272379) — Eisenach, Germany
+- [Pflichtpraktikum in der Fertigungsplanung der Rollenschuhfertigung](https://jobs.smartrecruiters.com/BoschGroup/744000155267121) — Stuttgart, Germany
+- [Pflichtpraktikum in der Fertigungsplanung im Bereich Oberflächenbeschichtung](https://jobs.smartrecruiters.com/BoschGroup/744000155248409) — Stuttgart, Germany
+- [Pflichtpraktikum im Bereich Fertigungsplanung Abgassensorik](https://jobs.smartrecruiters.com/BoschGroup/744000155248034) — Stuttgart, Germany
+- [Pflichtpraktikum in der Fertigungsplanung Magnetventil](https://jobs.smartrecruiters.com/BoschGroup/744000155244262) — Stuttgart, Germany
 - [Praktikum Prädiktive Regelung von Heim-Energiemanagementsystemen](https://jobs.smartrecruiters.com/BoschGroup/744000155243184) — Renningen, Germany
+- [Pflichtpraktikum Simultaneous Engineering](https://jobs.smartrecruiters.com/BoschGroup/744000155243109) — Salzgitter, Germany
+- [Pflichtpraktikum im Qualitäts- und Fertigungsbereich – Abgassensorik](https://jobs.smartrecruiters.com/BoschGroup/744000155242023) — Stuttgart, Germany
+- [Pflichtpraktikum im technischen Vertrieb](https://jobs.smartrecruiters.com/BoschGroup/744000155242439) — Stuttgart, Germany
+- [Werkstudent im Bereich Marketing (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000155237342) — Wetzlar, Germany
+- [Pflichtpraktikum in der Fertigungsplanung im Bereich Lambdasensor ](https://jobs.smartrecruiters.com/BoschGroup/744000155232231) — Stuttgart, Germany
+- [Pflichtpraktikum zum Aufbau eines Wissensagenten für Brennstoffzellensysteme in Python](https://jobs.smartrecruiters.com/BoschGroup/744000155233249) — Stuttgart, Germany
+- [Werkstudent Entwicklung, experimentelle Validierung, Charakterisierung eines Schnelltests zur Bestimmung der Korrosionsfestigkeit elektronischer Bauelemente (w/m/div.)  ](https://jobs.smartrecruiters.com/BoschGroup/744000155231104) — Dresden, Germany
+- [Pflichtpraktikum in der Fertigungsplanung im Prozess- und Qualitätsbereich](https://jobs.smartrecruiters.com/BoschGroup/744000155226929) — Stuttgart, Germany
 - [Pflichtpraktikum im IT-Transformationsprojekt - PLM Crosstopics](https://jobs.smartrecruiters.com/BoschGroup/744000155221291) — Stuttgart, Germany
+- [Master Thesis on Closed-Loop Reasoning in LLM Agents for Evaluating HEMS Parameter Effects Using Time-Series Foundation Models via MCP](https://jobs.smartrecruiters.com/BoschGroup/744000155203499) — Renningen, Germany
+- [Pflichtpraktikum im Personalmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000155191309) — Schwäbisch Gmünd, Germany
+- [Pflichtpraktikum im Bereich Softwareentwicklung (Full-Stack)](https://jobs.smartrecruiters.com/BoschGroup/744000155181159) — Stuttgart, Germany
+- [Praktikum im Online Marketing](https://jobs.smartrecruiters.com/BoschGroup/744000155176689) — Lohr am Main, Germany
 - [Werkstudent in der Kommunikation & Change Management im Controlling Transformationsprojekt (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000155169859) — Lohr am Main, Germany
 - [ Pflichtpraktikum im Bereich Kommunikation mit Schwerpunkt Videos und Livestreams](https://jobs.smartrecruiters.com/BoschGroup/744000155168349) — Stuttgart, Germany
 - [Praktikum Manufacturing Engineering - Industrialisierung Humanoider Roboter](https://jobs.smartrecruiters.com/BoschGroup/744000155167552) — Ansbach, Germany
@@ -73,8 +92,6 @@ _Last updated: 2026-10-13 13:50 UTC_
 - [Praktikum im Bereich Produktionsmanagement / Leitwerk](https://jobs.smartrecruiters.com/BoschGroup/744000153732139) — Waiblingen, Germany
 - [Werkstudent in der elektrischen Entwicklung (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000153707460) — Gunzenhausen, Germany
 - [Praktikum Beschaffungslogistik](https://jobs.smartrecruiters.com/BoschGroup/744000153702724) — Wernau (Neckar), Germany
-- [Praktikum im Bereich der elektrischen Aufbau- und Verbindungstechnik ](https://jobs.smartrecruiters.com/BoschGroup/744000153691289) — Eisenach, Germany
-- [Praktikum im Bereich Baugruppenvorfertigung](https://jobs.smartrecruiters.com/BoschGroup/744000153690159) — Eisenach, Germany
 - [Praktikum in der Betriebsmittelkonstruktion](https://jobs.smartrecruiters.com/BoschGroup/744000153668259) — Horb am Neckar, Germany
 - [Pflichtpraktikum im Bereich Innovation in der automobilen Vernetzung und Technologien für softwaredefinierte Fahrzeuge (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000153515565) — Stuttgart, Germany
 - [Mandatory Internship Automotive Networking Innovation and Software-Defined Vehicle Technologies](https://jobs.smartrecruiters.com/BoschGroup/744000153516331) — Stuttgart, Germany

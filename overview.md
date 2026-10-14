@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-10-14 00:12 UTC_
+_Last updated: 2026-10-14 11:28 UTC_
 
-## Automated matches (325)
+## Automated matches (327)
 
 ### Amazon
 - [General Marketing Manager Intern (12m) - 2027](https://www.amazon.jobs/en/jobs/10572992/general-marketing-manager-intern-12m-2027) — Munich, Bavaria, DEU
@@ -13,6 +13,13 @@ _Last updated: 2026-10-14 00:12 UTC_
 - [Program Manager Working Student 2027](https://www.amazon.jobs/en/jobs/10562381/program-manager-working-student-2027) — Munich, Bavaria, DEU
 
 ### Bosch
+- [Werkstudent*in in der Softwareentwicklung – Python (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000155479269) — Kusterdingen, Germany
+- [Working Student in Software Development – Python (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000155476967) — Kusterdingen, Germany
+- [Praktikum Fertigungsplanung Axialkolbeneinheiten](https://jobs.smartrecruiters.com/BoschGroup/744000155474399) — Nürnberg, Germany
+- [Praktikum im Bereich Supply Chain Management](https://jobs.smartrecruiters.com/BoschGroup/744000155458339) — Nürnberg, Germany
+- [Praktikum in der Arbeits- und Fertigungsplanung im digitalen Umfeld](https://jobs.smartrecruiters.com/BoschGroup/744000155447237) — Lohr am Main, Germany
+- [Praktikum für International Sales von Lenksystemen](https://jobs.smartrecruiters.com/BoschGroup/744000155422540) — Schwäbisch Gmünd, Germany
+- [Pflichtpraktikum im Bereich Interne Kommunikation und Eventmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000155413519) — Stuttgart, Germany
 - [Pflichtpraktikum im Controlling – Schwerpunkt BU-Strategie & Digitalisierung (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000155311889) — Schwäbisch Gmünd, Germany
 - [Mandatory Internship Controlling - Focus BU Strategy & Digitalization](https://jobs.smartrecruiters.com/BoschGroup/744000155310405) — Schwäbisch Gmünd, Germany
 - [Praktikum im Bereich Baugruppenvorfertigung](https://jobs.smartrecruiters.com/BoschGroup/744000155272960) — Eisenach, Germany
@@ -150,7 +157,6 @@ _Last updated: 2026-10-14 00:12 UTC_
 - [Praktikum Marketing und Vertrieb mit Fokus auf POS](https://jobs.smartrecruiters.com/BoschGroup/744000151329379) — Leinfelden-Echterdingen, Germany
 - [Praktikum in der Montage- und Prüfplanung für Hydraulikpumpen](https://jobs.smartrecruiters.com/BoschGroup/744000151329139) — Horb am Neckar, Germany
 - [Praktikum Human Resources - Personalmanagement und Personalentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000151323519) — Ansbach, Germany
-- [Pflichtpraktikum im Bereich Interne Kommunikation und Eventmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000151319219) — Stuttgart, Germany
 - [Praktikum im Bereich Fertigung/ Lean Management](https://jobs.smartrecruiters.com/BoschGroup/744000151314805) — Horb am Neckar, Germany
 - [Praktikum im Bereich Controlling](https://jobs.smartrecruiters.com/BoschGroup/744000151315349) — Horb a. N., Germany
 - [Praktikum im Bereich Ausbildung](https://jobs.smartrecruiters.com/BoschGroup/744000151314969) — Horb am Neckar, Germany
@@ -235,7 +241,6 @@ _Last updated: 2026-10-14 00:12 UTC_
 - [Praktikum im Supply Chain Management](https://jobs.smartrecruiters.com/BoschGroup/744000146653500) — Reutlingen, Germany
 - [Werkstudent (m/w/d) im Bereich Werkstattplanung und -organisation ](https://jobs.smartrecruiters.com/BoschGroup/744000146454315) — Willershausen, Germany
 - [Werkstudent im Bereich Controlling (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000146434450) — Immenstadt im Allgäu, Germany
-- [Werkstudent (m/w/d) im Team der Werkleitung - Kommunikation, Verbesserungsmanagement & Projekte](https://jobs.smartrecruiters.com/BoschGroup/744000146407059) — Horb am Neckar, Germany
 - [Praktikum im globalen Vertriebs- und Distributionsmanagement (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000146186329) — Ulm, Germany
 - [Internship Global Area Sales and Distribution Management](https://jobs.smartrecruiters.com/BoschGroup/744000146185085) — Ulm, Germany
 - [Pflichtpraktikum Data Engineering – CAD-Visualisierung ](https://jobs.smartrecruiters.com/BoschGroup/744000145898759) — Renningen, Germany
@@ -289,7 +294,6 @@ _Last updated: 2026-10-14 00:12 UTC_
 - [Pflichtpraktikum im Bereich Technischer Service / Instandhaltung](https://jobs.smartrecruiters.com/BoschGroup/744000136200339) — Bühl, Germany
 - [Pflichtpraktikum im Vertrieb - Key-Account-Bereich für Mercedes-Benz](https://jobs.smartrecruiters.com/BoschGroup/744000136171236) — Stuttgart, Germany
 - [Pflichtpraktikum HR Digital Content Management](https://jobs.smartrecruiters.com/BoschGroup/744000135969050) — Gerlingen, Germany
-- [Werkstudent im Bereich technisches Zeichnen (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000135754989) — Köln, Germany
 - [Praktikum Versuche und Berechnungen im Bereich Wälzermüdung und Tribologie](https://jobs.smartrecruiters.com/BoschGroup/744000135725022) — Renningen, Germany
 - [Praktikum IT-Entwicklung Connected Truck Parking](https://jobs.smartrecruiters.com/BoschGroup/744000135687630) — Frankfurt am Main, Germany
 - [Praktikum im Projektmanagement - Sondermaschinenbau](https://jobs.smartrecruiters.com/BoschGroup/744000135478572) — Stuttgart, Germany
@@ -327,10 +331,6 @@ _Last updated: 2026-10-14 00:12 UTC_
 - [Praktikum in der Entwicklung von Luft-Wasser-Wärmepumpen](https://jobs.smartrecruiters.com/BoschGroup/744000125259459) — Wernau (Neckar), Germany
 - [Praktikum Datenanalyse und Softwaremonitoring](https://jobs.smartrecruiters.com/BoschGroup/744000104910695) — Stuttgart, Germany
 - [Werkstudent im Bereich Data Protection Applications (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/743999976099242) — Stuttgart, Germany
-
-### Celonis
-- [Intern Deployment Engineer - Data & AI](https://job-boards.greenhouse.io/celonis/jobs/7990983003?gh_jid=7990983003) — Munich, Germany
-- [Intern Technology Consultant - Data & AI](https://job-boards.greenhouse.io/celonis/jobs/7977924003?gh_jid=7977924003) — Munich, Germany
 
 ### HelloFresh
 - [Culinary Operations Working Student (all genders)](https://careers.hellofresh.com/global/en/job/8210829?gh_jid=8210829) — Berlin, Berlin, Germany

@@ -1,6 +1,6 @@
 # Germany internship overview
 
-_Last updated: 2026-10-15 23:35 UTC_
+_Last updated: 2026-10-16 11:00 UTC_
 
 ## Automated matches (331)
 
@@ -13,6 +13,12 @@ _Last updated: 2026-10-15 23:35 UTC_
 - [Program Manager Working Student 2027](https://www.amazon.jobs/en/jobs/10562381/program-manager-working-student-2027) — Munich, Bavaria, DEU
 
 ### Bosch
+- [Praktikum International Logistics & Supply Chain Operations](https://jobs.smartrecruiters.com/BoschGroup/744000155956445) — Kusterdingen, Germany
+- [Praktikum im Produkt - und Industrial Design](https://jobs.smartrecruiters.com/BoschGroup/744000155954655) — Wernau (Neckar), Germany
+- [Werkstudent im Controlling (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000155954542) — Reutlingen, Germany
+- [Pflichtpraktikum im weltweiten Angebotscontrolling](https://jobs.smartrecruiters.com/BoschGroup/744000155950209) — Stuttgart, Germany
+- [Pflichtpraktikum im Bereich Human Resources ](https://jobs.smartrecruiters.com/BoschGroup/744000155948239) — Stuttgart, Germany
+- [Praktikum im Einkauf mit Schwerpunkt Projekteinkauf](https://jobs.smartrecruiters.com/BoschGroup/744000155946919) — Stuttgart, Germany
 - [Master Thesis System Identification and Calibration of Next-Generation MEMS Gyroscopes](https://jobs.smartrecruiters.com/BoschGroup/744000155770649) — Kusterdingen, Germany
 - [Pflichtpraktikum im strategischen Einkauf für Plastic-Metal-Hybrid-Bauteile](https://jobs.smartrecruiters.com/BoschGroup/744000155743486) — Stuttgart, Germany
 - [Praktikum im Supply Chain Management & in Logistikinnovationen bei Bosch eBike Systems (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000155740300) — Reutlingen, Germany
@@ -68,7 +74,6 @@ _Last updated: 2026-10-15 23:35 UTC_
 - [Internship in GenAI Knowledge Assistant for Engineering](https://jobs.smartrecruiters.com/BoschGroup/744000155020599) — Wernau (Neckar), Germany
 - [Werkstudent im Bereich Manufacturing IT (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000155013290) — Reutlingen, Germany
 - [Praktikum Technische Funktionen im Fertigungswerk](https://jobs.smartrecruiters.com/BoschGroup/744000154989754) — Lohr am Main, Germany
-- [Pflichtpraktikum im Bereich Human Resources ](https://jobs.smartrecruiters.com/BoschGroup/744000154983830) — Stuttgart, Germany
 - [Pflichtpraktikum im Bereich Technische Redaktion](https://jobs.smartrecruiters.com/BoschGroup/744000154982129) — Schwäbisch Gmünd, Germany
 - [Pflichtpraktikum im Projektmanagement - SAP S/4 HANA](https://jobs.smartrecruiters.com/BoschGroup/744000154979638) — Stuttgart, Germany
 - [Pflichtpraktikum im Bereich Fertigungsplanung I4.0 und Vollautomatisierung](https://jobs.smartrecruiters.com/BoschGroup/744000154967929) — Immenstadt im Allgäu, Germany
@@ -138,7 +143,6 @@ _Last updated: 2026-10-15 23:35 UTC_
 - [Praktikum im Bereich Human Resources](https://jobs.smartrecruiters.com/BoschGroup/744000152649229) — Wetzlar, Germany
 - [Pflichtpraktikum in Human Resources bei Bosch Global Real Estate](https://jobs.smartrecruiters.com/BoschGroup/744000152643746) — Gerlingen, Germany
 - [Master Thesis Agentic AI System for a Semiconductor Database](https://jobs.smartrecruiters.com/BoschGroup/744000152642229) — Renningen, Germany
-- [Praktikum im Einkauf mit Schwerpunkt Projekteinkauf](https://jobs.smartrecruiters.com/BoschGroup/744000152636659) — Stuttgart, Germany
 - [Pflichtpraktikum Product Compliance and Environment, Health and Safety ](https://jobs.smartrecruiters.com/BoschGroup/744000152626969) — Würzburg, Germany
 - [Pflichtpraktikum in der Fertigungsplanung - ECA](https://jobs.smartrecruiters.com/BoschGroup/744000152619939) — Bühl, Germany
 - [Pflichtpraktikum in Bosch Management Consulting](https://jobs.smartrecruiters.com/BoschGroup/744000152586579) — Ludwigsburg, Germany
@@ -180,7 +184,6 @@ _Last updated: 2026-10-15 23:35 UTC_
 - [Werkstudent:in – Service Design mit Fokus auf Customer Journey Management bei Bosch eBike Systems (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000150984090) — Frankfurt am Main, Germany
 - [Working Student – Service Design with a Customer Journey Management Focus at Bosch eBike Systems (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000150986869) — Frankfurt am Main, Germany
 - [Werkstudent in der SiC-Epitaxie (w/m/div.) ](https://jobs.smartrecruiters.com/BoschGroup/744000150950859) — Reutlingen, Germany
-- [Pflichtpraktikum im weltweiten Angebotscontrolling](https://jobs.smartrecruiters.com/BoschGroup/744000150703210) — Stuttgart, Germany
 - [Praktikum im Vertriebscontrolling für den Bereich Projekte/Key Account-Kunden](https://jobs.smartrecruiters.com/BoschGroup/744000150701039) — München, Germany
 - [Praktikum im Bereich Digital Engineering & AI](https://jobs.smartrecruiters.com/BoschGroup/744000150675159) — Leinfelden-Echterdingen, Germany
 - [Pflichtpraktikum im Learning & Skill Management - Bosch Global Real Estate Academy](https://jobs.smartrecruiters.com/BoschGroup/744000150641861) — Gerlingen, Germany
@@ -200,7 +203,6 @@ _Last updated: 2026-10-15 23:35 UTC_
 - [Pflichtpraktikum in der Fertigungsplanung Oberflächenbeschichtung](https://jobs.smartrecruiters.com/BoschGroup/744000149517574) — Stuttgart, Germany
 - [Master Thesis Evaluation of Hardware-Accelerated MACsec for Secure gPTP in Automotive TSN Networks](https://jobs.smartrecruiters.com/BoschGroup/744000149348659) — Schwieberdingen, Germany
 - [Praktikum Logistik und Supply Chain Design](https://jobs.smartrecruiters.com/BoschGroup/744000149343389) — Stuttgart, Germany
-- [Praktikum Logistics Warehouse Management](https://jobs.smartrecruiters.com/BoschGroup/744000149315349) — Kusterdingen, Germany
 - [Praktikum im B2B-Kundenmarketing](https://jobs.smartrecruiters.com/BoschGroup/744000149303939) — Karlsruhe, Germany
 - [Praktikum im Bereich Controlling](https://jobs.smartrecruiters.com/BoschGroup/744000148987260) — Elchingen, Germany
 - [Praktikum in Personalmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000148985020) — Reutlingen, Germany
@@ -255,7 +257,6 @@ _Last updated: 2026-10-15 23:35 UTC_
 - [Mandatory Internship in the international Sales Team for Mercedes-Benz](https://jobs.smartrecruiters.com/BoschGroup/744000145724319) — Leonberg, Germany
 - [Pflichtpraktikum im Sales Customer Team bei Mercedes-Benz Automotive (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000145717159) — Leonberg, Germany
 - [Praktikum im Business Process Management](https://jobs.smartrecruiters.com/BoschGroup/744000145663084) — Karlsruhe, Germany
-- [Praktikum UX/UI & AI Design für Digital Logistics Solutions](https://jobs.smartrecruiters.com/BoschGroup/744000145651839) — Reutlingen, Germany
 - [Werkstudent SAP Process Navigator (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000145562279) — Gunzenhausen, Germany
 - [Pflichtpraktikum in Business Development mit Fokus auf strategisches Partnermanagement](https://jobs.smartrecruiters.com/BoschGroup/744000145486687) — Bietigheim-Bissingen, Germany
 - [Praktikum im Bereich Logistik und Verpackungsentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000145477869) — Karlsruhe, Germany
@@ -323,7 +324,6 @@ _Last updated: 2026-10-15 23:35 UTC_
 - [Pflichtpraktikum Logistik](https://jobs.smartrecruiters.com/BoschGroup/744000131636512) — Immenstadt im Allgäu, Germany
 - [Praktikum im Bereich Werkslogistik Informationsfluss - remote möglich](https://jobs.smartrecruiters.com/BoschGroup/744000131126209) — Lohr am Main, Germany
 - [Praktikum in der Prozessentwicklung und -überwachung beim Laserstrahlschweißen](https://jobs.smartrecruiters.com/BoschGroup/744000130376990) — Stuttgart, Germany
-- [Praktikum Brandschutz und Gefahrenabwehr](https://jobs.smartrecruiters.com/BoschGroup/744000129692233) — Dresden, Germany
 - [Praktikum im Einkauf eBike - Projektmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000129131619) — Reutlingen, Germany
 - [Pflichtpraktikum in der Fertigungsplanung](https://jobs.smartrecruiters.com/BoschGroup/744000128884461) — Bietigheim-Bissingen, Germany
 - [Praktikum Scrum-Master im Agilen Team](https://jobs.smartrecruiters.com/BoschGroup/744000128553559) — Stuttgart, Germany

@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-10-16 19:27 UTC_
+_Last updated: 2026-10-16 22:41 UTC_
 
-## Automated matches (332)
+## Automated matches (334)
 
 ### Amazon
 - [Associate Solutions Architect Internship 2027](https://www.amazon.jobs/en/jobs/10581251/associate-solutions-architect-internship-2027) — Munich, Bavaria, DEU
@@ -15,6 +15,8 @@ _Last updated: 2026-10-16 19:27 UTC_
 
 ### Bosch
 - [Praktikum im Bereich Prozess- und Datenanalyse (Industrie 4.0)](https://jobs.smartrecruiters.com/BoschGroup/744000155992724) — Eisenach, Germany
+- [Pflichtpraktikum im strategischen Einkauf von logistischen Transportdienstleistungen (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000155984659) — Stuttgart, Germany
+- [Mandatory Internship in Strategic Purchasing of Logistic Transport Services](https://jobs.smartrecruiters.com/BoschGroup/744000155984519) — Stuttgart, Germany
 - [Freiwilliges Praktikum für Absolventen (w/m/div.) für den Bereich Nachhaltigkeit ](https://jobs.smartrecruiters.com/BoschGroup/744000155982199) — Berlin, Germany
 - [Praktikum in der Modellierung und Simulation von Wärmepumpensystemen (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000155976276) — Wernau (Neckar), Germany
 - [Internship in Modeling and Simulation of Heat Pump Systems](https://jobs.smartrecruiters.com/BoschGroup/744000155976242) — Wernau (Neckar), Germany

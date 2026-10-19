@@ -1,11 +1,10 @@
 # Germany internship overview
 
-_Last updated: 2026-10-19 12:35 UTC_
+_Last updated: 2026-10-19 19:09 UTC_
 
-## Automated matches (336)
+## Automated matches (338)
 
 ### Amazon
-- [Associate Solutions Architect Internship 2027](https://www.amazon.jobs/en/jobs/10581251/associate-solutions-architect-internship-2027) — Munich, Bavaria, DEU
 - [General Marketing Manager Intern (12m) - 2027](https://www.amazon.jobs/en/jobs/10572992/general-marketing-manager-intern-12m-2027) — Munich, Bavaria, DEU
 - [System Engineer internship 2027 (6 months), ESC Managed Operations](https://www.amazon.jobs/en/jobs/10571716/system-engineer-internship-2027-6-months-esc-managed-operations) — Berlin, Berlin, DEU
 - [Program Manager Intern 6 Months - 2027 ](https://www.amazon.jobs/en/jobs/10570135/program-manager-intern-6-months-2027) — Hamburg, Hamburg, DEU
@@ -14,6 +13,10 @@ _Last updated: 2026-10-19 12:35 UTC_
 - [Program Manager Working Student 2027](https://www.amazon.jobs/en/jobs/10562381/program-manager-working-student-2027) — Munich, Bavaria, DEU
 
 ### Bosch
+- [Praktikum in der Entwicklung und Fertigung von MEMS Sensoren](https://jobs.smartrecruiters.com/BoschGroup/744000156320300) — Reutlingen, Germany
+- [Internship in Development and Production of MEMS Sensors](https://jobs.smartrecruiters.com/BoschGroup/744000156317184) — Reutlingen, Germany
+- [Praktikum Key Account Management / Marketing](https://jobs.smartrecruiters.com/BoschGroup/744000156317179) — Leinfelden-Echterdingen, Germany
+- [Praktikum im Bereich Validierung eBike ABS bei Bosch eBike Systems](https://jobs.smartrecruiters.com/BoschGroup/744000156312879) — Reutlingen, Germany
 - [Praktikum Softwareentwicklung für Bosch eBike Systems ABS](https://jobs.smartrecruiters.com/BoschGroup/744000156301369) — Reutlingen, Germany
 - [Praktikum: Simulation von Druckpulsationen in Axialkolbenpumpen](https://jobs.smartrecruiters.com/BoschGroup/744000156297169) — Horb am Neckar, Germany
 - [Pflichtpraktikum im Technischen Vertrieb](https://jobs.smartrecruiters.com/BoschGroup/744000156294145) — Stuttgart-Feuerbach, Germany
@@ -174,7 +177,6 @@ _Last updated: 2026-10-19 12:35 UTC_
 - [Praktikum im Bereich Sales Performance Management](https://jobs.smartrecruiters.com/BoschGroup/744000151816009) — Gunzenhausen, Germany
 - [Pflichtpraktikum in der Fertigungsplanung Komponenten](https://jobs.smartrecruiters.com/BoschGroup/744000151766620) — Bühl, Germany
 - [Pflichtpraktikum Wertstrom- und Materialflussplanung in der Komponentenfertigung](https://jobs.smartrecruiters.com/BoschGroup/744000151766019) — Bühl, Germany
-- [Praktikum Defektdichte Technologie](https://jobs.smartrecruiters.com/BoschGroup/744000151760339) — Dresden, Germany
 - [Praktikum in der Logistikplanung](https://jobs.smartrecruiters.com/BoschGroup/744000151610609) — Karlsruhe, Germany
 - [Praktikum im Bereich Human Resources bei Bosch Smart Home](https://jobs.smartrecruiters.com/BoschGroup/744000151601899) — Stuttgart, Germany
 - [Praktikum im Bereich International Sales bei Bosch eBike Systems](https://jobs.smartrecruiters.com/BoschGroup/744000151563196) — Reutlingen, Germany
@@ -355,7 +357,7 @@ These employers have no usable job API, so their career pages are monitored for 
 - [AMD](https://careers.amd.com/careers-home/jobs?country=Germany&tags2=Intern)
 - [Adobe](https://careers.adobe.com/us/en/search-results?keywords=intern&location=Germany)
 - [Aleph Alpha](https://alephalpha.jobs.personio.de/)
-- [Apple](https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU) — 20 internship mention(s) on page
+- [Apple](https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU) — 22 internship mention(s) on page
 - [BMW Group](https://www.bmwgroup.jobs/de/en/jobfinder.html?fq=jobLevel:(%22Internship%22%20OR%20%22Student%22))
 - [CARIAD (VW Software)](https://cariad.technology/de/en/career/jobs.html)
 - [Cisco](https://jobs.cisco.com/jobs/SearchJobs/intern?locationsstring=Germany)
@@ -375,3 +377,9 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Siemens](https://jobs.siemens.com/careers?query=intern&location=Germany)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 - [TikTok / ByteDance](https://lifeattiktok.com/search?location_code_list=1108443&recruitment_id_list=202)
+
+## Sources that failed this run (1)
+
+These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
+
+- **Salesforce**: HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs

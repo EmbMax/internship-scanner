@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-10-19 23:27 UTC_
+_Last updated: 2026-10-20 11:09 UTC_
 
-## Automated matches (338)
+## Automated matches (332)
 
 ### Amazon
 - [General Marketing Manager Intern (12m) - 2027](https://www.amazon.jobs/en/jobs/10572992/general-marketing-manager-intern-12m-2027) — Munich, Bavaria, DEU
@@ -58,7 +58,6 @@ _Last updated: 2026-10-19 23:27 UTC_
 - [Pflichtpraktikum in der Prozessentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000155705066) — Immenstadt im Allgäu, Germany
 - [Praktikum im Bereich Marketing, Unternehmenskommunikation und Interne Kommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000155699649) — Frankfurt am Main, Germany
 - [Pflichtpraktikum im Technischen Vertrieb](https://jobs.smartrecruiters.com/BoschGroup/744000155694234) — Freiburg im Breisgau, Germany
-- [Praktikum im internationalen Vertrieb](https://jobs.smartrecruiters.com/BoschGroup/744000155569289) — Karlsruhe, Germany
 - [Pflichtpraktikum im Betrieblichen Gesundheitsmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000155523339) — Gerlingen, Germany
 - [Werkstudent Wissensmanagement inkl. LLM Integration für Qualitätsmanagement-Tools (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000155510146) — Stuttgart-Feuerbach, Germany
 - [Praktikum im Bereich Einkaufsqualität](https://jobs.smartrecruiters.com/BoschGroup/744000155505319) — Karlsruhe, Germany
@@ -69,7 +68,6 @@ _Last updated: 2026-10-19 23:27 UTC_
 - [Praktikum Fertigungsplanung Axialkolbeneinheiten](https://jobs.smartrecruiters.com/BoschGroup/744000155474399) — Nürnberg, Germany
 - [Praktikum im Bereich Supply Chain Management](https://jobs.smartrecruiters.com/BoschGroup/744000155458339) — Nürnberg, Germany
 - [Praktikum in der Arbeits- und Fertigungsplanung im digitalen Umfeld](https://jobs.smartrecruiters.com/BoschGroup/744000155447237) — Lohr am Main, Germany
-- [Praktikum für International Sales von Lenksystemen](https://jobs.smartrecruiters.com/BoschGroup/744000155422540) — Schwäbisch Gmünd, Germany
 - [Pflichtpraktikum im Bereich Interne Kommunikation und Eventmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000155413519) — Stuttgart, Germany
 - [Praktikum im Bereich Baugruppenvorfertigung](https://jobs.smartrecruiters.com/BoschGroup/744000155272960) — Eisenach, Germany
 - [Praktikum im Bereich der elektrischen Aufbau- und Verbindungstechnik ](https://jobs.smartrecruiters.com/BoschGroup/744000155272379) — Eisenach, Germany
@@ -114,7 +112,6 @@ _Last updated: 2026-10-19 23:27 UTC_
 - [Werkstudent im Bereich Sales Marketing für Bosch eBike Systems (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000154411049) — Reutlingen, Germany
 - [Praktikum Projektmanagement Einkauf eBike](https://jobs.smartrecruiters.com/BoschGroup/744000154410022) — Reutlingen, Germany
 - [Praktikum in der internationalen Logistik – Supply Chain für Halbleiter](https://jobs.smartrecruiters.com/BoschGroup/744000154400299) — Reutlingen, Germany
-- [Pflichtpraktikum im Bereich Operational Excellence in der Fertigung](https://jobs.smartrecruiters.com/BoschGroup/744000154398149) — Bühl, Germany
 - [Working Student for Automation of Circuit Diagram Creation Using Microsoft Visio (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000154396694) — Reutlingen, Germany
 - [ Pflichtpraktikum Data Analytics & Intelligent Process Automation](https://jobs.smartrecruiters.com/BoschGroup/744000154387546) — Stuttgart, Germany
 - [Werkstudent Equipment Integration im Halbleiterwerk (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000154378074) — Reutlingen, Germany
@@ -150,8 +147,6 @@ _Last updated: 2026-10-19 23:27 UTC_
 - [Praktikum im Bereich Qualitätsmanagement Einkauf](https://jobs.smartrecruiters.com/BoschGroup/744000153126994) — Horb am Neckar, Germany
 - [Praktikum in der Kundenplanung ASIC & MEMS](https://jobs.smartrecruiters.com/BoschGroup/744000153119544) — Reutlingen, Germany
 - [Praktikum im Bereich Logistikplanung](https://jobs.smartrecruiters.com/BoschGroup/744000153115562) — Nürnberg, Germany
-- [Praktikum in der Modellierung neuronaler Kamera-Projektionen (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000153102470) — Hildesheim, Germany
-- [Internship in Neural Camera-Projection Modeling](https://jobs.smartrecruiters.com/BoschGroup/744000153102859) — Hildesheim, Germany
 - [Pflichtpraktikum SAP-Prozessabläufe in S/4](https://jobs.smartrecruiters.com/BoschGroup/744000153097931) — Lohr am Main, Germany
 - [Abschlussarbeit Machbarkeitsstudie zur thermischen Trocknung von Calciumfluorid-Fällungsschlämmen](https://jobs.smartrecruiters.com/BoschGroup/744000153096659) — Reutlingen, Germany
 - [Master Thesis Physically Informed Machine Learning Based System Identification in MEMS Gyroscopes](https://jobs.smartrecruiters.com/BoschGroup/744000152913528) — Reutlingen, Germany
@@ -275,7 +270,6 @@ _Last updated: 2026-10-19 23:27 UTC_
 - [Praktikum im Bereich Logistik und Verpackungsentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000145477869) — Karlsruhe, Germany
 - [Pflichtpraktikum in der Führungskräfteentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000145456088) — Gerlingen, Germany
 - [Pflichtpraktikum im Aufbau und in der Untersuchung von Einpresstechnik in Leiterplatten](https://jobs.smartrecruiters.com/BoschGroup/744000145446057) — Schwieberdingen, Germany
-- [Praktikum in der Logistikplanung](https://jobs.smartrecruiters.com/BoschGroup/744000145446099) — Ludwigsburg, Germany
 - [Pflichtpraktikum im strategischen Einkauf für Drehteile (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000144712579) — Bietigheim-Bissingen, Germany
 - [Mandatory Internship in the Strategic Purchasing for Turned Parts](https://jobs.smartrecruiters.com/BoschGroup/744000144712529) — Bietigheim-Bissingen, Germany
 - [Internship in the Strategic Purchasing for Turned Parts](https://jobs.smartrecruiters.com/BoschGroup/744000144711789) — Elchingen, Germany
@@ -377,9 +371,3 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Siemens](https://jobs.siemens.com/careers?query=intern&location=Germany)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 - [TikTok / ByteDance](https://lifeattiktok.com/search?location_code_list=1108443&recruitment_id_list=202)
-
-## Sources that failed this run (1)
-
-These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
-
-- **Salesforce**: HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs

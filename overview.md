@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-10-21 11:25 UTC_
+_Last updated: 2026-10-21 16:52 UTC_
 
-## Automated matches (336)
+## Automated matches (346)
 
 ### Amazon
 - [General Marketing Manager Intern (12m) - 2027](https://www.amazon.jobs/en/jobs/10572992/general-marketing-manager-intern-12m-2027) — Munich, Bavaria, DEU
@@ -13,6 +13,15 @@ _Last updated: 2026-10-21 11:25 UTC_
 - [Program Manager Working Student 2027](https://www.amazon.jobs/en/jobs/10562381/program-manager-working-student-2027) — Munich, Bavaria, DEU
 
 ### Bosch
+- [Praktikum Scrum-Master im Agilen Team](https://jobs.smartrecruiters.com/BoschGroup/744000156821770) — Stuttgart, Germany
+- [Werkstudent im Bereich System Entwicklung (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000156819530) — Abstatt, Germany
+- [Praktikum in der Entwicklung und Konstruktion im Sondermaschinenbau mit Fokus auf Produktionsmaschinen für eMobility](https://jobs.smartrecruiters.com/BoschGroup/744000156814852) — Stuttgart, Germany
+- [Praktikum HR Personalbetreuung und -entwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000156811180) — Elchingen, Germany
+- [Pflichtpraktikum im strategischen Einkauf](https://jobs.smartrecruiters.com/BoschGroup/744000156810849) — Stuttgart, Germany
+- [Praktikum im Internationalen Key Account Management](https://jobs.smartrecruiters.com/BoschGroup/744000156789880) — Leinfelden-Echterdingen, Germany
+- [Pflichtpraktikum in der Entwicklung eines gesundheitsbewussten bidirektionalen Ladealgorithmus für den Zustand (State of Health) (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000156788179) — Schwieberdingen, Germany
+- [Mandatory Internship in State of Health Aware Bidirectional Charging Algorithm Development](https://jobs.smartrecruiters.com/BoschGroup/744000156783695) — Schwieberdingen, Germany
+- [Pflichtpraktikum in der Logistikplanung - Digitalisierung und Fabrikplanung](https://jobs.smartrecruiters.com/BoschGroup/744000156776179) — Bietigheim-Bissingen, Germany
 - [Pflichtpraktikum Hyperautomation und Business Process Management](https://jobs.smartrecruiters.com/BoschGroup/744000156774759) — Stuttgart, Germany
 - [Praktikum in der Entwicklung von MEMS-Testequipment (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000156773189) — Reutlingen, Germany
 - [Internship in the Development of MEMS Test Equipment](https://jobs.smartrecruiters.com/BoschGroup/744000156773179) — Reutlingen, Germany
@@ -341,6 +350,9 @@ _Last updated: 2026-10-21 11:25 UTC_
 - [Praktikum Datenanalyse und Softwaremonitoring](https://jobs.smartrecruiters.com/BoschGroup/744000104910695) — Stuttgart, Germany
 - [Werkstudent im Bereich Data Protection Applications (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/743999976099242) — Stuttgart, Germany
 
+### Celonis
+- [AI & Management Consulting Intern (Value Engineering - DACH Market)](https://job-boards.greenhouse.io/celonis/jobs/7925721003?gh_jid=7925721003) — Munich, Germany
+
 ### HelloFresh
 - [Culinary Operations Working Student (all genders)](https://careers.hellofresh.com/global/en/job/8210829?gh_jid=8210829) — Berlin, Berlin, Germany
 - [Werkstudent Rezeptmanagement (all genders)](https://careers.hellofresh.com/global/en/job/8226101?gh_jid=8226101) — Berlin, Berlin, Germany
@@ -375,3 +387,9 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Siemens](https://jobs.siemens.com/careers?query=intern&location=Germany)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 - [TikTok / ByteDance](https://lifeattiktok.com/search?location_code_list=1108443&recruitment_id_list=202)
+
+## Sources that failed this run (1)
+
+These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
+
+- **Palantir**: ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=20)

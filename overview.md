@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-10-22 11:25 UTC_
+_Last updated: 2026-10-22 16:52 UTC_
 
-## Automated matches (341)
+## Automated matches (337)
 
 ### Amazon
 - [General Marketing Manager Intern (12m) - 2027](https://www.amazon.jobs/en/jobs/10572992/general-marketing-manager-intern-12m-2027) — Munich, Bavaria, DEU
@@ -283,7 +283,6 @@ _Last updated: 2026-10-22 11:25 UTC_
 - [Mandatory Internship in the international Sales Team for Mercedes-Benz](https://jobs.smartrecruiters.com/BoschGroup/744000145724319) — Leonberg, Germany
 - [Pflichtpraktikum im Sales Customer Team bei Mercedes-Benz Automotive (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000145717159) — Leonberg, Germany
 - [Praktikum im Business Process Management](https://jobs.smartrecruiters.com/BoschGroup/744000145663084) — Karlsruhe, Germany
-- [Werkstudent SAP Process Navigator (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000145562279) — Gunzenhausen, Germany
 - [Pflichtpraktikum in Business Development mit Fokus auf strategisches Partnermanagement](https://jobs.smartrecruiters.com/BoschGroup/744000145486687) — Bietigheim-Bissingen, Germany
 - [Praktikum im Bereich Logistik und Verpackungsentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000145477869) — Karlsruhe, Germany
 - [Pflichtpraktikum in der Führungskräfteentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000145456088) — Gerlingen, Germany
@@ -303,7 +302,6 @@ _Last updated: 2026-10-22 11:25 UTC_
 - [Praktikum in der Logistik - Data & Analytics](https://jobs.smartrecruiters.com/BoschGroup/744000141914929) — Lohr am Main, Germany
 - [Pflichtpraktikum in der Personalabteilung – Aus- und Weiterbildung](https://jobs.smartrecruiters.com/BoschGroup/744000141906212) — Schweinfurt, Germany
 - [Praktikum New Business und Prozessmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000141665619) — Murrhardt, Germany
-- [Praktikum im Bereich technisches Marketing (Technical Content Creation) ](https://jobs.smartrecruiters.com/BoschGroup/744000141466979) — Schwäbisch Gmünd, Germany
 - [Pflichtpraktikum im Eventmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000140836010) — Leinfelden-Echterdingen, Germany
 - [Pflichtpraktikum in der Logistik und Fertigungssteuerung](https://jobs.smartrecruiters.com/BoschGroup/744000140835809) — Schweinfurt, Germany
 - [Pflichtpraktikum im Bereich Human Resources - Personalentwicklung und Mitarbeiterbetreuung](https://jobs.smartrecruiters.com/BoschGroup/744000140398912) — Bühl, Germany
@@ -340,8 +338,6 @@ _Last updated: 2026-10-22 11:25 UTC_
 - [Pflichtpraktikum in der Fertigungsplanung](https://jobs.smartrecruiters.com/BoschGroup/744000128884461) — Bietigheim-Bissingen, Germany
 - [Praktikum Hydraulic Power Steering - Wind-Down](https://jobs.smartrecruiters.com/BoschGroup/744000128473269) — Schwäbisch Gmünd, Germany
 - [Pflichtpraktikum im Einkauf – Schwerpunkt internationale Beschaffung mechanischer Teile](https://jobs.smartrecruiters.com/BoschGroup/744000127664650) — Stuttgart, Germany
-- [Werkstudent Standardisierung Produktionsabläufe (w/m/div.) ](https://jobs.smartrecruiters.com/BoschGroup/744000126325714) — Lohr am Main, Germany
-- [Pflichtpraktikum im Human Resources](https://jobs.smartrecruiters.com/BoschGroup/744000126032800) — Schwieberdingen, Germany
 - [Praktikum Datenanalyse und Softwaremonitoring](https://jobs.smartrecruiters.com/BoschGroup/744000104910695) — Stuttgart, Germany
 - [Werkstudent im Bereich Data Protection Applications (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/743999976099242) — Stuttgart, Germany
 

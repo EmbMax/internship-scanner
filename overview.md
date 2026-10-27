@@ -1,25 +1,31 @@
 # Germany internship overview
 
-_Last updated: 2026-10-26 23:39 UTC_
+_Last updated: 2026-10-27 11:49 UTC_
 
-## Automated matches (325)
+## Automated matches (327)
 
 ### Amazon
 - [Business Developer Intern, Early Careers 2027](https://www.amazon.jobs/en/jobs/10587696/business-developer-intern-early-careers-2027) — Munich, Bavaria, DEU
 - [Praktikum im Bereich Logistik - Berlin - Start 2027](https://www.amazon.jobs/en/jobs/10587449/praktikum-im-bereich-logistik-berlin-start-2027) — Berlin, Berlin, DEU
 - [Operations Intern](https://www.amazon.jobs/en/jobs/10585201/operations-intern) — Berlin, Berlin, DEU
 - [2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10574996/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition) — Berlin, Berlin, DEU
+- [(Physical) Security Specialist Intern - 2027 Internship](https://www.amazon.jobs/en/jobs/10573267/physical-security-specialist-intern-2027-internship) — Frankfurt, Hesse, DEU
 - [General Marketing Manager Intern (12m) - 2027](https://www.amazon.jobs/en/jobs/10572992/general-marketing-manager-intern-12m-2027) — Munich, Bavaria, DEU
 - [System Engineer internship 2027 (6 months), ESC Managed Operations](https://www.amazon.jobs/en/jobs/10571716/system-engineer-internship-2027-6-months-esc-managed-operations) — Berlin, Berlin, DEU
+- [Data Center Engineering Operations Technician - 2027 Internship, DCEO](https://www.amazon.jobs/en/jobs/10570218/data-center-engineering-operations-technician-2027-internship-dceo) — Frankfurt, Hesse, DEU
 - [Program Manager Intern 6 Months - 2027 ](https://www.amazon.jobs/en/jobs/10570135/program-manager-intern-6-months-2027) — Hamburg, Hamburg, DEU
 - [Retail Vendor Manager Working Student 2027](https://www.amazon.jobs/en/jobs/10567835/retail-vendor-manager-working-student-2027) — Munich, Bavaria, DEU
 
 ### Bosch
+- [Praktikum in der technischen Videoproduktion und Animation ](https://jobs.smartrecruiters.com/BoschGroup/744000157975549) — Wernau (Neckar), Germany
+- [Pflichtpraktikum in der Fertigungslogistik](https://jobs.smartrecruiters.com/BoschGroup/744000157967089) — Salzgitter, Germany
+- [Abschlussarbeit in der Entwicklung Fusionsalgorithmen für Multi-IMU-Systeme](https://jobs.smartrecruiters.com/BoschGroup/744000157963059) — Renningen, Germany
+- [Pflichtpraktikum in Change Management und Kommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000157838702) — Stuttgart, Germany
+- [Praktikum im Bereich der Kunststoffverfahrenstechnik](https://jobs.smartrecruiters.com/BoschGroup/744000157831549) — Eisenach, Germany
 - [Werkstudent Qualitätsmanagement – Prozessoptimierung mit KI (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000157733301) — Bamberg, Germany
 - [Praktikum in der Fertigungsplanung von Niederdrucksensoren](https://jobs.smartrecruiters.com/BoschGroup/744000157480683) — Eisenach, Germany
 - [Pflichtpraktikum in der Planungslogistik](https://jobs.smartrecruiters.com/BoschGroup/744000157419049) — Waiblingen, Germany
 - [Werkstudent im Controlling (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000157407250) — Reutlingen, Germany
-- [Pflichtpraktikum Projektmanagement – Neuanlauf & Fertigung von Steuergeräten](https://jobs.smartrecruiters.com/BoschGroup/744000157408874) — Salzgitter, Germany
 - [Praktikum Softwareentwicklung für Bosch eBike Systems ABS](https://jobs.smartrecruiters.com/BoschGroup/744000157086850) — Reutlingen, Germany
 - [Pflichtpraktikum im Bereich Einkaufscontrolling](https://jobs.smartrecruiters.com/BoschGroup/744000157078502) — Stuttgart, Germany
 - [Praktikum im Internationalen Key Account Management](https://jobs.smartrecruiters.com/BoschGroup/744000157046759) — Leinfelden-Echterdingen, Germany
@@ -101,8 +107,6 @@ _Last updated: 2026-10-26 23:39 UTC_
 - [Praktikum im Bereich Einkaufsqualität](https://jobs.smartrecruiters.com/BoschGroup/744000155505319) — Karlsruhe, Germany
 - [Pflichtpraktikum im Bereich Change Management, Kommunikation und Design](https://jobs.smartrecruiters.com/BoschGroup/744000155501129) — Gerlingen, Germany
 - [Pflichtpraktikum Entwicklung - Kalibrierequipment für Fahrerassistenzsysteme](https://jobs.smartrecruiters.com/BoschGroup/744000155485559) — Plochingen, Germany
-- [Werkstudent*in in der Softwareentwicklung – Python (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000155479269) — Kusterdingen, Germany
-- [Working Student in Software Development – Python (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000155476967) — Kusterdingen, Germany
 - [Praktikum Fertigungsplanung Axialkolbeneinheiten](https://jobs.smartrecruiters.com/BoschGroup/744000155474399) — Nürnberg, Germany
 - [Praktikum im Bereich Supply Chain Management](https://jobs.smartrecruiters.com/BoschGroup/744000155458339) — Nürnberg, Germany
 - [Praktikum in der Arbeits- und Fertigungsplanung im digitalen Umfeld](https://jobs.smartrecruiters.com/BoschGroup/744000155447237) — Lohr am Main, Germany
@@ -241,7 +245,6 @@ _Last updated: 2026-10-26 23:39 UTC_
 - [Pflichtpraktikum im strategischen Einkauf – Globale Beschaffung](https://jobs.smartrecruiters.com/BoschGroup/744000148761995) — Stuttgart, Germany
 - [Internship 3D Scene Editing and Generation](https://jobs.smartrecruiters.com/BoschGroup/744000148728704) — Hildesheim, Germany
 - [Pflichtpraktikum im Bereich Fertigungsplanung Stanztechnik](https://jobs.smartrecruiters.com/BoschGroup/744000148503779) — Waiblingen, Germany
-- [Pflichtpraktikum in der Fertigungslogistik](https://jobs.smartrecruiters.com/BoschGroup/744000148459499) — Salzgitter, Germany
 - [Werkstudent*in im Innovationsmanagement (m/w/d) (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000148447409) — Lohr am Main, Germany
 - [Working Student in Innovation Management (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000148447389) — Lohr am Main, Germany
 - [Werkstudent in der Hardware-Entwicklung für Technologiebewertung und Benchmarking bei Bosch eBike Systems (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000148415969) — Reutlingen, Germany
@@ -251,7 +254,6 @@ _Last updated: 2026-10-26 23:39 UTC_
 - [Praktikum in der Entwicklung - Aufbau einer Wirkungsgraddatenbank](https://jobs.smartrecruiters.com/BoschGroup/744000148182414) — Horb am Neckar, Germany
 - [Pflichtpraktikum in der Digitalisierung & Automatisierung (physische Logistik)](https://jobs.smartrecruiters.com/BoschGroup/744000148159329) — Salzgitter, Germany
 - [Pflichtpraktikum im Bereich Logistik](https://jobs.smartrecruiters.com/BoschGroup/744000148156729) — Salzgitter, Germany
-- [Pflichtpraktikum im Bereich Applikation Steuergeräte im Fahrzeug](https://jobs.smartrecruiters.com/BoschGroup/744000147958599) — Schwieberdingen, Germany
 - [Praktikum Softwareentwicklung und Datenanalyse](https://jobs.smartrecruiters.com/BoschGroup/744000147895909) — Ansbach, Germany
 - [Praktikum Elektrotechnik, hardwarenahe Softwareentwicklung auf embedded Systems](https://jobs.smartrecruiters.com/BoschGroup/744000147892629) — Ansbach, Germany
 - [Praktikum in der Personalentwicklung und Recruiting](https://jobs.smartrecruiters.com/BoschGroup/744000147517579) — München, Germany

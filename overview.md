@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-10-27 21:57 UTC_
+_Last updated: 2026-10-28 01:08 UTC_
 
-## Automated matches (327)
+## Automated matches (328)
 
 ### Amazon
 - [Business Developer Intern, Early Careers 2027](https://www.amazon.jobs/en/jobs/10587696/business-developer-intern-early-careers-2027) — Munich, Bavaria, DEU
@@ -21,6 +21,7 @@ _Last updated: 2026-10-27 21:57 UTC_
 - [Praktikum Interne Kommunikation und Presse](https://jobs.smartrecruiters.com/BoschGroup/744000158053455) — Karlsruhe, Germany
 - [Praktikum im Bereich MEMS & Elektronik – Entwicklung, Charakterisierung und Musteraufbau](https://jobs.smartrecruiters.com/BoschGroup/744000158045199) — Reutlingen, Germany
 - [Pflichtpraktikum im Bereich Corporate Strategy](https://jobs.smartrecruiters.com/BoschGroup/744000158003862) — Gerlingen, Germany
+- [Praktikum in der werblichen Produktkommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000157999429) — Karlsruhe, Germany
 - [Praktikum in der technischen Videoproduktion und Animation ](https://jobs.smartrecruiters.com/BoschGroup/744000157975549) — Wernau (Neckar), Germany
 - [Pflichtpraktikum im Bereich Applikation Steuergeräte im Fahrzeug](https://jobs.smartrecruiters.com/BoschGroup/744000157971820) — Schwieberdingen, Germany
 - [Pflichtpraktikum Projektmanagement – Neuanlauf & Fertigung von Steuergeräten](https://jobs.smartrecruiters.com/BoschGroup/744000157967209) — Salzgitter, Germany

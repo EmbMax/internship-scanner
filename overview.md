@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-10-28 12:23 UTC_
+_Last updated: 2026-10-28 18:43 UTC_
 
-## Automated matches (330)
+## Automated matches (332)
 
 ### Amazon
 - [Business Developer Intern, Early Careers 2027](https://www.amazon.jobs/en/jobs/10587696/business-developer-intern-early-careers-2027) — Munich, Bavaria, DEU
@@ -17,6 +17,12 @@ _Last updated: 2026-10-28 12:23 UTC_
 - [Retail Vendor Manager Working Student 2027](https://www.amazon.jobs/en/jobs/10567835/retail-vendor-manager-working-student-2027) — Munich, Bavaria, DEU
 
 ### Bosch
+- [Praktikum Retail Marketing im nationalen und internationalen Key Account Management](https://jobs.smartrecruiters.com/BoschGroup/744000158339389) — Leinfelden-Echterdingen, Germany
+- [Praktikum in der Charakterisierung optischer Sensoren (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000158336959) — Kusterdingen, Germany
+- [Internship in Characterization of Optical Sensors](https://jobs.smartrecruiters.com/BoschGroup/744000158334694) — Kusterdingen, Germany
+- [Mandatory Internship in Organizational Development and Communication in an International Team](https://jobs.smartrecruiters.com/BoschGroup/744000158326335) — Stuttgart, Germany
+- [Pflichtpraktikum Organisationsentwicklung und Kommunikation im internationalen Team](https://jobs.smartrecruiters.com/BoschGroup/744000158326139) — Stuttgart, Germany
+- [Praktikum im Bereich eBike Testing für Bosch eBike Systems](https://jobs.smartrecruiters.com/BoschGroup/744000158286444) — Reutlingen, Germany
 - [Praktikum im Sondermaschinenbau – Konstruktion und Entwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000158278389) — Immenstadt im Allgäu, Germany
 - [Praktikum im Bereich Digital Learning und SAP S/4HANA Training](https://jobs.smartrecruiters.com/BoschGroup/744000158273248) — Stuttgart, Germany
 - [Werkstudent in der Halbleiterfertigung - Metrology (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000158262929) — Reutlingen, Germany
@@ -119,7 +125,6 @@ _Last updated: 2026-10-28 12:23 UTC_
 - [Pflichtpraktikum in der Prozessentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000155705066) — Immenstadt im Allgäu, Germany
 - [Praktikum im Bereich Marketing, Unternehmenskommunikation und Interne Kommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000155699649) — Frankfurt am Main, Germany
 - [Pflichtpraktikum im Technischen Vertrieb](https://jobs.smartrecruiters.com/BoschGroup/744000155694234) — Freiburg im Breisgau, Germany
-- [Pflichtpraktikum im Betrieblichen Gesundheitsmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000155523339) — Gerlingen, Germany
 - [Praktikum im Bereich Einkaufsqualität](https://jobs.smartrecruiters.com/BoschGroup/744000155505319) — Karlsruhe, Germany
 - [Pflichtpraktikum im Bereich Change Management, Kommunikation und Design](https://jobs.smartrecruiters.com/BoschGroup/744000155501129) — Gerlingen, Germany
 - [Pflichtpraktikum Entwicklung - Kalibrierequipment für Fahrerassistenzsysteme](https://jobs.smartrecruiters.com/BoschGroup/744000155485559) — Plochingen, Germany
@@ -223,7 +228,6 @@ _Last updated: 2026-10-28 12:23 UTC_
 - [Praktikum in der Montage- und Prüfplanung für Hydraulikpumpen](https://jobs.smartrecruiters.com/BoschGroup/744000151329139) — Horb am Neckar, Germany
 - [Praktikum Human Resources - Personalmanagement und Personalentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000151323519) — Ansbach, Germany
 - [Praktikum im Bereich Fertigung/ Lean Management](https://jobs.smartrecruiters.com/BoschGroup/744000151314805) — Horb am Neckar, Germany
-- [Praktikum im Bereich Controlling](https://jobs.smartrecruiters.com/BoschGroup/744000151315349) — Horb a. N., Germany
 - [Praktikum im Bereich Ausbildung](https://jobs.smartrecruiters.com/BoschGroup/744000151314969) — Horb am Neckar, Germany
 - [Praktikum Prozessoptimierung in der hochautomatisierten Fertigung](https://jobs.smartrecruiters.com/BoschGroup/744000151015440) — Immenstadt im Allgäu, Germany
 - [Praktikum in der internen Kommunikation und kontinuierlichen Verbesserung](https://jobs.smartrecruiters.com/BoschGroup/744000150988719) — Immenstadt im Allgäu, Germany
@@ -327,8 +331,6 @@ _Last updated: 2026-10-28 12:23 UTC_
 - [Pflichtpraktikum Logistik](https://jobs.smartrecruiters.com/BoschGroup/744000131636512) — Immenstadt im Allgäu, Germany
 - [Praktikum im Bereich Werkslogistik Informationsfluss - remote möglich](https://jobs.smartrecruiters.com/BoschGroup/744000131126209) — Lohr am Main, Germany
 - [Praktikum in der Prozessentwicklung und -überwachung beim Laserstrahlschweißen](https://jobs.smartrecruiters.com/BoschGroup/744000130376990) — Stuttgart, Germany
-- [Praktikum im Einkauf eBike - Projektmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000129131619) — Reutlingen, Germany
-- [Pflichtpraktikum in der Fertigungsplanung](https://jobs.smartrecruiters.com/BoschGroup/744000128884461) — Bietigheim-Bissingen, Germany
 - [Praktikum Datenanalyse und Softwaremonitoring](https://jobs.smartrecruiters.com/BoschGroup/744000104910695) — Stuttgart, Germany
 - [Werkstudent im Bereich Data Protection Applications (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/743999976099242) — Stuttgart, Germany
 

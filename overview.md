@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-10-29 12:33 UTC_
+_Last updated: 2026-10-29 18:51 UTC_
 
-## Automated matches (333)
+## Automated matches (339)
 
 ### Amazon
 - [Business Developer Intern, Early Careers 2027](https://www.amazon.jobs/en/jobs/10587696/business-developer-intern-early-careers-2027) — Munich, Bavaria, DEU
@@ -16,6 +16,12 @@ _Last updated: 2026-10-29 12:33 UTC_
 - [Program Manager Intern 6 Months - 2027 ](https://www.amazon.jobs/en/jobs/10570135/program-manager-intern-6-months-2027) — Hamburg, Hamburg, DEU
 
 ### Bosch
+- [Pflichtpraktikum im technischen Vertrieb – Erstausrüstung im Bereich Off-Highway](https://jobs.smartrecruiters.com/BoschGroup/744000158543945) — Karlsruhe, Germany
+- [Pflichtpraktikum in der MFC - Fertigungskoordination  ](https://jobs.smartrecruiters.com/BoschGroup/744000158536170) — Schweinfurt, Germany
+- [Pflichtpraktikum im Bereich Logistik und Supply Chain](https://jobs.smartrecruiters.com/BoschGroup/744000158535389) — Bietigheim-Bissingen, Germany
+- [Pflichtpraktikum im Bereich Agentic AI Harness, Generative KI und agentische Workflows (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000158529669) — Schwieberdingen, Germany
+- [Mandatory Internship in Agentic AI Harness, Generative AI & Agentic Workflows](https://jobs.smartrecruiters.com/BoschGroup/744000158528363) — Schwieberdingen, Germany
+- [Pflichtpraktikum im Bereich International Human Resources ](https://jobs.smartrecruiters.com/BoschGroup/744000158509442) — Abstatt, Germany
 - [Praktikum Personalmanagement ](https://jobs.smartrecruiters.com/BoschGroup/744000158505538) — Lohr am Main, Germany
 - [Praktikum Digitale Kommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000158505240) — Karlsruhe, Germany
 - [Praktikum im Bereich Prüfung und Entwicklung von Wärmepumpensystemen (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000158491859) — Wernau (Neckar), Germany

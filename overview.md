@@ -1,11 +1,11 @@
 # Germany internship overview
 
-_Last updated: 2026-10-29 23:09 UTC_
+_Last updated: 2026-10-30 12:24 UTC_
 
-## Automated matches (339)
+## Automated matches (343)
 
 ### Amazon
-- [Business Developer Intern, Early Careers 2027](https://www.amazon.jobs/en/jobs/10587696/business-developer-intern-early-careers-2027) — Munich, Bavaria, DEU
+- [Business Developer Intern, Early Careers 2027](https://www.amazon.jobs/en/jobs/10593299/business-developer-intern-early-careers-2027) — Munich, Bavaria, DEU
 - [Praktikum im Bereich Logistik - Berlin - Start 2027](https://www.amazon.jobs/en/jobs/10587449/praktikum-im-bereich-logistik-berlin-start-2027) — Berlin, Berlin, DEU
 - [Operations Intern](https://www.amazon.jobs/en/jobs/10585201/operations-intern) — Berlin, Berlin, DEU
 - [2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10574996/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition) — Berlin, Berlin, DEU
@@ -16,6 +16,13 @@ _Last updated: 2026-10-29 23:09 UTC_
 - [Program Manager Intern 6 Months - 2027 ](https://www.amazon.jobs/en/jobs/10570135/program-manager-intern-6-months-2027) — Hamburg, Hamburg, DEU
 
 ### Bosch
+- [Praktikum in der Logistikplanung Schrägachse/Schrägscheibe](https://jobs.smartrecruiters.com/BoschGroup/744000158730840) — Elchingen, Germany
+- [Werkstudent Graphic Design & Digital Content Production (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000158726449) — Wernau (Neckar), Germany
+- [Praktikum in der Ersatzteillogistik](https://jobs.smartrecruiters.com/BoschGroup/744000158719999) — Lollar, Germany
+- [Praktikum Graphic Design & Digital Content Production](https://jobs.smartrecruiters.com/BoschGroup/744000158717724) — Wernau (Neckar), Germany
+- [Praktikum im Bereich Werkslogistik Informationsfluss - remote möglich](https://jobs.smartrecruiters.com/BoschGroup/744000158697024) — Lohr am Main, Germany
+- [Werkstudent im Bereich Training (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000158697764) — Plochingen, Germany
+- [Praktikum  Energie- und Gebäudetechnik](https://jobs.smartrecruiters.com/BoschGroup/744000158672879) — Ansbach, Germany
 - [Pflichtpraktikum im technischen Vertrieb – Erstausrüstung im Bereich Off-Highway](https://jobs.smartrecruiters.com/BoschGroup/744000158543945) — Karlsruhe, Germany
 - [Pflichtpraktikum in der MFC - Fertigungskoordination  ](https://jobs.smartrecruiters.com/BoschGroup/744000158536170) — Schweinfurt, Germany
 - [Pflichtpraktikum im Bereich Logistik und Supply Chain](https://jobs.smartrecruiters.com/BoschGroup/744000158535389) — Bietigheim-Bissingen, Germany
@@ -337,9 +344,6 @@ _Last updated: 2026-10-29 23:09 UTC_
 - [Praktikum im Bereich Electronic Services](https://jobs.smartrecruiters.com/BoschGroup/744000134229319) — Karlsruhe, Germany
 - [Pflichtpraktikum im Change Management & Organisationsentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000133548872) — Stuttgart, Germany
 - [Praktikum in der Film- und Videokommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000133504109) — Stuttgart, Germany
-- [Praktikum im Produktmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000131836934) — Frankfurt am Main, Germany
-- [Pflichtpraktikum Logistik](https://jobs.smartrecruiters.com/BoschGroup/744000131636512) — Immenstadt im Allgäu, Germany
-- [Praktikum im Bereich Werkslogistik Informationsfluss - remote möglich](https://jobs.smartrecruiters.com/BoschGroup/744000131126209) — Lohr am Main, Germany
 - [Praktikum Datenanalyse und Softwaremonitoring](https://jobs.smartrecruiters.com/BoschGroup/744000104910695) — Stuttgart, Germany
 - [Werkstudent im Bereich Data Protection Applications (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/743999976099242) — Stuttgart, Germany
 
@@ -378,9 +382,3 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Siemens](https://jobs.siemens.com/careers?query=intern&location=Germany)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 - [TikTok / ByteDance](https://lifeattiktok.com/search?location_code_list=1108443&recruitment_id_list=202)
-
-## Sources that failed this run (1)
-
-These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
-
-- **Palantir**: ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=20)

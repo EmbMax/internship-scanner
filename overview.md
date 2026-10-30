@@ -1,21 +1,23 @@
 # Germany internship overview
 
-_Last updated: 2026-10-30 12:24 UTC_
+_Last updated: 2026-10-30 18:29 UTC_
 
-## Automated matches (343)
+## Automated matches (342)
 
 ### Amazon
 - [Business Developer Intern, Early Careers 2027](https://www.amazon.jobs/en/jobs/10593299/business-developer-intern-early-careers-2027) — Munich, Bavaria, DEU
 - [Praktikum im Bereich Logistik - Berlin - Start 2027](https://www.amazon.jobs/en/jobs/10587449/praktikum-im-bereich-logistik-berlin-start-2027) — Berlin, Berlin, DEU
 - [Operations Intern](https://www.amazon.jobs/en/jobs/10585201/operations-intern) — Berlin, Berlin, DEU
+- [Working Student - Mobile Performance Marketing (EU)](https://www.amazon.jobs/en/jobs/10593566/working-student-mobile-performance-marketing-eu) — Berlin, Berlin, DEU
 - [2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10574996/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition) — Berlin, Berlin, DEU
 - [(Physical) Security Specialist Intern - 2027 Internship](https://www.amazon.jobs/en/jobs/10573267/physical-security-specialist-intern-2027-internship) — Frankfurt, Hesse, DEU
 - [General Marketing Manager Intern (12m) - 2027](https://www.amazon.jobs/en/jobs/10572992/general-marketing-manager-intern-12m-2027) — Munich, Bavaria, DEU
 - [System Engineer internship 2027 (6 months), ESC Managed Operations](https://www.amazon.jobs/en/jobs/10571716/system-engineer-internship-2027-6-months-esc-managed-operations) — Berlin, Berlin, DEU
 - [Data Center Engineering Operations Technician - 2027 Internship, DCEO](https://www.amazon.jobs/en/jobs/10570218/data-center-engineering-operations-technician-2027-internship-dceo) — Frankfurt, Hesse, DEU
-- [Program Manager Intern 6 Months - 2027 ](https://www.amazon.jobs/en/jobs/10570135/program-manager-intern-6-months-2027) — Hamburg, Hamburg, DEU
 
 ### Bosch
+- [Pflichtpraktikum in der Produktkommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000158742789) — Plochingen, Germany
+- [Praktikum im Bereich Brandschutz und Gefahrenabwehr](https://jobs.smartrecruiters.com/BoschGroup/744000158735069) — Dresden, Germany
 - [Praktikum in der Logistikplanung Schrägachse/Schrägscheibe](https://jobs.smartrecruiters.com/BoschGroup/744000158730840) — Elchingen, Germany
 - [Werkstudent Graphic Design & Digital Content Production (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000158726449) — Wernau (Neckar), Germany
 - [Praktikum in der Ersatzteillogistik](https://jobs.smartrecruiters.com/BoschGroup/744000158719999) — Lollar, Germany
@@ -160,7 +162,6 @@ _Last updated: 2026-10-30 12:24 UTC_
 - [Pflichtpraktikum im technischen Vertrieb](https://jobs.smartrecruiters.com/BoschGroup/744000155242439) — Stuttgart, Germany
 - [Werkstudent im Bereich Marketing (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000155237342) — Wetzlar, Germany
 - [Pflichtpraktikum in der Fertigungsplanung im Bereich Lambdasensor ](https://jobs.smartrecruiters.com/BoschGroup/744000155232231) — Stuttgart, Germany
-- [Pflichtpraktikum zum Aufbau eines Wissensagenten für Brennstoffzellensysteme in Python](https://jobs.smartrecruiters.com/BoschGroup/744000155233249) — Stuttgart, Germany
 - [Werkstudent Entwicklung, experimentelle Validierung, Charakterisierung eines Schnelltests zur Bestimmung der Korrosionsfestigkeit elektronischer Bauelemente (w/m/div.)  ](https://jobs.smartrecruiters.com/BoschGroup/744000155231104) — Dresden, Germany
 - [Pflichtpraktikum in der Fertigungsplanung im Prozess- und Qualitätsbereich](https://jobs.smartrecruiters.com/BoschGroup/744000155226929) — Stuttgart, Germany
 - [Master Thesis on Closed-Loop Reasoning in LLM Agents for Evaluating HEMS Parameter Effects Using Time-Series Foundation Models via MCP](https://jobs.smartrecruiters.com/BoschGroup/744000155203499) — Renningen, Germany
@@ -192,7 +193,6 @@ _Last updated: 2026-10-30 12:24 UTC_
 - [ Pflichtpraktikum Data Analytics & Intelligent Process Automation](https://jobs.smartrecruiters.com/BoschGroup/744000154387546) — Stuttgart, Germany
 - [Werkstudent Equipment Integration im Halbleiterwerk (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000154378074) — Reutlingen, Germany
 - [Praktikum Marketing und Vertrieb - Werkstattausrüstung](https://jobs.smartrecruiters.com/BoschGroup/744000154379581) — Karlsruhe, Germany
-- [Praktikum Change-Management im Facility Management](https://jobs.smartrecruiters.com/BoschGroup/744000154376269) — Dresden, Germany
 - [Praktikum Business Operations Connected Parking](https://jobs.smartrecruiters.com/BoschGroup/744000154346489) — Frankfurt am Main, Germany
 - [Pflichtpraktikum im Projektmanagement – Markenstrategie, Wissensmanagement und Digitalisierung](https://jobs.smartrecruiters.com/BoschGroup/744000154089011) — Gerlingen, Germany
 - [Werkstudent im Bereich Gebäudesicherheit (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000154044109) — Hamburg, Germany
@@ -334,7 +334,6 @@ _Last updated: 2026-10-30 12:24 UTC_
 - [Praktikum im Projektmanagement - Sondermaschinenbau](https://jobs.smartrecruiters.com/BoschGroup/744000135478572) — Stuttgart, Germany
 - [Praktikum im Bereich Sales & Market Intelligence ](https://jobs.smartrecruiters.com/BoschGroup/744000135418960) — Ulm, Germany
 - [Praktikum im Bereich Sales & Market Intelligence ](https://jobs.smartrecruiters.com/BoschGroup/744000135406429) — Lohr am Main, Germany
-- [Werkstudent im Bereich Integrationstests (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000135223499) — Erbach, Germany
 - [Praktikum Data & AI Solutions im industriellen Sondermaschinenbau](https://jobs.smartrecruiters.com/BoschGroup/744000135168409) — Immenstadt im Allgäu, Germany
 - [Praktikum im Sondermaschinenbau](https://jobs.smartrecruiters.com/BoschGroup/744000135165389) — Immenstadt im Allgäu, Germany
 - [ Pflichtpraktikum für Digitalisierungsprojekte im Fertigungsumfeld](https://jobs.smartrecruiters.com/BoschGroup/744000134982764) — Immenstadt im Allgäu, Germany

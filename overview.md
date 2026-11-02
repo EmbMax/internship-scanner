@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-11-02 15:07 UTC_
+_Last updated: 2026-11-02 23:22 UTC_
 
-## Automated matches (346)
+## Automated matches (348)
 
 ### Amazon
 - [Business Developer Intern, Early Careers 2027](https://www.amazon.jobs/en/jobs/10593299/business-developer-intern-early-careers-2027) — Munich, Bavaria, DEU
@@ -15,6 +15,8 @@ _Last updated: 2026-11-02 15:07 UTC_
 - [System Engineer internship 2027 (6 months), ESC Managed Operations](https://www.amazon.jobs/en/jobs/10571716/system-engineer-internship-2027-6-months-esc-managed-operations) — Berlin, Berlin, DEU
 
 ### Bosch
+- [Abschlussarbeit Thermische Fügeverfahren im Bereich Schweißtechnik](https://jobs.smartrecruiters.com/BoschGroup/744000159179680) — Immenstadt im Allgäu, Germany
+- [Praktikum im Bereich Elektrische Entwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000159169680) — Gunzenhausen, Germany
 - [Praktikum im Bereich digitale und integrierte Produktionslösungen (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000159153954) — Stuttgart, Germany
 - [Internship in Digital & Integrated Production Solutions](https://jobs.smartrecruiters.com/BoschGroup/744000159155779) — Stuttgart, Germany
 - [Praktikum Chemische Spurenanalytik in der Mikroelektronik](https://jobs.smartrecruiters.com/BoschGroup/744000159149060) — Dresden, Germany

@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-11-03 20:27 UTC_
+_Last updated: 2026-11-04 01:07 UTC_
 
-## Automated matches (352)
+## Automated matches (351)
 
 ### Amazon
 - [Business Developer Intern, Early Careers 2027](https://www.amazon.jobs/en/jobs/10593299/business-developer-intern-early-careers-2027) — Munich, Bavaria, DEU
@@ -365,9 +365,6 @@ _Last updated: 2026-11-03 20:27 UTC_
 ### N26
 - [Intern, Corporate Governance (6 Months) ](https://n26.com/en-eu/careers/positions/8330667?gh_jid=8330667) — Berlin
 
-### Nvidia
-- [Software Engineering Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern---2027_JR2029184) — Germany, Munich
-
 ## Watched pages (23)
 
 These employers have no usable job API, so their career pages are monitored for changes instead: internship-related text spotted on the page is diffed between runs, and anything new triggers an alert. JS-only pages can't be watched this way - use the links directly.
@@ -395,3 +392,9 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Siemens](https://jobs.siemens.com/careers?query=intern&location=Germany)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 - [TikTok / ByteDance](https://lifeattiktok.com/search?location_code_list=1108443&recruitment_id_list=202)
+
+## Sources that failed this run (1)
+
+These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
+
+- **Palantir**: ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=20)

@@ -1,10 +1,11 @@
 # Germany internship overview
 
-_Last updated: 2026-11-04 13:59 UTC_
+_Last updated: 2026-11-04 20:45 UTC_
 
-## Automated matches (356)
+## Automated matches (357)
 
 ### Amazon
+- [Corporate Human Resources Partner Working Student (12 Months) - 2027](https://www.amazon.jobs/en/jobs/10596682/corporate-human-resources-partner-working-student-12-months-2027) — Berlin, Berlin, DEU
 - [Business Developer Intern, Early Careers 2027](https://www.amazon.jobs/en/jobs/10593299/business-developer-intern-early-careers-2027) — Munich, Bavaria, DEU
 - [Praktikum im Bereich Logistik - Berlin - Start 2027](https://www.amazon.jobs/en/jobs/10587449/praktikum-im-bereich-logistik-berlin-start-2027) — Berlin, Berlin, DEU
 - [Operations Intern](https://www.amazon.jobs/en/jobs/10585201/operations-intern) — Berlin, Berlin, DEU
@@ -14,6 +15,8 @@ _Last updated: 2026-11-04 13:59 UTC_
 - [(Physical) Security Specialist Intern - 2027 Internship](https://www.amazon.jobs/en/jobs/10573267/physical-security-specialist-intern-2027-internship) — Frankfurt, Hesse, DEU
 
 ### Bosch
+- [Werkstudent im Bereich Technik (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000159667549) — Ulm, Germany
+- [Werkstudent im Bereich Industrial Engineering und Digitalisierung (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000159663629) — Nürnberg, Germany
 - [Pflichtpraktikum HR Administration / Personalbetreuung](https://jobs.smartrecruiters.com/BoschGroup/744000159631747) — München, Germany
 - [Pflichtpraktikum im Supply Chain Management - Bereich Planungslogistik](https://jobs.smartrecruiters.com/BoschGroup/744000159626594) — Stuttgart, Germany
 - [Pflichtpraktikum im strategischen Einkauf für Drehteile (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000159618748) — Elchingen, Germany
@@ -275,8 +278,6 @@ _Last updated: 2026-11-04 13:59 UTC_
 - [Praktikum in der internen Kommunikation und kontinuierlichen Verbesserung](https://jobs.smartrecruiters.com/BoschGroup/744000150988719) — Immenstadt im Allgäu, Germany
 - [Werkstudent in der SiC-Epitaxie (w/m/div.) ](https://jobs.smartrecruiters.com/BoschGroup/744000150950859) — Reutlingen, Germany
 - [Praktikum im Bereich Digital Engineering & AI](https://jobs.smartrecruiters.com/BoschGroup/744000150675159) — Leinfelden-Echterdingen, Germany
-- [Werkstudent*in 3D-Animation von Sensoren – Technische Inhalte (f/m/div.) (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000150395577) — Kusterdingen, Germany
-- [Working Student 3D Animation of Sensors Technical Content (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000150398990) — Kusterdingen, Germany
 - [Praktikum im Bereich Controlling](https://jobs.smartrecruiters.com/BoschGroup/744000150287719) — Elchingen, Germany
 - [Pflichtpraktikum im Bereich Einkauf](https://jobs.smartrecruiters.com/BoschGroup/744000150052969) — Stuttgart, Germany
 - [Praktikum im Bereich Materialfeldeinkauf](https://jobs.smartrecruiters.com/BoschGroup/744000150008697) — Lohr am Main, Germany

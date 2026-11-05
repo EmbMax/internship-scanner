@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-11-04 20:45 UTC_
+_Last updated: 2026-11-05 01:22 UTC_
 
-## Automated matches (357)
+## Automated matches (358)
 
 ### Amazon
 - [Corporate Human Resources Partner Working Student (12 Months) - 2027](https://www.amazon.jobs/en/jobs/10596682/corporate-human-resources-partner-working-student-12-months-2027) — Berlin, Berlin, DEU
@@ -370,6 +370,9 @@ _Last updated: 2026-11-04 20:45 UTC_
 
 ### N26
 - [Intern, Corporate Governance (6 Months) ](https://n26.com/en-eu/careers/positions/8330667?gh_jid=8330667) — Berlin
+
+### Nvidia
+- [Software Engineering Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern---2027_JR2029184) — Germany, Munich
 
 ## Watched pages (23)
 

@@ -1,10 +1,11 @@
 # Germany internship overview
 
-_Last updated: 2026-11-09 15:38 UTC_
+_Last updated: 2026-11-10 00:01 UTC_
 
-## Automated matches (364)
+## Automated matches (366)
 
 ### Amazon
+- [Praktikum im Bereich Logistik - 2027](https://www.amazon.jobs/en/jobs/10599875/praktikum-im-bereich-logistik-2027) — Berlin, Berlin, DEU
 - [Corporate Human Resources Partner Working Student (12 Months) - 2027](https://www.amazon.jobs/en/jobs/10596682/corporate-human-resources-partner-working-student-12-months-2027) — Berlin, Berlin, DEU
 - [Business Developer Intern, Early Careers 2027](https://www.amazon.jobs/en/jobs/10593299/business-developer-intern-early-careers-2027) — Munich, Bavaria, DEU
 - [Praktikum im Bereich Logistik - Berlin - Start 2027](https://www.amazon.jobs/en/jobs/10587449/praktikum-im-bereich-logistik-berlin-start-2027) — Berlin, Berlin, DEU
@@ -14,6 +15,7 @@ _Last updated: 2026-11-09 15:38 UTC_
 - [2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10574996/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition) — Berlin, Berlin, DEU
 
 ### Bosch
+- [Werkstudent im Bereich Change - Kommunikation & Trainingsmanagement (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000160669369) — Wernau (Neckar), Germany
 - [Pflichtpraktikum Marketing, Messen und Events](https://jobs.smartrecruiters.com/BoschGroup/744000160623829) — Elchingen, Germany
 - [Pflichtpraktikum Digitales Marketing & Sales Track-and-Trace](https://jobs.smartrecruiters.com/BoschGroup/744000160618329) — Stuttgart, Germany
 - [Pflichtpraktikum im Projektmanagement und Support für Industrie 4.0 Logistik](https://jobs.smartrecruiters.com/BoschGroup/744000160616719) — Stuttgart, Germany
@@ -392,7 +394,7 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Continental](https://jobs.continental.com/en/search-jobs/Germany/)
 - [DeepL](https://jobs.deepl.com/)
 - [Deutsche Telekom](https://careers.telekom.com/en/jobs?query=intern)
-- [Google](https://www.google.com/about/careers/applications/jobs/results?target_level=INTERN&location=Germany) — 4 internship mention(s) on page
+- [Google](https://www.google.com/about/careers/applications/jobs/results?target_level=INTERN&location=Germany) — 6 internship mention(s) on page
 - [IBM](https://www.ibm.com/careers/search?field_keyword_18[0]=Internship&field_keyword_08[0]=Germany)
 - [Infineon](https://www.infineon.com/cms/en/careers/working-at-infineon/students/)
 - [JetBrains Internship Program](https://internship.jetbrains.com/) — 8 internship mention(s) on page

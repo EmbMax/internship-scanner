@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-11-11 01:45 UTC_
+_Last updated: 2026-11-11 13:49 UTC_
 
-## Automated matches (358)
+## Automated matches (363)
 
 ### Amazon
 - [Praktikum im Bereich Logistik - 2027](https://www.amazon.jobs/en/jobs/10599875/praktikum-im-bereich-logistik-2027) — Berlin, Berlin, DEU
@@ -14,6 +14,18 @@ _Last updated: 2026-11-11 01:45 UTC_
 - [Associate Solutions Architect Internship 2027](https://www.amazon.jobs/en/jobs/10582552/associate-solutions-architect-internship-2027) — Munich, Bavaria, DEU
 
 ### Bosch
+- [Werkstudent im Testlabor – Hardware & Automation (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000161082579) — Hildesheim, Germany
+- [Praktikum Digital Marketing Communication](https://jobs.smartrecruiters.com/BoschGroup/744000161070934) — Elchingen, Germany
+- [Praktikum Internationales Produktmanagement – Air Conditioning](https://jobs.smartrecruiters.com/BoschGroup/744000161070929) — Wernau (Neckar), Germany
+- [Pflichtpraktikum IT-Sicherheit in der Fertigung](https://jobs.smartrecruiters.com/BoschGroup/744000161068984) — Stuttgart, Germany
+- [Abschlussarbeit: KI-Agent für automatisierte Maschinendiagnose und Ursachenanalyse (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000161056539) — Elchingen, Germany
+- [Thesis AI Agent for Automated Machine Diagnostics and Root-Cause Analysis](https://jobs.smartrecruiters.com/BoschGroup/744000161056509) — Elchingen, Germany
+- [Pflichtpraktikum: KI-Agent für automatisierte Maschinendiagnose und Ursachenanalyse (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000161055969) — Elchingen, Germany
+- [Mandatory Internship AI Agent for Automated Machine Diagnostics and Root-Cause Analysis](https://jobs.smartrecruiters.com/BoschGroup/744000161053719) — Elchingen, Germany
+- [Pflichtpraktikum im Bereich Supply Chain Management (m/w/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000161048630) — Homburg, Germany
+- [Praktikum in Content Management, Mediengestaltung und interne Kommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000161048500) — Lohr am Main, Germany
+- [Werkstudent Assistenz Projekteinkauf (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000161045239) — Schwäbisch Gmünd, Germany
+- [Werkstudent in der Digitalisierung und Logistikplanung (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000161037309) — Lohr am Main, Germany
 - [Werkstudent IT (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000160922937) — Arnstadt, Germany
 - [Praktikum Virtualisierung elektrischer Antriebe](https://jobs.smartrecruiters.com/BoschGroup/744000160891810) — Lohr am Main, Germany
 - [ Praktikum im International Product Management](https://jobs.smartrecruiters.com/BoschGroup/744000160882649) — Leinfelden-Echterdingen, Germany
@@ -36,7 +48,6 @@ _Last updated: 2026-11-11 01:45 UTC_
 - [Praktikum im Bereich Industrial Design](https://jobs.smartrecruiters.com/BoschGroup/744000160611614) — Leinfelden-Echterdingen, Germany
 - [Pflichtpraktikum in der Beschaffung und Logistik](https://jobs.smartrecruiters.com/BoschGroup/744000160608644) — Lohr am Main, Germany
 - [Pflichtpraktikum in der Planungslogistik](https://jobs.smartrecruiters.com/BoschGroup/744000160608387) — Waiblingen, Germany
-- [Praktikum im Industrial Design](https://jobs.smartrecruiters.com/BoschGroup/744000160607508) — Leinfelden-Echterdingen, Germany
 - [Pflichtpraktikum Digitalisierung und Automatisierung in der Logistik](https://jobs.smartrecruiters.com/BoschGroup/744000160584392) — Stuttgart, Germany
 - [Freiwilliges Praktikum für Absolventen (w/m/div.) für den Bereich Zukunftsperspektiven und Netzwerke](https://jobs.smartrecruiters.com/BoschGroup/744000160577559) — Berlin, Germany
 - [Pflichtpraktikum HR People & Culture - Personalentwicklung](https://jobs.smartrecruiters.com/BoschGroup/744000160576739) — Schweinfurt, Germany
@@ -50,7 +61,6 @@ _Last updated: 2026-11-11 01:45 UTC_
 - [Pflichtpraktikum im Qualitätsmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000160189910) — Plochingen, Germany
 - [Pflichtpraktikum Sales & Business Development](https://jobs.smartrecruiters.com/BoschGroup/744000160189430) — Stuttgart, Germany
 - [Praktikum im Bereich Sondermaschinenbau und Anlagentechnik ](https://jobs.smartrecruiters.com/BoschGroup/744000160185500) — Stuttgart, Germany
-- [Werkstudent Assistenz Projekteinkauf (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000160177089) — Schwäbisch Gmünd, Germany
 - [Praktikum Recruiting & Employer Branding ](https://jobs.smartrecruiters.com/BoschGroup/744000160173819) — München, Germany
 - [Pflichtpraktikum HR Administration / Personalbetreuung](https://jobs.smartrecruiters.com/BoschGroup/744000160170024) — München, Germany
 - [Pflichtpraktikum im Bereich International Human Resources ](https://jobs.smartrecruiters.com/BoschGroup/744000160160499) — Abstatt, Germany
@@ -72,7 +82,6 @@ _Last updated: 2026-11-11 01:45 UTC_
 - [Pflichtpraktikum im Bereich Technische Redaktion](https://jobs.smartrecruiters.com/BoschGroup/744000159849084) — Schwäbisch Gmünd, Germany
 - [Internship in MEMS & Electronics – Development, Characterization, and Prototyping](https://jobs.smartrecruiters.com/BoschGroup/744000159835435) — Reutlingen, Germany
 - [Praktikum Interne Kommunikation und Presse – Content Creation, Video und Design](https://jobs.smartrecruiters.com/BoschGroup/744000159810339) — Karlsruhe, Germany
-- [Praktikum in Content Management, Mediengestaltung und interne Kommunikation](https://jobs.smartrecruiters.com/BoschGroup/744000159800994) — Lohr am Main, Germany
 - [Pflichtpraktikum im Bereich Marketing, Kommunikation, Messen und Events](https://jobs.smartrecruiters.com/BoschGroup/744000159801250) — Ulm, Germany
 - [Praktikum Retail Marketing im nationalen und internationalen Key Account Management](https://jobs.smartrecruiters.com/BoschGroup/744000159788915) — Leinfelden-Echterdingen, Germany
 - [Praktikum Graphic Design & Digital Content Production](https://jobs.smartrecruiters.com/BoschGroup/744000159788519) — Wernau (Neckar), Germany
@@ -197,8 +206,6 @@ _Last updated: 2026-11-11 01:45 UTC_
 - [Pflichtpraktikum in der Personalabteilung (m/w/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000156232819) — Waiblingen, Germany
 - [Pflichtpraktikum im Bereich Human Resources ](https://jobs.smartrecruiters.com/BoschGroup/744000156231549) — Stuttgart, Germany
 - [Praktikum im Bereich Prozess- und Datenanalyse (Industrie 4.0)](https://jobs.smartrecruiters.com/BoschGroup/744000155992724) — Eisenach, Germany
-- [Pflichtpraktikum im strategischen Einkauf von logistischen Transportdienstleistungen (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000155984659) — Stuttgart, Germany
-- [Mandatory Internship in Strategic Purchasing of Logistic Transport Services](https://jobs.smartrecruiters.com/BoschGroup/744000155984519) — Stuttgart, Germany
 - [Praktikum in der Modellierung und Simulation von Wärmepumpensystemen (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000155976276) — Wernau (Neckar), Germany
 - [Internship in Modeling and Simulation of Heat Pump Systems](https://jobs.smartrecruiters.com/BoschGroup/744000155976242) — Wernau (Neckar), Germany
 - [Pflichtpraktikum im weltweiten Angebotscontrolling](https://jobs.smartrecruiters.com/BoschGroup/744000155950209) — Stuttgart, Germany
@@ -280,7 +287,6 @@ _Last updated: 2026-11-11 01:45 UTC_
 - [Praktikum in der Entwicklung mechanischer Fertigungstechnologien](https://jobs.smartrecruiters.com/BoschGroup/744000152135689) — Immenstadt im Allgäu, Germany
 - [Praktikum in der Produktentwicklung neuer Bremssysteme](https://jobs.smartrecruiters.com/BoschGroup/744000151829679) — Immenstadt im Allgäu, Germany
 - [Praktikum im Bereich Sales Performance Management](https://jobs.smartrecruiters.com/BoschGroup/744000151816009) — Gunzenhausen, Germany
-- [Praktikum im Bereich International Sales bei Bosch eBike Systems](https://jobs.smartrecruiters.com/BoschGroup/744000151563196) — Reutlingen, Germany
 - [Pflichtpraktikum im Vertrieb – Customer Team BMW Automotive (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000151544369) — Leonberg, Germany
 - [Mandatory Internship Sales Customer Team BMW Automotive](https://jobs.smartrecruiters.com/BoschGroup/744000151543674) — Leonberg, Germany
 - [Praktikum Manufacturing Engineering für Humanoide Robotik](https://jobs.smartrecruiters.com/BoschGroup/744000151330650) — Ansbach, Germany
@@ -297,7 +303,6 @@ _Last updated: 2026-11-11 01:45 UTC_
 - [Praktikum im Bereich Materialfeldeinkauf](https://jobs.smartrecruiters.com/BoschGroup/744000150008697) — Lohr am Main, Germany
 - [Mandatory Internship Model Based Systems Engineering ](https://jobs.smartrecruiters.com/BoschGroup/744000149868802) — Wernau (Neckar), Germany
 - [Pflichtpraktikum Model Based Systems Engineering](https://jobs.smartrecruiters.com/BoschGroup/744000149873704) — Wernau (Neckar), Germany
-- [Pflichtpraktikum Data Engineering & Data Analytics im Akustik-Testing](https://jobs.smartrecruiters.com/BoschGroup/744000149861229) — Bühlertal, Germany
 - [Pflichtpraktikum im Lean Management](https://jobs.smartrecruiters.com/BoschGroup/744000149838109) — Bühl, Germany
 - [Pflichtpraktikum in der Fertigungsplanung Oberflächenbeschichtung](https://jobs.smartrecruiters.com/BoschGroup/744000149517574) — Stuttgart, Germany
 - [Praktikum in Personalmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000148985020) — Reutlingen, Germany
@@ -386,7 +391,7 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Continental](https://jobs.continental.com/en/search-jobs/Germany/)
 - [DeepL](https://jobs.deepl.com/)
 - [Deutsche Telekom](https://careers.telekom.com/en/jobs?query=intern)
-- [Google](https://www.google.com/about/careers/applications/jobs/results?target_level=INTERN&location=Germany) — 6 internship mention(s) on page
+- [Google](https://www.google.com/about/careers/applications/jobs/results?target_level=INTERN&location=Germany) — 4 internship mention(s) on page
 - [IBM](https://www.ibm.com/careers/search?field_keyword_18[0]=Internship&field_keyword_08[0]=Germany)
 - [Infineon](https://www.infineon.com/cms/en/careers/working-at-infineon/students/)
 - [JetBrains Internship Program](https://internship.jetbrains.com/) — 8 internship mention(s) on page
@@ -399,3 +404,9 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Siemens](https://jobs.siemens.com/careers?query=intern&location=Germany)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 - [TikTok / ByteDance](https://lifeattiktok.com/search?location_code_list=1108443&recruitment_id_list=202)
+
+## Sources that failed this run (1)
+
+These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
+
+- **SAP**: HTTPError: 403 Client Error: Forbidden for url: https://jobs.sap.com/en/jobs/

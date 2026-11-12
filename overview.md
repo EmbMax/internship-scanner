@@ -1,18 +1,20 @@
 # Germany internship overview
 
-_Last updated: 2026-11-12 14:51 UTC_
+_Last updated: 2026-11-12 21:47 UTC_
 
-## Automated matches (358)
+## Automated matches (361)
 
 ### Amazon
 - [Praktikum im Bereich Logistik - 2027](https://www.amazon.jobs/en/jobs/10599875/praktikum-im-bereich-logistik-2027) — Berlin, Berlin, DEU
 - [Corporate Human Resources Partner Working Student (12 Months) - 2027](https://www.amazon.jobs/en/jobs/10596682/corporate-human-resources-partner-working-student-12-months-2027) — Berlin, Berlin, DEU
 - [Working Student - Publisher Relations](https://www.amazon.jobs/en/jobs/10603182/working-student-publisher-relations) — Berlin, Berlin, DEU
 - [Business Developer Intern, Early Careers 2027](https://www.amazon.jobs/en/jobs/10593299/business-developer-intern-early-careers-2027) — Munich, Bavaria, DEU
+- [ AWS Commercial Sales Internship](https://www.amazon.jobs/en/jobs/10589659/aws-commercial-sales-internship) — Munich, Bavaria, DEU
 - [Working Student - Mobile Performance Marketing](https://www.amazon.jobs/en/jobs/10593566/working-student-mobile-performance-marketing) — Berlin, Berlin, DEU
 - [Associate Solutions Architect Internship 2027](https://www.amazon.jobs/en/jobs/10582552/associate-solutions-architect-internship-2027) — Munich, Bavaria, DEU
 
 ### Bosch
+- [Pflichtpraktikum im Produktmanagement - Bereich Vehicle Motion](https://jobs.smartrecruiters.com/BoschGroup/744000161320979) — Karlsruhe, Germany
 - [Praktikum Digital Marketing Communication](https://jobs.smartrecruiters.com/BoschGroup/744000161311330) — Elchingen, Germany
 - [Pflichtpraktikum im Marketing](https://jobs.smartrecruiters.com/BoschGroup/744000161312629) — Ludwigsburg, Germany
 - [Praktikum im Strategischen Einkauf ](https://jobs.smartrecruiters.com/BoschGroup/744000161303612) — München, Germany
@@ -366,6 +368,7 @@ _Last updated: 2026-11-12 14:51 UTC_
 ### Celonis
 - [AI & Management Consulting Intern (Value Engineering - DACH Market)](https://job-boards.greenhouse.io/celonis/jobs/7925721003?gh_jid=7925721003) — Munich, Germany
 - [Intern Strategic Program Management](https://job-boards.greenhouse.io/celonis/jobs/8156989003?gh_jid=8156989003) — Munich, Germany
+- [Working Student Legal Operations and Technology](https://job-boards.greenhouse.io/celonis/jobs/7813096003?gh_jid=7813096003) — Munich, Germany
 
 ### Helsing
 - [AI Research Intern (PhD) – 3D Computer Vision](https://helsing.ai/jobs/4941957101?gh_jid=4941957101) — Barcelona; Berlin; London; Munich; Paris
@@ -377,7 +380,7 @@ These employers have no usable job API, so their career pages are monitored for 
 - [AMD](https://careers.amd.com/careers-home/jobs?country=Germany&tags2=Intern)
 - [Adobe](https://careers.adobe.com/us/en/search-results?keywords=intern&location=Germany)
 - [Aleph Alpha](https://alephalpha.jobs.personio.de/)
-- [Apple](https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU) — 18 internship mention(s) on page
+- [Apple](https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU) — 14 internship mention(s) on page
 - [BMW Group](https://www.bmwgroup.jobs/de/en/jobfinder.html?fq=jobLevel:(%22Internship%22%20OR%20%22Student%22))
 - [CARIAD (VW Software)](https://cariad.technology/de/en/career/jobs.html)
 - [Cisco](https://jobs.cisco.com/jobs/SearchJobs/intern?locationsstring=Germany)

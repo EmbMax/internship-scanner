@@ -1,6 +1,6 @@
 # Germany internship overview
 
-_Last updated: 2026-11-14 02:03 UTC_
+_Last updated: 2026-11-14 13:12 UTC_
 
 ## Automated matches (364)
 
@@ -410,6 +410,6 @@ These employers have no usable job API, so their career pages are monitored for 
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
-- **Intel**: HTTPError: 521 Server Error: <none> for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
-- **Nvidia**: HTTPError: 521 Server Error: <none> for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
+- **Intel**: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+- **Nvidia**: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 - **SAP**: HTTPError: 403 Client Error: Forbidden for url: https://jobs.sap.com/en/jobs/

@@ -1,6 +1,6 @@
 # Germany internship overview
 
-_Last updated: 2026-11-14 13:12 UTC_
+_Last updated: 2026-11-14 18:59 UTC_
 
 ## Automated matches (364)
 
@@ -406,10 +406,8 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 - [TikTok / ByteDance](https://lifeattiktok.com/search?location_code_list=1108443&recruitment_id_list=202)
 
-## Sources that failed this run (3)
+## Sources that failed this run (1)
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
-- **Intel**: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-- **Nvidia**: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 - **SAP**: HTTPError: 403 Client Error: Forbidden for url: https://jobs.sap.com/en/jobs/

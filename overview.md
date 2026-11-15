@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-11-14 22:56 UTC_
+_Last updated: 2026-11-15 13:40 UTC_
 
-## Automated matches (364)
+## Automated matches (362)
 
 ### Amazon
 - [Praktikum im Bereich Logistik - 2027](https://www.amazon.jobs/en/jobs/10599875/praktikum-im-bereich-logistik-2027) — Berlin, Berlin, DEU
@@ -10,8 +10,6 @@ _Last updated: 2026-11-14 22:56 UTC_
 - [Working Student - Publisher Relations](https://www.amazon.jobs/en/jobs/10603182/working-student-publisher-relations) — Berlin, Berlin, DEU
 - [Business Developer Intern, Early Careers 2027](https://www.amazon.jobs/en/jobs/10593299/business-developer-intern-early-careers-2027) — Munich, Bavaria, DEU
 - [ AWS Commercial Sales Internship](https://www.amazon.jobs/en/jobs/10589659/aws-commercial-sales-internship) — Munich, Bavaria, DEU
-- [Working Student - Mobile Performance Marketing](https://www.amazon.jobs/en/jobs/10593566/working-student-mobile-performance-marketing) — Berlin, Berlin, DEU
-- [Associate Solutions Architect Internship 2027](https://www.amazon.jobs/en/jobs/10582552/associate-solutions-architect-internship-2027) — Munich, Bavaria, DEU
 
 ### Bosch
 - [Praktikum im Bereich IT-Projektmanagement](https://jobs.smartrecruiters.com/BoschGroup/744000161491619) — Stuttgart, Germany

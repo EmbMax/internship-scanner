@@ -1,6 +1,6 @@
 # Germany internship overview
 
-_Last updated: 2026-11-16 15:13 UTC_
+_Last updated: 2026-11-17 00:04 UTC_
 
 ## Automated matches (358)
 
@@ -398,11 +398,12 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 - [TikTok / ByteDance](https://lifeattiktok.com/search?location_code_list=1108443&recruitment_id_list=202)
 
-## Sources that failed this run (4)
+## Sources that failed this run (5)
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
 - **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
 - **Zalando**: HTTPError: 429 Client Error: Too Many Requests for url: https://zalando.wd3.myworkdayjobs.com/wday/cxs/zalando/ZalandoSiteWD/jobs
+- **Salesforce**: HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs
 - **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
 - **SAP**: HTTPError: 403 Client Error: Forbidden for url: https://jobs.sap.com/en/jobs/

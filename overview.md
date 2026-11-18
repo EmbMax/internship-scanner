@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-11-18 15:21 UTC_
+_Last updated: 2026-11-18 22:53 UTC_
 
-## Automated matches (362)
+## Automated matches (363)
 
 ### Amazon
 - [Sourcing Recruiter Intern DEU2027](https://www.amazon.jobs/en/jobs/10606898/sourcing-recruiter-intern-deu2027) — Munich, Bavaria, DEU
@@ -13,6 +13,7 @@ _Last updated: 2026-11-18 15:21 UTC_
 - [ AWS Commercial Sales Internship](https://www.amazon.jobs/en/jobs/10589659/aws-commercial-sales-internship) — Munich, Bavaria, DEU
 
 ### Bosch
+- [Werkstudent in der Entwicklung mit Fokus Normung (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000162328778) — Wetzlar, Germany
 - [Pflichtpraktikum im Einkauf (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000162315298) — Stuttgart, Germany
 - [Mandatory Internship in Purchasing](https://jobs.smartrecruiters.com/BoschGroup/744000162311480) — Stuttgart, Germany
 - [Pflichtpraktikum im strategischen Einkauf (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000162304617) — Stuttgart, Germany
@@ -402,9 +403,12 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 - [TikTok / ByteDance](https://lifeattiktok.com/search?location_code_list=1108443&recruitment_id_list=202)
 
-## Sources that failed this run (2)
+## Sources that failed this run (5)
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
+- **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
 - **Zalando**: HTTPError: 429 Client Error: Too Many Requests for url: https://zalando.wd3.myworkdayjobs.com/wday/cxs/zalando/ZalandoSiteWD/jobs
+- **Salesforce**: HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs
+- **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
 - **SAP**: HTTPError: 403 Client Error: Forbidden for url: https://jobs.sap.com/en/jobs/

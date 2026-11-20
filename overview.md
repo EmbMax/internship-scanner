@@ -1,6 +1,6 @@
 # Germany internship overview
 
-_Last updated: 2026-11-20 15:04 UTC_
+_Last updated: 2026-11-20 22:33 UTC_
 
 ## Automated matches (380)
 
@@ -386,7 +386,7 @@ _Last updated: 2026-11-20 15:04 UTC_
 ### Celonis
 - [AI & Management Consulting Intern (Value Engineering - DACH Market)](https://job-boards.greenhouse.io/celonis/jobs/7925721003?gh_jid=7925721003) — Munich, Germany
 - [Intern Strategic Program Management](https://job-boards.greenhouse.io/celonis/jobs/8156989003?gh_jid=8156989003) — Munich, Germany
-- [Strategy & Operations Intern](https://job-boards.greenhouse.io/celonis/jobs/8046316003?gh_jid=8046316003) — Munich, Germany
+- [Strategy & Operations Working Student](https://job-boards.greenhouse.io/celonis/jobs/8046316003?gh_jid=8046316003) — Munich, Germany
 - [Working Student Legal Operations and Technology](https://job-boards.greenhouse.io/celonis/jobs/7813096003?gh_jid=7813096003) — Munich, Germany
 
 ### Helsing
@@ -420,12 +420,10 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 - [TikTok / ByteDance](https://lifeattiktok.com/search?location_code_list=1108443&recruitment_id_list=202)
 
-## Sources that failed this run (5)
+## Sources that failed this run (3)
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
-- **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
 - **Zalando**: HTTPError: 429 Client Error: Too Many Requests for url: https://zalando.wd3.myworkdayjobs.com/wday/cxs/zalando/ZalandoSiteWD/jobs
 - **Salesforce**: HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs
-- **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
 - **SAP**: HTTPError: 403 Client Error: Forbidden for url: https://jobs.sap.com/en/jobs/

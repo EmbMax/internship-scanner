@@ -1,6 +1,6 @@
 # Germany internship overview
 
-_Last updated: 2026-11-25 16:57 UTC_
+_Last updated: 2026-11-26 00:55 UTC_
 
 ## Automated matches (383)
 

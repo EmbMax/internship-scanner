@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-11-27 22:34 UTC_
+_Last updated: 2026-11-27 22:56 UTC_
 
-## Automated matches (203)
+## Automated matches (199)
 
 ### Adobe
 - [Werkstudent / Working student Sales](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Munich/Werkstudent---Working-student-Sales_R172250-1) — Munich, Germany
@@ -181,12 +181,6 @@ _Last updated: 2026-11-27 22:34 UTC_
 - [Gruppenpraktikum Büromanagement (f/m/div) - Februar 2027](https://jobs.infineon.com/careers/job/563808972372622) — Munich, Germany
 - [Gruppenpraktikum Technik (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972372789) — Munich, Germany
 
-### Intel
-- [Application Debugger Development Intern (m/f/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Application-Debugger-Development-Intern--m-f-d-_JR0287947) — Germany, Munich
-- [Software Design Engineer Intern for Physical Design (m/f/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Software-Design-Engineer-Intern-for-Physical-Design--m-f-d-_JR0288937) — Germany, Munich
-- [System Debugger Development Intern (m/f/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/System-Debugger-Development-Intern--m-f-d-_JR0287946) — Germany, Munich
-- [Middleware Software Engineering Intern (m/f/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Middleware-Software-Engineering-Intern--m-f-d-_JR0288635) — Germany, Munich
-
 ### Microsoft
 - [Software Engineering INTERN](https://apply.careers.microsoft.com/careers/job/1970393557076037) — Germany, Baden-Württemberg, Stuttgart
 - [Cloud Solution Architecture INTERN](https://apply.careers.microsoft.com/careers/job/1970393557041287) — Germany, Multiple Locations, Multiple Locations
@@ -237,3 +231,10 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Mercedes-Benz Tech Innovation](https://www.mercedes-benz-techinnovation.com/en/careers/vacancies/)
 - [Porsche Digital](https://jobs.porsche.com/index.php?ac=search_result&search_criterion_channel%5B%5D=12)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
+
+## Sources that failed this run (2)
+
+These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
+
+- **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
+- **Salesforce**: HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs

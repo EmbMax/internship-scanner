@@ -21,6 +21,7 @@ import json
 import os
 import re
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -60,19 +61,48 @@ def matches_internship(title: str, keywords: list[str]) -> bool:
     return any(re.search(k, title, re.IGNORECASE) for k in keywords)
 
 
-def matches_germany(location: str, germany_locations: list[str]) -> bool:
-    loc = (location or "").lower()
-    return any(g.lower() in loc for g in germany_locations)
+def germany_pattern(germany_locations: list[str]) -> re.Pattern:
+    # Entries match as whole words, so a short city name can't fire inside a
+    # longer one ("Hof" in "Hoffman Estates", "Ulm" in "Culmore"). The word
+    # boundary is only added next to a letter/digit, which keeps entries like
+    # ", de," working as plain text.
+    parts = []
+    for entry in germany_locations:
+        entry = entry.lower()
+        left = r"(?<!\w)" if entry[0].isalnum() else ""
+        right = r"(?!\w)" if entry[-1].isalnum() else ""
+        parts.append(left + re.escape(entry) + right)
+    return re.compile("|".join(parts))
+
+
+def matches_germany(location: str, pattern: re.Pattern) -> bool:
+    return bool(pattern.search((location or "").lower()))
 
 
 def collect_jobs(config: dict) -> tuple[list[dict], list[dict], list[tuple[str, str]], list[tuple[str, int, str]]]:
     keywords = config["keywords"]
-    germany_locations = config["germany_locations"]
+    germany = germany_pattern(config["germany_locations"])
 
     found: list[dict] = []
     manual: list[dict] = []
     failures: list[tuple[str, str]] = []
     checked: list[tuple[str, int]] = []
+
+    def fetch(company: dict) -> tuple[list[dict] | None, str | None]:
+        adapter = ADAPTERS.get(company["platform"])
+        if adapter is None:
+            return None, f"unknown platform '{company['platform']}'"
+        try:
+            return adapter(company.get("params", {})), None
+        except Exception as exc:  # noqa: BLE001 - one bad company must not kill the run
+            return None, f"{type(exc).__name__}: {exc}"
+
+    # Each company talks to a different site, so fetch them side by side -
+    # the run then takes as long as the slowest source, not the sum of all.
+    # Results are still processed in companies.yaml order below.
+    to_fetch = [c for c in config["companies"] if c["platform"] != "manual"]
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        fetched = dict(zip((c["name"] for c in to_fetch), pool.map(fetch, to_fetch)))
 
     for company in config["companies"]:
         name = company["name"]
@@ -88,25 +118,23 @@ def collect_jobs(config: dict) -> tuple[list[dict], list[dict], list[tuple[str, 
         if platform == "watch":
             manual.append({"company": name, "url": params.get("url", "")})
 
-        adapter = ADAPTERS.get(platform)
-        if adapter is None:
-            failures.append((name, f"unknown platform '{platform}'"))
-            continue
-
-        try:
-            raw_jobs = adapter(params)
-        except Exception as exc:  # noqa: BLE001 - one bad company must not kill the run
-            failures.append((name, f"{type(exc).__name__}: {exc}"))
+        raw_jobs, error = fetched[name]
+        if raw_jobs is None:
+            failures.append((name, error))
             continue
 
         skip_location = company.get("skip_location_filter", False)
         kind = "watch" if platform == "watch" else "api"
         n_matches = 0
+        seen_ids: set[str] = set()
         for job in raw_jobs:
             if not matches_internship(job.get("title", ""), keywords):
                 continue
-            if not skip_location and not matches_germany(job.get("location", ""), germany_locations):
+            if not skip_location and not matches_germany(job.get("location", ""), germany):
                 continue
+            if job.get("id") in seen_ids:
+                continue
+            seen_ids.add(job.get("id"))
             n_matches += 1
             found.append({
                 "company": name,

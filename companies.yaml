@@ -1,18 +1,33 @@
 # Configuration for the internship finder.
 #
-# platform types:
-#   amazon      - Amazon's public jobs.json search API. Confirmed working live (Sep 2026).
-#   greenhouse  - Greenhouse job boards. Confirmed working live. Works for ANY company
-#                 on Greenhouse - just find their board_token (see README).
-#   lever       - Lever job boards. Officially documented public API. Works for ANY
-#                 company on Lever - just find their company slug (see README).
-#   workday     - Workday-hosted career sites. Confirmed working live for Zalando; the
-#                 same adapter drives Salesforce and Nvidia below. Works for ANY
-#                 Workday tenant - just find tenant/wd_host/site (see README).
+# platform types (all confirmed working live, Nov 2026, unless noted):
+#   amazon      - Amazon's public search API, filtered to Germany server-side.
+#   greenhouse  - Greenhouse job boards. Works for ANY company on Greenhouse -
+#                 just find their board_token (see README).
+#   lever       - Lever job boards. Officially documented public API. Works for
+#                 ANY company on Lever - just find their company slug (see README).
+#   workday     - Workday-hosted career sites. Works for ANY Workday tenant -
+#                 just find tenant/wd_host/site (see README). Where the tenant
+#                 offers a Germany country filter (Salesforce, Nvidia, Adobe),
+#                 the adapter finds and applies it by itself.
+#   eightfold   - Eightfold-hosted career sites (Microsoft, Infineon, Qualcomm).
+#                 host = careers hostname, domain = the customer id in the
+#                 site's own API calls. Germany-filtered server-side.
+#   avature     - Avature career sites. Keyword searches over the result
+#                 pages; only postings listed in Germany are kept. Currently
+#                 unused (was Siemens: base_url
+#                 https://jobs.siemens.com/en_US/externaljobs, ~90 requests/run).
+#   phenom      - Phenom career sites (Cisco). Germany-filtered server-side.
+#   ashby       - Ashby job boards. Documented public API. Works for ANY
+#                 company on Ashby - board = name in jobs.ashbyhq.com/<board>.
+#   jibe        - Jibe/iCIMS career sites (AMD). Germany-filtered server-side.
+#   ibm, oracle, tiktok - each employer's own careers API.
+#   meta        - Meta's careers site, rendered in a headless browser because
+#                 its postings only exist after JavaScript ran.
 #   successfactors - SuccessFactors career sites (server-rendered HTML, parsed
-#                 directly). Confirmed working live for SAP.
-#   smartrecruiters - SmartRecruiters documented public API. Confirmed working
-#                 live for Bosch (BoschGroup).
+#                 directly). Currently unused.
+#   smartrecruiters - SmartRecruiters documented public API. Currently unused;
+#                 kept because it works for ANY company on SmartRecruiters.
 #   watch       - No usable job API: the page itself is fetched each run and
 #                 internship-related text is diffed between runs; new text
 #                 triggers an alert linking to the page. Soft-fails (JS-only or
@@ -21,43 +36,25 @@
 #                 URLs are already Germany-filtered searches.
 #   manual      - Link-only, never fetched. Currently unused (watch replaced it).
 #
-# apple/microsoft adapters exist in adapters.py but are NOT wired to any company below:
-# both were tried live and failed (Apple's reverse-engineered endpoint now 404s, and
-# Microsoft's gcsservices.careers.microsoft.com hostname presents the wrong TLS cert -
-# the domain looks stale). Both employers run as "watch" entries instead - and Apple's
-# search page turns out to be server-rendered, so the watcher extracts its real job
-# titles anyway. See README's "Adapter status" section before resurrecting either.
+# Location scope is ALL of Germany. Sources that can filter by country do so
+# server-side; for the rest, the germany_locations list at the bottom decides.
 
 companies:
   - name: Amazon
     platform: amazon
+    skip_location_filter: true   # API is already filtered to Germany
     params:
       country_code: DEU
-
-  - name: Celonis
-    platform: greenhouse
-    params:
-      board_token: celonis
 
   - name: JetBrains
     platform: greenhouse
     params:
       board_token: jetbrains
 
-  - name: Helsing
-    platform: greenhouse
-    params:
-      board_token: helsing
-
   - name: N26
     platform: greenhouse
     params:
       board_token: n26
-
-  - name: HelloFresh
-    platform: greenhouse
-    params:
-      board_token: hellofresh
 
   - name: Stripe
     platform: greenhouse
@@ -91,13 +88,6 @@ companies:
       wd_host: wd1
       site: External
 
-  - name: Zalando
-    platform: workday
-    params:
-      tenant: zalando
-      wd_host: wd3
-      site: ZalandoSiteWD
-
   - name: Salesforce
     platform: workday
     params:
@@ -112,9 +102,93 @@ companies:
       wd_host: wd5
       site: NVIDIAExternalCareerSite
 
-  # --- Needs a manual look: no confirmed public API as of Sep 2026 ---
-  # (Apple and Microsoft were tried live and moved here after their reverse-engineered
-  # endpoints failed against the real service - see README "Adapter status" section.)
+  - name: Adobe
+    platform: workday
+    params:
+      tenant: adobe
+      wd_host: wd5
+      site: external_experienced
+
+  # Eightfold sites share one rate limit per client IP, so the adapter spaces
+  # these three out (about 2s per request) - they are the slow part of a run.
+  - name: Microsoft
+    platform: eightfold
+    params:
+      host: apply.careers.microsoft.com
+      domain: microsoft.com
+
+  - name: Infineon
+    platform: eightfold
+    params:
+      host: jobs.infineon.com
+      domain: infineon.com
+
+  - name: Qualcomm
+    platform: eightfold
+    params:
+      host: careers.qualcomm.com
+      domain: qualcomm.com
+
+  # Cisco's Germany filter also returns a few DACH postings (e.g. Zurich);
+  # the normal location filter drops those.
+  - name: Cisco
+    platform: phenom
+    params:
+      base_url: "https://careers.cisco.com"
+      country: Germany
+
+  - name: IBM
+    platform: ibm
+    params:
+      country: Germany
+
+  # location_id is Oracle's id for Germany (the locationId in the URL after
+  # choosing Germany on careers.oracle.com).
+  - name: Oracle
+    platform: oracle
+    params:
+      host: eeho.fa.us2.oraclecloud.com
+      site_number: CX_45001
+      site_name: jobsearch
+      location_id: 300000000106803
+
+  - name: AMD
+    platform: jibe
+    params:
+      base_url: "https://careers.amd.com"
+      country: Germany
+
+  - name: DeepL
+    platform: ashby
+    params:
+      board: DeepL
+
+  - name: Aleph Alpha
+    platform: ashby
+    params:
+      board: AlephAlpha
+
+  # TikTok's API filters by city code only. These are its German offices
+  # (Berlin, Munich, Duesseldorf, Hamburg) - add a code here if it opens
+  # another one (codes appear as city_info.code in the API response).
+  - name: TikTok / ByteDance
+    platform: tiktok
+    params:
+      location_codes: [CT_6, CT_226, CT_1102404, CT_1100743]
+
+  # Meta's careers site needs JavaScript, so this one is rendered in a
+  # headless Chrome/Chromium (preinstalled on GitHub's runners). `search` is
+  # typed into the site's own search, which also matches office locations.
+  - name: Meta
+    platform: meta
+    params:
+      search: Germany
+
+  # --- Watched pages: no usable public API as of Nov 2026 ---
+  # Google and Apple are server-rendered, so the watcher extracts real job
+  # titles. The rest are JS-only or block automated requests (Telekom,
+  # Mercedes-Benz Tech Innovation, Porsche, Continental, Tesla): they never
+  # alert and are effectively dashboard links.
   - name: Google
     platform: watch
     skip_location_filter: true
@@ -127,78 +201,11 @@ companies:
     params:
       url: "https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU"
 
-  - name: Microsoft
-    platform: watch
-    skip_location_filter: true
-    params:
-      url: "https://jobs.careers.microsoft.com/global/en/search?q=intern&lc=Germany"
-
-  # SuccessFactors career sites render server-side HTML - parsed directly.
-  # SAP's iXp internship program (Walldorf/Berlin/Munich) all flows through here.
-  - name: SAP
-    platform: successfactors
-    skip_location_filter: true   # search URL is already Germany-scoped
-    params:
-      base_url: "https://jobs.sap.com"
-      search_paths:
-        - "/search/?q=intern&locationsearch=Germany"
-        - "/search/?q=werkstudent&locationsearch=Germany"
-        - "/search/?q=praktikum&locationsearch=Germany"
-
-  - name: Siemens
-    platform: watch
-    skip_location_filter: true
-    params:
-      url: "https://jobs.siemens.com/careers?query=intern&location=Germany"
-
-  # SmartRecruiters' documented public API - 700+ German postings.
-  - name: Bosch
-    platform: smartrecruiters
-    params:
-      company: BoschGroup
-      country: de
-
-  - name: Infineon
-    platform: watch
-    skip_location_filter: true
-    params:
-      url: "https://www.infineon.com/cms/en/careers/working-at-infineon/students/"
-
   - name: Deutsche Telekom
     platform: watch
     skip_location_filter: true
     params:
       url: "https://careers.telekom.com/en/jobs?query=intern"
-
-  - name: Cisco
-    platform: watch
-    skip_location_filter: true
-    params:
-      url: "https://jobs.cisco.com/jobs/SearchJobs/intern?locationsstring=Germany"
-
-  - name: Adobe
-    platform: watch
-    skip_location_filter: true
-    params:
-      url: "https://careers.adobe.com/us/en/search-results?keywords=intern&location=Germany"
-
-  - name: IBM
-    platform: watch
-    skip_location_filter: true
-    params:
-      url: "https://www.ibm.com/careers/search?field_keyword_18[0]=Internship&field_keyword_08[0]=Germany"
-
-  - name: Oracle
-    platform: watch
-    skip_location_filter: true
-    params:
-      url: "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/jobs?keyword=intern&location=Germany"
-
-  - name: Meta
-    platform: watch
-    skip_location_filter: true
-    params:
-      url: "https://www.metacareers.com/jobs?is_leadership=false&offices[0]=Germany"
 
   # JetBrains is ALSO tracked automatically via Greenhouse above; this extra entry
   # covers their seasonal internship program, which has its own site and may be
@@ -209,23 +216,11 @@ companies:
     params:
       url: "https://internship.jetbrains.com/"
 
-  - name: BMW Group
-    platform: watch
-    skip_location_filter: true
-    params:
-      url: "https://www.bmwgroup.jobs/de/en/jobfinder.html?fq=jobLevel:(%22Internship%22%20OR%20%22Student%22)"
-
   - name: Mercedes-Benz Tech Innovation
     platform: watch
     skip_location_filter: true
     params:
       url: "https://www.mercedes-benz-techinnovation.com/en/careers/vacancies/"
-
-  - name: CARIAD (VW Software)
-    platform: watch
-    skip_location_filter: true
-    params:
-      url: "https://cariad.technology/de/en/career/jobs.html"
 
   - name: Porsche Digital
     platform: watch
@@ -237,19 +232,7 @@ companies:
     platform: watch
     skip_location_filter: true
     params:
-      url: "https://jobs.continental.com/en/search-jobs/Germany/"
-
-  - name: DeepL
-    platform: watch
-    skip_location_filter: true
-    params:
-      url: "https://jobs.deepl.com/"
-
-  - name: Aleph Alpha
-    platform: watch
-    skip_location_filter: true
-    params:
-      url: "https://alephalpha.jobs.personio.de/"
+      url: "https://jobs.continental.com/en/"
 
   - name: Tesla
     platform: watch
@@ -257,53 +240,161 @@ companies:
     params:
       url: "https://www.tesla.com/careers/search/?type=2&site=DE"
 
-  - name: TikTok / ByteDance
-    platform: watch
-    skip_location_filter: true
-    params:
-      url: "https://lifeattiktok.com/search?location_code_list=1108443&recruitment_id_list=202"
-
-  - name: AMD
-    platform: watch
-    skip_location_filter: true
-    params:
-      url: "https://careers.amd.com/careers-home/jobs?country=Germany&tags2=Intern"
-
-  - name: Qualcomm
-    platform: watch
-    skip_location_filter: true
-    params:
-      url: "https://careers.qualcomm.com/careers?location=Germany"
-
 # Case-insensitive regexes matched against job titles. Plain words behave as
 # substring matches. "intern" is anchored with word boundaries so it matches
 # "Intern" / "Internship(s)" but NOT "Internal" or "International".
 keywords:
   - '\bintern(ship)?s?\b'
-  - praktik        # Praktikum, Praktikant(in), Pflichtpraktikum
+  - praktik        # Praktikum, Praktikant(in), Pflichtpraktikum, Praktika
   - werkstudent
   - working student
-  - '\bthesis\b'   # anchored: avoids "synthesis"
+  - '(?<!syn)thesis\b'   # Thesis, Masterthesis, Bachelorthesis - not "synthesis"
   - abschlussarbeit
 
+# Plain text (not regexes), matched as whole words against a posting's
+# location. This list only matters for sources that cannot filter by country
+# themselves (Greenhouse, Lever without a country code, Workday tenants
+# without a Germany filter, SuccessFactors): a posting there counts as German
+# if its location names the country, a federal state, or one of these cities.
+# Most postings say "Germany" outright; the cities catch the ones that give
+# only a town. Add a town here if you ever see such a posting missing.
 germany_locations:
+  # country
   - germany
-  - ", de,"       # SuccessFactors format: "Walldorf, DE, 69190"
   - deutschland
+  - ", de,"       # SuccessFactors format: "Walldorf, DE, 69190"
+  # federal states (English and German names)
+  - baden-württemberg
+  - baden-wuerttemberg
+  - bavaria
+  - bayern
+  - brandenburg
+  - hesse
+  - hessen
+  - lower saxony
+  - niedersachsen
+  - mecklenburg-vorpommern
+  - north rhine-westphalia
+  - nordrhein-westfalen
+  - rhineland-palatinate
+  - rheinland-pfalz
+  - saarland
+  - saxony
+  - sachsen
+  - saxony-anhalt
+  - sachsen-anhalt
+  - schleswig-holstein
+  - thuringia
+  - thüringen
+  # cities and towns (largest cities plus common tech / industry sites)
+  - aachen
+  - augsburg
+  - bamberg
+  - bayreuth
+  - bergisch gladbach
   - berlin
-  - munich
-  - münchen
-  - frankfurt
-  - hamburg
-  - walldorf
-  - stuttgart
+  - bielefeld
+  - bochum
+  - böblingen
+  - bonn
+  - bottrop
+  - braunschweig
+  - bremen
+  - bremerhaven
+  - chemnitz
   - cologne
   - köln
-  - düsseldorf
+  - cottbus
+  - darmstadt
+  - dortmund
   - dresden
-  - leipzig
-  - karlsruhe
-  - heidelberg
-  - bonn
+  - duisburg
+  - düsseldorf
+  - duesseldorf
+  - dusseldorf
+  - ehningen
+  - erfurt
   - erlangen
+  - eschborn
+  - essen
+  - esslingen
+  - frankfurt
+  - freiburg
+  - friedrichshafen
+  - fürth
   - garching
+  - gelsenkirchen
+  - gießen
+  - göttingen
+  - gütersloh
+  - hagen
+  - halle
+  - hamburg
+  - hanau
+  - hannover
+  - heidelberg
+  - heilbronn
+  - herzogenaurach
+  - hildesheim
+  - ingolstadt
+  - jena
+  - kaiserslautern
+  - karlsruhe
+  - kassel
+  - kiel
+  - koblenz
+  - konstanz
+  - krefeld
+  - leipzig
+  - leverkusen
+  - ludwigsburg
+  - ludwigshafen
+  - lübeck
+  - magdeburg
+  - mainz
+  - mannheim
+  - mönchengladbach
+  - mülheim
+  - munich
+  - münchen
+  - muenchen
+  - münster
+  - neubiberg
+  - neuss
+  - nuremberg
+  - nürnberg
+  - nuernberg
+  - oberhausen
+  - oberkochen
+  - offenbach
+  - oldenburg
+  - osnabrück
+  - ottobrunn
+  - paderborn
+  - pforzheim
+  - potsdam
+  - ratingen
+  - recklinghausen
+  - regensburg
+  - renningen
+  - reutlingen
+  - rostock
+  - saarbrücken
+  - schwerin
+  - siegen
+  - sindelfingen
+  - solingen
+  - stuttgart
+  - trier
+  - tübingen
+  - ulm
+  - unterschleißheim
+  - unterschleissheim
+  - walldorf
+  - weissach
+  - wiesbaden
+  - wolfsburg
+  - wuppertal
+  - würzburg
+  - würselen
+  - wuerselen

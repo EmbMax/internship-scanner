@@ -1,55 +1,78 @@
 # Germany big-tech internship finder
 
-Polls employer career sites for internship / working-student postings based in
-Germany, keeps a running `overview.md` of everything currently open, and emails
+Polls employer career sites for internship / working-student postings anywhere
+in Germany, keeps a running `overview.md` of everything currently open, and emails
 you when something new shows up. Built to run on a schedule via GitHub Actions,
 so it works without your own laptop being on.
 
 LinkedIn is intentionally **not** included: scraping it violates their Terms of
 Service and they actively enforce against it (rate limiting, account bans, and
 historically, lawsuits against scraper operators). Everything here either uses
-a documented public API (Greenhouse, Lever) or the same JSON endpoint the
+a documented public API (Greenhouse, Lever, Ashby) or the same endpoint the
 employer's own career page calls in your browser.
 
-## Adapter status (as of Sep 2026, tested live)
+## Adapter status (as of Nov 2026, tested live)
 
 | Company | Platform | Status |
 |---|---|---|
-| Amazon | own API | ✅ confirmed working |
-| Celonis, JetBrains, Helsing, N26, HelloFresh, Stripe, Datadog, Cloudflare | Greenhouse | ✅ confirmed working |
-| Zalando, Salesforce, Nvidia, Intel | Workday | ✅ confirmed working |
-| Palantir, Spotify | Lever | ✅ confirmed working |
-| SAP | SuccessFactors (parsed HTML) | ✅ confirmed working (~100 DE postings) |
-| Bosch | SmartRecruiters public API | ✅ confirmed working (~300 DE postings) |
-| Apple, Google, JetBrains Internship Program, Microsoft, Siemens, Infineon, Deutsche Telekom, Cisco, Adobe, IBM, Oracle, Meta, AMD, Qualcomm, BMW, Mercedes-Benz Tech Innovation, CARIAD, Porsche Digital, Continental, DeepL, Aleph Alpha, Tesla, TikTok | page watcher | 👁 diffed each run; alerts on new internship text |
+| Amazon | own API | ✅ working, all Germany postings paged through |
+| JetBrains, N26, Stripe, Datadog, Cloudflare | Greenhouse | ✅ working |
+| Salesforce, Nvidia, Intel, Adobe | Workday | ✅ working |
+| Palantir, Spotify | Lever | ✅ working |
+| Microsoft, Infineon, Qualcomm | Eightfold | ✅ working (rate-limited, so fetched slowly) |
+| Cisco | Phenom | ✅ working |
+| DeepL, Aleph Alpha | Ashby | ✅ working |
+| IBM, Oracle, TikTok / ByteDance | own API | ✅ working |
+| AMD | Jibe / iCIMS | ✅ working |
+| Meta | own site, rendered in headless Chrome | ✅ working locally (needs a Chrome/Chromium on the machine) |
+| Apple, Google, JetBrains Internship Program | page watcher | 👁 server-rendered, real titles extracted |
+| Deutsche Telekom, Mercedes-Benz Tech Innovation, Porsche Digital, Continental, Tesla | page watcher | 🔗 JS-only or bot-blocked: effectively a dashboard link |
 
 Sources with zero German internships *today* (e.g. Stripe, Datadog, Palantir,
-Spotify, Cloudflare, Intel) still run every check - they exist precisely to
-catch the day a posting appears. JetBrains is tracked twice on purpose: its
-Greenhouse board is automated, and its seasonal internship program site
-(internship.jetbrains.com) is watched since the program is announced there first.
+Spotify, Cloudflare, Cisco, Oracle, AMD) still run every check - they exist
+precisely to catch the day a posting appears. JetBrains is tracked twice on
+purpose: its Greenhouse board is automated, and its seasonal internship program
+site (internship.jetbrains.com) is watched since the program is announced there
+first.
+
+Adapters for Avature (was Siemens), SuccessFactors (was SAP, CARIAD) and
+SmartRecruiters (was Bosch) remain in `adapters.py` but no company currently
+uses them - add an entry in `companies.yaml` to bring one back.
+
+### Location scope: all of Germany
+
+Wherever a source can filter by country, the adapter asks it to (Amazon,
+Eightfold, Phenom, Jibe, IBM, Oracle, Workday tenants with a country filter)
+or reads the country off each posting (Lever, Ashby, TikTok). Only for the
+remaining sources (Greenhouse, Workday tenants without a country filter)
+does the `germany_locations` list in `companies.yaml` decide: country names, federal states, and ~110 cities and towns.
 
 ### How page watching works
 
-Companies with no usable API are no longer purely manual: each run fetches
+Companies with no usable API are not purely manual: each run fetches
 their careers page, extracts text lines mentioning internship keywords, and
 diffs them against previous runs (ids are digit-stripped hashes, so counters
 and dates don't cause churn). A genuinely new line - typically a new posting
 title - triggers the same email alert as an API source, linking to the page.
 Server-rendered pages (Apple, Google, JetBrains' program site) yield real
-job titles this way. JS-only or bot-blocked pages (Tesla, TikTok, Meta)
+job titles this way. JS-only or bot-blocked pages (Tesla, Telekom, Porsche)
 yield nothing and never alert - for those the dashboard link remains the way
 in, and each link shows when you last visited it (stored in your browser).
 
-The "manual" companies don't have a reliable public JSON API. Apple and
-Microsoft actually *had* adapters written and tested against the real
-services — Apple's reverse-engineered endpoint now 404s, and Microsoft's
-`gcsservices.careers.microsoft.com` hostname presents a certificate for an
-unrelated domain (the endpoint looks stale). Rather than ship something that
-silently returns zero results forever, both were moved to plain links.
-`overview.md` always lists a "Check manually" section with a direct,
-pre-filtered search URL for each of these, so you still get one place to look
-even where automation isn't reliable.
+Meta is the one JS-only site that is rendered properly: its adapter loads the
+job search in a headless Chrome/Chromium (`--dump-dom`, no extra Python
+dependency) and reads the result cards. GitHub's `ubuntu-latest` runners ship
+Google Chrome; locally any installed Chrome or Chromium is used, or point
+`CHROME_BIN` at one. If the page ever fails to render (no browser, or Meta
+blocks the runner), Meta shows up under "Sources that failed this run" rather
+than silently reporting zero. The same helper (`_render_page` in
+`adapters.py`) could drive other JS-only sites; bot-protected ones (Tesla,
+Telekom) refuse a headless browser too.
+
+Microsoft used to be one of these: its old API hostname went stale, but the
+careers site has since moved to Eightfold, whose search endpoint works. An
+old Apple adapter (`fetch_apple`) is still in `adapters.py`, unwired - its
+reverse-engineered endpoint 404s, and the watcher covers Apple instead.
 
 ## Quick start (run locally once, to see it work)
 
@@ -136,6 +159,14 @@ find the exact token to plug into `companies.yaml`:
      `{platform: lever, params: {company: <COMPANY>}}`.
    - `<tenant>.<wdN>.myworkdayjobs.com/wday/cxs/<tenant>/<site>/jobs` → it's
      Workday. Add `{platform: workday, params: {tenant, wd_host: wdN, site}}`.
+   - `api.ashbyhq.com/...` or a `jobs.ashbyhq.com/<BOARD>` link → it's Ashby.
+     Add `{platform: ashby, params: {board: <BOARD>}}`.
+   - `<host>/api/pcsx/search?domain=<DOMAIN>` → it's Eightfold. Add
+     `{platform: eightfold, params: {host: <host>, domain: <DOMAIN>}}`.
+   - `<host>/widgets` (POST) → it's Phenom. Add
+     `{platform: phenom, params: {base_url: https://<host>}}`.
+   - `api.smartrecruiters.com/v1/companies/<COMPANY>/postings` → it's
+     SmartRecruiters. Add `{platform: smartrecruiters, params: {company: <COMPANY>}}`.
    - Anything else (a custom in-house API) → it likely needs its own adapter
      function in `adapters.py`, similar to `fetch_amazon`. Copy the request
      the browser makes (URL, method, body) and replicate it with `requests`.
@@ -146,9 +177,12 @@ find the exact token to plug into `companies.yaml`:
 ## Keywords and location matching
 
 `companies.yaml` has a `keywords` list (English + German: intern, praktikum,
-werkstudent, ...) and a `germany_locations` list (city + country names) used
-to filter every automated result. Add to either list if you're missing
-postings that use different wording (e.g. "Trainee", or a city not listed).
+werkstudent, ...) matched against every posting title, and a
+`germany_locations` list (country, federal states, cities) matched as whole
+words against the location of postings from sources that can't filter by
+country themselves (see "Location scope" above). Add to either list if you're
+missing postings that use different wording (e.g. "Trainee", or a town not
+listed).
 
 ## Resetting state
 

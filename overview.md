@@ -1,10 +1,11 @@
 # Germany internship overview
 
-_Last updated: 2026-11-26 16:37 UTC_
+_Last updated: 2026-11-27 00:58 UTC_
 
 ## Automated matches (388)
 
 ### Amazon
+- [2027 Software Dev Engineer Internship, AWS EC2](https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2) — Berlin, Berlin, DEU
 - [Sourcing Recruiter Intern DEU2027](https://www.amazon.jobs/en/jobs/10606898/sourcing-recruiter-intern-deu2027) — Munich, Bavaria, DEU
 - [Praktikum im Bereich Logistik - 2027](https://www.amazon.jobs/en/jobs/10599875/praktikum-im-bereich-logistik-2027) — Berlin, Berlin, DEU
 - [Corporate Human Resources Partner Working Student (12 Months) - 2027](https://www.amazon.jobs/en/jobs/10596682/corporate-human-resources-partner-working-student-12-months-2027) — Berlin, Berlin, DEU
@@ -13,6 +14,7 @@ _Last updated: 2026-11-26 16:37 UTC_
 - [ AWS Commercial Sales Internship](https://www.amazon.jobs/en/jobs/10589659/aws-commercial-sales-internship) — Munich, Bavaria, DEU
 
 ### Bosch
+- [Praktikum im Bereich Arbeits- und Umweltschutz / Environment, Health and Safety (EHS)](https://jobs.smartrecruiters.com/BoschGroup/744000163918741) — Immenstadt im Allgäu, Germany
 - [Praktikum im Bereich Globales Portfolio und Strategie – Outdoor & Garten (w/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000163875847) — Leinfelden-Echterdingen, Germany
 - [Internship Global Portfolio and Strategy – Outdoor Garden ](https://jobs.smartrecruiters.com/BoschGroup/744000163876010) — Leinfelden-Echterdingen, Germany
 - [Werkstudent zur Unterstützung von Azure Databricks Solutions (w/m/div.) ](https://jobs.smartrecruiters.com/BoschGroup/744000163874829) — Elchingen, Germany
@@ -398,10 +400,6 @@ _Last updated: 2026-11-26 16:37 UTC_
 ### Helsing
 - [AI Research Intern (PhD) – 3D Computer Vision](https://helsing.ai/jobs/4941957101?gh_jid=4941957101) — Barcelona; Berlin; London; Munich; Paris
 
-### Nvidia
-- [Software Engineering Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern_JR2029967) — Germany, Munich
-- [Developer Technology Intern - Video](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859) — Germany, Wuerselen
-
 ## Watched pages (23)
 
 These employers have no usable job API, so their career pages are monitored for changes instead: internship-related text spotted on the page is diffed between runs, and anything new triggers an alert. JS-only pages can't be watched this way - use the links directly.
@@ -430,9 +428,11 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 - [TikTok / ByteDance](https://lifeattiktok.com/search?location_code_list=1108443&recruitment_id_list=202)
 
-## Sources that failed this run (2)
+## Sources that failed this run (4)
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
 - **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
 - **Zalando**: HTTPError: 429 Client Error: Too Many Requests for url: https://zalando.wd3.myworkdayjobs.com/wday/cxs/zalando/ZalandoSiteWD/jobs
+- **Salesforce**: HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs
+- **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs

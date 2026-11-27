@@ -13,7 +13,7 @@ a location/country filter, which is a free performance win.
 main.py wraps every adapter call in a try/except, so one company's API
 changing shape doesn't take the rest of the run down with it. It also runs
 the companies in parallel threads, so adapters must not share mutable state
-(the one exception, the Eightfold throttle, is guarded by a lock).
+(the one exception, the per-platform request throttles, use a lock).
 """
 
 from __future__ import annotations
@@ -38,6 +38,34 @@ def _session() -> requests.Session:
     s = requests.Session()
     s.headers.update({"User-Agent": USER_AGENT, "Accept": "application/json"})
     return s
+
+
+class _Throttle:
+    """Paces requests to a platform that rate-limits per client IP across all
+    of its customers (Workday, Eightfold). Companies are fetched in parallel,
+    so without this several tenants of one platform hit it at the same moment
+    and get 429s. Requests go out one at a time, at least `min_interval`
+    seconds apart, and a 429 is retried after a growing pause."""
+
+    def __init__(self, min_interval: float) -> None:
+        self.min_interval = min_interval
+        self._lock = threading.Lock()
+        self._last_call = 0.0
+
+    def request(self, send) -> requests.Response:
+        resp = None
+        for attempt in range(4):
+            with self._lock:
+                wait = self.min_interval - (time.monotonic() - self._last_call)
+                if wait > 0:
+                    time.sleep(wait)
+                resp = send()
+                self._last_call = time.monotonic()
+            if resp.status_code != 429:
+                break
+            time.sleep(15 * (attempt + 1))
+        resp.raise_for_status()
+        return resp
 
 
 def _in_germany(location: str) -> str:
@@ -129,6 +157,7 @@ WORKDAY_PAGE = 20          # Workday rejects larger pages
 WORKDAY_FETCH_ALL = 200    # scopes up to this size are fetched completely
 WORKDAY_SEARCHES = ("intern", "internship", "werkstudent", "working student",
                     "praktikum", "thesis")
+_workday_throttle = _Throttle(0.5)
 
 
 def _workday_germany_facet(facets: list) -> dict:
@@ -170,9 +199,8 @@ def fetch_workday(params: dict) -> list[dict]:
     def post(facets: dict, search_text: str, offset: int) -> dict:
         body = {"appliedFacets": facets, "limit": WORKDAY_PAGE, "offset": offset,
                 "searchText": search_text}
-        resp = session.post(api_url, json=body, timeout=TIMEOUT)
-        resp.raise_for_status()
-        return resp.json()
+        return _workday_throttle.request(
+            lambda: session.post(api_url, json=body, timeout=TIMEOUT)).json()
 
     # The unfiltered first page doubles as facet discovery.
     first = post({}, "", 0)
@@ -326,30 +354,14 @@ def fetch_smartrecruiters(params: dict) -> list[dict]:
     return jobs
 
 
-# Eightfold throttles per client IP across all its customers and answers 429
-# after a short burst, so calls are spaced out and retried with a backoff.
-EIGHTFOLD_MIN_INTERVAL = 2.0
+# Eightfold answers 429 after a short burst, so its calls are spaced well apart.
 EIGHTFOLD_SEARCHES = ("intern", "werkstudent", "working student", "praktikum", "thesis")
-_eightfold_lock = threading.Lock()
-_eightfold_last_call = 0.0
+_eightfold_throttle = _Throttle(2.0)
 
 
 def _eightfold_get(session: requests.Session, url: str, query: dict) -> dict:
-    global _eightfold_last_call
-    resp = None
-    for attempt in range(4):
-        # One Eightfold request at a time across all companies using it.
-        with _eightfold_lock:
-            wait = EIGHTFOLD_MIN_INTERVAL - (time.monotonic() - _eightfold_last_call)
-            if wait > 0:
-                time.sleep(wait)
-            resp = session.get(url, params=query, timeout=TIMEOUT)
-            _eightfold_last_call = time.monotonic()
-        if resp.status_code != 429:
-            break
-        time.sleep(15 * (attempt + 1))
-    resp.raise_for_status()
-    return resp.json()
+    return _eightfold_throttle.request(
+        lambda: session.get(url, params=query, timeout=TIMEOUT)).json()
 
 
 def fetch_eightfold(params: dict) -> list[dict]:

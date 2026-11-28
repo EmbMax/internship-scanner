@@ -1,11 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-11-27 23:00 UTC_
+_Last updated: 2026-11-28 00:25 UTC_
 
-## Automated matches (203)
-
-### Adobe
-- [Werkstudent / Working student Sales](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Munich/Werkstudent---Working-student-Sales_R172250-1) — Munich, Germany
+## Automated matches (201)
 
 ### Amazon
 - [2027 Software Dev Engineer Internship, AWS EC2](https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2) — Berlin, Berlin, DEU
@@ -120,6 +117,8 @@ _Last updated: 2026-11-27 23:00 UTC_
 - [Working Student 2027 - Solutions Architect, Germany Public Sector](https://www.amazon.jobs/en/jobs/10557649/working-student-2027-solutions-architect-germany-public-sector) — Munich, Bavaria, DEU
 
 ### IBM
+- [Internship: AI Enablement for Embedded Firmware Development (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=139192) — Ehningen, Germany
+- [Master Thesis: Serverless Cloud Computing (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=146757) — Ehningen, Germany
 - [Masterthesis: AI-Driven Performance Analysis of Linux / KVM (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=139801) — Ehningen, Germany
 - [Praktika im Bereich z/OS Softwareentwicklung (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=134050) — Ehningen, Germany
 - [Quantum Error Correction Research Intern - 2027 (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=132927) — Ehningen, Germany
@@ -189,10 +188,7 @@ _Last updated: 2026-11-27 23:00 UTC_
 
 ### Microsoft
 - [Software Engineering INTERN](https://apply.careers.microsoft.com/careers/job/1970393557076037) — Germany, Baden-Württemberg, Stuttgart
-- [Cloud Solution Architecture INTERN](https://apply.careers.microsoft.com/careers/job/1970393557041287) — Germany, Multiple Locations, Multiple Locations
 - [Business Program Management INTERN](https://apply.careers.microsoft.com/careers/job/1970393557041294) — Germany, Bavaria, Munich
-- [Commercial Sales INTERN](https://apply.careers.microsoft.com/careers/job/1970393557041299) — Germany, Multiple Locations, Multiple Locations
-- [Customer Success Account Mgmt INTERN](https://apply.careers.microsoft.com/careers/job/1970393557041301) — Germany, Multiple Locations, Multiple Locations
 
 ### Nvidia
 - [Relational Foundation Model Intern, Modern Data Stack – 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Remote/Relational-Foundation-Model-Intern--Modern-Data-Stack---2027_JR2027829) — 2 Locations, Germany
@@ -242,4 +238,4 @@ These employers have no usable job API, so their career pages are monitored for 
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
-- **Salesforce**: HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs
+- **Adobe**: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs

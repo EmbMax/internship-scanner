@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-11-28 00:25 UTC_
+_Last updated: 2026-11-28 15:17 UTC_
 
-## Automated matches (201)
+## Automated matches (192)
 
 ### Amazon
 - [2027 Software Dev Engineer Internship, AWS EC2](https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2) — Berlin, Berlin, DEU
@@ -122,7 +122,6 @@ _Last updated: 2026-11-28 00:25 UTC_
 - [Masterthesis: AI-Driven Performance Analysis of Linux / KVM (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=139801) — Ehningen, Germany
 - [Praktika im Bereich z/OS Softwareentwicklung (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=134050) — Ehningen, Germany
 - [Quantum Error Correction Research Intern - 2027 (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=132927) — Ehningen, Germany
-- [Quantum HW Vibration Intern - 2027 (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=134699) — Ehningen, Germany
 - [Praktikum – Firmware Development, Test Analytics & Firmware Tooling (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=137019) — Ehningen, Germany
 - [Master@IBM - Werkstudent Linux Kernel Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=138790) — Ehningen, Germany
 - [Master@IBM Werkstudent - Software Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=135456) — Ehningen, Germany
@@ -147,9 +146,9 @@ _Last updated: 2026-11-28 00:25 UTC_
 - [Working Student - Project Office and Digitalization (f/m/div) ](https://jobs.infineon.com/careers/job/563808972375274) — Regensburg, Germany
 - [Internships, working student position and theses at the Warstein site](https://jobs.infineon.com/careers/job/563808972253188) — Warstein, Deutschland
 - [Working Student - Software Transformation Communication (f/m/div)](https://jobs.infineon.com/careers/job/563808972423296) — Munich, Germany
-- [Working Student - Corporate Brand & Marketing Communications (f/m/div)](https://jobs.infineon.com/careers/job/563808972404032) — Munich, Germany
 - [Working Student - Test Automation (f/m/div)](https://jobs.infineon.com/careers/job/563808972398954) — Munich, Deutschland
 - [Working Student - Chip Inventory & Storage Management Support (f/m/div) ](https://jobs.infineon.com/careers/job/563808972399161) — Munich, Germany
+- [Working Student - Corporate Brand & Marketing Communications (f/m/div)](https://jobs.infineon.com/careers/job/563808972404032) — Munich, Germany
 - [Working Student - Digital Marketing & Video Content (f/m/div)](https://jobs.infineon.com/careers/job/563808972201639) — Munich, Germany
 - [Werkstudent – Human Resources (w/m/div)](https://jobs.infineon.com/careers/job/563808972041328) — Warstein, Germany
 - [Werkstudent - Marketing Support (Power Systems Division) (w/m/div)](https://jobs.infineon.com/careers/job/563808972407542) — Warstein, Germany
@@ -166,11 +165,11 @@ _Last updated: 2026-11-28 00:25 UTC_
 - [Werkstudent - Automatisierung Wafertransfertools (w/m/div) ](https://jobs.infineon.com/careers/job/563808972206277) — Regensburg, Germany
 - [Werkstudent - HR Strategy & Communication (w/m/div)](https://jobs.infineon.com/careers/job/563808972357613) — Munich, Germany
 - [Werkstudent - Mechanisches Labor (Wareneingang & Qualitätssicherung) (m/w/d)](https://jobs.infineon.com/careers/job/563808972403814) — Warstein, Germany
+- [Werkstudent – Digitalisierung und Datenanalyse in der Metrology (w/m/div) ](https://jobs.infineon.com/careers/job/563808972335297) — Dresden, Germany
+- [Werkstudent - Labormessungen an neuartigem Synchron-Induktionsmotor (w/m/div) ](https://jobs.infineon.com/careers/job/563808972055420) — Augsburg, Germany
 - [Werkstudent - Masterdata Management (w/m/div)](https://jobs.infineon.com/careers/job/563808972432047) — Warstein, Germany
 - [Werkstudent - Supply Chain Management (w/m/div)](https://jobs.infineon.com/careers/job/563808972284010) — Warstein, Germany
 - [Werkstudent – Sample Center (w/m/div) ](https://jobs.infineon.com/careers/job/563808972427816) — Regensburg, Germany
-- [Werkstudent – Digitalisierung und Datenanalyse in der Metrology (w/m/div) ](https://jobs.infineon.com/careers/job/563808972335297) — Dresden, Germany
-- [Werkstudent - Labormessungen an neuartigem Synchron-Induktionsmotor (w/m/div) ](https://jobs.infineon.com/careers/job/563808972055420) — Augsburg, Germany
 - [Werkstudent – Support Maintenance Innovation Group (w/m/div) ](https://jobs.infineon.com/careers/job/563808972361456) — Regensburg, Germany
 - [Werkstudent – Industrial Engineering (w/m/div) ](https://jobs.infineon.com/careers/job/563808972203454) — Regensburg, Germany
 - [Doctoral Thesis - Generative AI for Scenario-Based Testing of Automated Driving Systems (f/m/div)](https://jobs.infineon.com/careers/job/563808972425198) — Munich, Germany
@@ -180,27 +179,15 @@ _Last updated: 2026-11-28 00:25 UTC_
 - [Gruppenpraktikum Büromanagement (f/m/div) - Februar 2027](https://jobs.infineon.com/careers/job/563808972372622) — Munich, Germany
 - [Gruppenpraktikum Technik (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972372789) — Munich, Germany
 
-### Intel
-- [Application Debugger Development Intern (m/f/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Application-Debugger-Development-Intern--m-f-d-_JR0287947) — Germany, Munich
-- [Software Design Engineer Intern for Physical Design (m/f/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Software-Design-Engineer-Intern-for-Physical-Design--m-f-d-_JR0288937) — Germany, Munich
-- [System Debugger Development Intern (m/f/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/System-Debugger-Development-Intern--m-f-d-_JR0287946) — Germany, Munich
-- [Middleware Software Engineering Intern (m/f/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Middleware-Software-Engineering-Intern--m-f-d-_JR0288635) — Germany, Munich
-
 ### Microsoft
-- [Software Engineering INTERN](https://apply.careers.microsoft.com/careers/job/1970393557076037) — Germany, Baden-Württemberg, Stuttgart
 - [Business Program Management INTERN](https://apply.careers.microsoft.com/careers/job/1970393557041294) — Germany, Bavaria, Munich
-
-### Nvidia
-- [Relational Foundation Model Intern, Modern Data Stack – 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Remote/Relational-Foundation-Model-Intern--Modern-Data-Stack---2027_JR2027829) — 2 Locations, Germany
-- [Image and Data Processing Libraries Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026569) — 2 Locations, Germany
-- [Developer Technology Intern - Video](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859) — Germany, Wuerselen
-- [Software Engineering Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern_JR2029967) — Germany, Munich
+- [Software Engineering INTERN](https://apply.careers.microsoft.com/careers/job/1970393557076037) — Germany, Baden-Württemberg, Stuttgart
 
 ### Qualcomm
 - [FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy](https://careers.qualcomm.com/careers/job/446722069611) — Italy - Remote, Italy; Nuremberg, Bavaria, Germany
-- [FY27 Intern - Engineering Systems - 6 Months, Nuremberg](https://careers.qualcomm.com/careers/job/446722246976) — Nuremberg, Bavaria, Germany
 - [FY27 Intern – Automated Driving Functions - 6 months, Munich, Germany](https://careers.qualcomm.com/careers/job/446722334540) — Munich, Germany
 - [FY27 Intern - Modem System Test - QCT, 6 months, Sulzbach - Germany](https://careers.qualcomm.com/careers/job/446722243186) — Sulzbach Am Taunus, Hesse, Germany
+- [FY27 Intern - Engineering Systems - 6 Months, Nuremberg](https://careers.qualcomm.com/careers/job/446722246976) — Nuremberg, Bavaria, Germany
 - [FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany](https://careers.qualcomm.com/careers/job/446722003217) — Munich, Germany
 
 ### TikTok / ByteDance
@@ -234,8 +221,10 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Porsche Digital](https://jobs.porsche.com/index.php?ac=search_result&search_criterion_channel%5B%5D=12)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 
-## Sources that failed this run (1)
+## Sources that failed this run (3)
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
+- **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
+- **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
 - **Adobe**: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs

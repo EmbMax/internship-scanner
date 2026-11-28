@@ -1,8 +1,11 @@
 # Germany internship overview
 
-_Last updated: 2026-11-28 15:17 UTC_
+_Last updated: 2026-11-28 22:27 UTC_
 
-## Automated matches (192)
+## Automated matches (197)
+
+### Adobe
+- [Werkstudent / Working student Sales](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Munich/Werkstudent---Working-student-Sales_R172250-1) — Munich, Germany
 
 ### Amazon
 - [2027 Software Dev Engineer Internship, AWS EC2](https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2) — Berlin, Berlin, DEU
@@ -180,21 +183,27 @@ _Last updated: 2026-11-28 15:17 UTC_
 - [Gruppenpraktikum Technik (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972372789) — Munich, Germany
 
 ### Microsoft
-- [Business Program Management INTERN](https://apply.careers.microsoft.com/careers/job/1970393557041294) — Germany, Bavaria, Munich
 - [Software Engineering INTERN](https://apply.careers.microsoft.com/careers/job/1970393557076037) — Germany, Baden-Württemberg, Stuttgart
+- [Business Program Management INTERN](https://apply.careers.microsoft.com/careers/job/1970393557041294) — Germany, Bavaria, Munich
+
+### Nvidia
+- [Relational Foundation Model Intern, Modern Data Stack – 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Remote/Relational-Foundation-Model-Intern--Modern-Data-Stack---2027_JR2027829) — 2 Locations, Germany
+- [Image and Data Processing Libraries Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026569) — 2 Locations, Germany
+- [Developer Technology Intern - Video](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859) — Germany, Wuerselen
+- [Software Engineering Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern_JR2029967) — Germany, Munich
 
 ### Qualcomm
 - [FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy](https://careers.qualcomm.com/careers/job/446722069611) — Italy - Remote, Italy; Nuremberg, Bavaria, Germany
-- [FY27 Intern – Automated Driving Functions - 6 months, Munich, Germany](https://careers.qualcomm.com/careers/job/446722334540) — Munich, Germany
-- [FY27 Intern - Modem System Test - QCT, 6 months, Sulzbach - Germany](https://careers.qualcomm.com/careers/job/446722243186) — Sulzbach Am Taunus, Hesse, Germany
 - [FY27 Intern - Engineering Systems - 6 Months, Nuremberg](https://careers.qualcomm.com/careers/job/446722246976) — Nuremberg, Bavaria, Germany
+- [FY27 Intern - Modem System Test - QCT, 6 months, Sulzbach - Germany](https://careers.qualcomm.com/careers/job/446722243186) — Sulzbach Am Taunus, Hesse, Germany
+- [FY27 Intern – Automated Driving Functions - 6 months, Munich, Germany](https://careers.qualcomm.com/careers/job/446722334540) — Munich, Germany
 - [FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany](https://careers.qualcomm.com/careers/job/446722003217) — Munich, Germany
 
 ### TikTok / ByteDance
 - [TikTok Shop - Global Key Account Partnership Project Intern - 2027 Start](https://lifeattiktok.com/search/7706918607251802421) — Munich, Germany
+- [Business Analytics Project Intern (TikTok Shop Operations) - 2027 Start](https://lifeattiktok.com/search/7709937457605921077) — Munich, Germany
 - [Key Account Management Project Intern (TikTok Shop Operations) - 2027 Start](https://lifeattiktok.com/search/7708609976164567301) — Munich, Germany
 - [Business Development Working Student (E-Commerce-Operations) - 2027 Start](https://lifeattiktok.com/search/7704306653180561669) — Munich, Germany
-- [Business Analytics Project Intern (TikTok Shop Operations) - 2027 Start](https://lifeattiktok.com/search/7709937457605921077) — Munich, Germany
 - [Creator Manager Intern (E-Commerce-Operations) - 2027 Start](https://lifeattiktok.com/search/7667642856362019077) — Munich, Germany
 - [EU Marketing Project Intern (TikTok Shop) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7626774649515821365) — Munich, Germany
 - [Project Management - Project Intern (GBS) - 2027 Start](https://lifeattiktok.com/search/7694281881915672837) — Berlin, Germany
@@ -221,10 +230,9 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Porsche Digital](https://jobs.porsche.com/index.php?ac=search_result&search_criterion_channel%5B%5D=12)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 
-## Sources that failed this run (3)
+## Sources that failed this run (2)
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
 - **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
-- **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
-- **Adobe**: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
+- **Salesforce**: HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs

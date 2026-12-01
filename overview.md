@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-11-30 18:45 UTC_
+_Last updated: 2026-12-01 08:54 UTC_
 
-## Automated matches (197)
+## Automated matches (192)
 
 ### Amazon
 - [2027 Software Dev Engineer Internship, AWS EC2](https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2) — Berlin, Berlin, DEU
@@ -150,7 +150,7 @@ _Last updated: 2026-11-30 18:45 UTC_
 - [Internships, working student position and theses at the Warstein site](https://jobs.infineon.com/careers/job/563808972253188) — Warstein, Deutschland
 - [Working Student - Software Transformation Communication (f/m/div)](https://jobs.infineon.com/careers/job/563808972423296) — Munich, Germany
 - [Working Student - Internal Communication (f/m/div)](https://jobs.infineon.com/careers/job/563808972450032) — Langen (Frankfurt am Main), Germany
-- [Working Student - Portfolio Management Support for Data Analytics (f/m/div)](https://jobs.infineon.com/careers/job/563808972458169) — Munich, Deutschland
+- [Working Student - Portfolio Management Support for Data Analytics (f/m/div)](https://jobs.infineon.com/careers/job/563808972458169) — Mch CAMP; Munich, Deutschland
 - [Working Student - Digital Marketing & Video Content (f/m/div)](https://jobs.infineon.com/careers/job/563808972201639) — Munich, Germany
 - [Werkstudent – Human Resources (w/m/div)](https://jobs.infineon.com/careers/job/563808972041328) — Warstein, Germany
 - [Werkstudent - Marketing Support (Power Systems Division) (w/m/div)](https://jobs.infineon.com/careers/job/563808972407542) — Warstein, Germany
@@ -183,8 +183,8 @@ _Last updated: 2026-11-30 18:45 UTC_
 - [Gruppenpraktikum Technik (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972372789) — Munich, Germany
 
 ### Microsoft
-- [Business Program Management INTERN](https://apply.careers.microsoft.com/careers/job/1970393557041294) — Germany, Bavaria, Munich
 - [Software Engineering INTERN](https://apply.careers.microsoft.com/careers/job/1970393557076037) — Germany, Baden-Württemberg, Stuttgart
+- [Business Program Management INTERN](https://apply.careers.microsoft.com/careers/job/1970393557041294) — Germany, Bavaria, Munich
 - [Solution Area Specialists INTERN](https://apply.careers.microsoft.com/careers/job/1970393557106748) — Germany, Multiple Locations, Multiple Locations
 - [AI for Science Internship - AI for biomolecular modelling and simulation](https://apply.careers.microsoft.com/careers/job/1970393557106763) — Germany, Berlin, Berlin; United Kingdom, Cambridgeshire, Cambridge
 
@@ -198,16 +198,11 @@ _Last updated: 2026-11-30 18:45 UTC_
 ### TikTok / ByteDance
 - [Business Analytics Project Intern (TikTok Shop Operations) - 2027 Start](https://lifeattiktok.com/search/7709937457605921077) — Munich, Germany
 - [Key Account Management Project Intern (TikTok Shop Operations) - 2027 Start](https://lifeattiktok.com/search/7708609976164567301) — Munich, Germany
-- [TikTok Shop - Global Key Account Partnership Project Intern - 2027 Start](https://lifeattiktok.com/search/7706918607251802421) — Munich, Germany
 - [Business Development Working Student (E-Commerce-Operations) - 2027 Start](https://lifeattiktok.com/search/7704306653180561669) — Munich, Germany
-- [EU Marketing Project Intern (TikTok Shop) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7626774649515821365) — Munich, Germany
-- [Project Management - Project Intern (GBS) - 2027 Start](https://lifeattiktok.com/search/7694281881915672837) — Berlin, Germany
-- [Creator Operations Project Intern (TikTok LIVE) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7554093619062819080) — Munich, Germany
+- [TikTok Shop - Global Key Account Partnership Project Intern - 2027 Start](https://lifeattiktok.com/search/7706918607251802421) — Munich, Germany
 - [Agency Management Intern (TikTok LIVE) - 2027 Start](https://lifeattiktok.com/search/7675476740797516037) — Munich, Germany
 - [Creator Management Intern (TikTok LIVE) - 2027 Start](https://lifeattiktok.com/search/7675472591818213637) — Munich, Germany
 - [Business Development Intern (TikTok Shop Operations) - 2027 Start](https://lifeattiktok.com/search/7664570366703110453) — Munich, Germany
-- [Content Operations Project Intern (TikTok Operations) - 2026 Start (BS/MS)](https://lifeattiktok.com/search/7634211896162617653) — Berlin, Germany
-- [Strategy and Operations Project Intern (GBS) -  2026 (BS/MS)](https://lifeattiktok.com/search/7538033973291125010) — Berlin, Germany
 - [Creator Agency Project Intern (E-Commerce-Operations) - 2027 Start ](https://lifeattiktok.com/search/7705085779581241653) — Munich, Germany
 - [Business Development Project Intern (E-Commerce-Operations) - 2027 Start](https://lifeattiktok.com/search/7704311931095501109) — Munich, Germany
 - [Logistics Operations Project Intern (TikTok Shop) - 2027 Start](https://lifeattiktok.com/search/7691270406416582917) — Düsseldorf, Germany

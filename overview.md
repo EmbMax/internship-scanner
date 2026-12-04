@@ -1,10 +1,11 @@
 # Germany internship overview
 
-_Last updated: 2026-12-04 15:49 UTC_
+_Last updated: 2026-12-04 23:04 UTC_
 
 ## Automated matches (197)
 
 ### Adobe
+- [2027 Intern - Business Development Representative (Adobe Sales Academy)](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Munich/XMLNAME-2027-Intern---Business-Development-Representative--Adobe-Sales-Academy-_R173893) — Munich, Germany
 - [Werkstudent / Working student Sales](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Munich/Werkstudent---Working-student-Sales_R172250-1) — Munich, Germany
 
 ### Amazon
@@ -148,15 +149,14 @@ _Last updated: 2026-12-04 15:49 UTC_
 - [Working Student - Chip Inventory & Storage Management Support (f/m/div) ](https://jobs.infineon.com/careers/job/563808972399161) — Munich, Germany
 - [Working Student – CI/CD & AI Engineering (f/m/div) ](https://jobs.infineon.com/careers/job/563808972446712) — München, Germany
 - [Working Student - Automation and AI Engineering for Support Workflows (f/m/div) ](https://jobs.infineon.com/careers/job/563808972434636) — Munich, Germany
-- [Working Student - Digitalization & Project Management Support (f/m/div) ](https://jobs.infineon.com/careers/job/563808972488970) — Munich, Germany
 - [Working Student - Internal Communication (f/m/div)](https://jobs.infineon.com/careers/job/563808972450032) — Langen (Frankfurt am Main), Germany
 - [Internship – AI-Assisted Collaborative Workflows (f/m/div)](https://jobs.infineon.com/careers/job/563808972410688) — Dresden, Germany
+- [Working Student - Digitalization & Project Management Support (f/m/div) ](https://jobs.infineon.com/careers/job/563808972488970) — Munich, Germany
 - [Working Student - Digital Marketing & Video Content (f/m/div)](https://jobs.infineon.com/careers/job/563808972201639) — Munich, Germany
 - [Internship – Business Operations Assistant & Chinese Market Specialist (f/m/div)](https://jobs.infineon.com/careers/job/563808972467894) — Munich, Germany
 - [Werkstudent – Human Resources (w/m/div)](https://jobs.infineon.com/careers/job/563808972041328) — Warstein, Germany
 - [Werkstudent - Marketing Support (Power Systems Division) (w/m/div)](https://jobs.infineon.com/careers/job/563808972407542) — Warstein, Germany
 - [Werkstudent - Stammdatenerhebung und Datenanalyse (m/w/d)](https://jobs.infineon.com/careers/job/563808972406376) — Warstein, Germany
-- [Werkstudent - Musterbau von Modulen (w/m/div)](https://jobs.infineon.com/careers/job/563808972398254) — Warstein, Germany
 - [Werkstudent – Digitalisierung und Datenanalyse in der Metrology (w/m/div) ](https://jobs.infineon.com/careers/job/563808972335297) — Dresden, Germany
 - [Werkstudent - Masterdata Management (w/m/div)](https://jobs.infineon.com/careers/job/563808972432047) — Warstein, Germany
 - [Werkstudent - Supply Chain Management (w/m/div)](https://jobs.infineon.com/careers/job/563808972284010) — Warstein, Germany
@@ -174,6 +174,7 @@ _Last updated: 2026-12-04 15:49 UTC_
 - [Werkstudent – Support Ausbildungsteam (w/m/div)](https://jobs.infineon.com/careers/job/563808972470529) — Dresden, Germany
 - [Working Student – R&D Software Development & Agentic Workflows (f/m/div)](https://jobs.infineon.com/careers/job/563808972413993) — Mch CAMP; Munich, Deutschland
 - [Werkstudent - Business Continuity (w/m/div) ](https://jobs.infineon.com/careers/job/563808972459203) — Regensburg, Germany
+- [Werkstudent - Musterbau von Modulen (w/m/div)](https://jobs.infineon.com/careers/job/563808972398254) — Warstein, Germany
 - [Werkstudent – Support Maintenance Innovation Group (w/m/div) ](https://jobs.infineon.com/careers/job/563808972361456) — Regensburg, Germany
 - [Werkstudent – Industrial Engineering (w/m/div) ](https://jobs.infineon.com/careers/job/563808972203454) — Regensburg, Germany
 - [Doctoral Thesis - Superconducting Qubits (f/m/div)](https://jobs.infineon.com/careers/job/563808972452967) — Munich, Germany
@@ -185,7 +186,6 @@ _Last updated: 2026-12-04 15:49 UTC_
 
 ### Microsoft
 - [Solution Area Specialists INTERN](https://apply.careers.microsoft.com/careers/job/1970393557106748) — Germany, Multiple Locations, Multiple Locations
-- [Business Program Management INTERN](https://apply.careers.microsoft.com/careers/job/1970393557041294) — Germany, Bavaria, Munich
 - [Account Management INTERN](https://apply.careers.microsoft.com/careers/job/1970393557025642) — Germany, Multiple Locations, Multiple Locations
 - [AI for Science Internship - AI for biomolecular modelling and simulation](https://apply.careers.microsoft.com/careers/job/1970393557106763) — Germany, Berlin, Berlin; United Kingdom, Cambridgeshire, Cambridge
 
@@ -199,9 +199,9 @@ _Last updated: 2026-12-04 15:49 UTC_
 
 ### Qualcomm
 - [FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy](https://careers.qualcomm.com/careers/job/446722069611) — Italy - Remote, Italy; Nuremberg, Bavaria, Germany
+- [FY27 Intern - Engineering Systems - 6 Months, Nuremberg](https://careers.qualcomm.com/careers/job/446722246976) — Nuremberg, Bavaria, Germany
 - [FY27 Intern - Modem System Test - QCT, 6 months, Sulzbach - Germany](https://careers.qualcomm.com/careers/job/446722243186) — Sulzbach Am Taunus, Hesse, Germany
 - [FY27 Intern – Automated Driving Functions - 6 months, Munich, Germany](https://careers.qualcomm.com/careers/job/446722334540) — Munich, Germany
-- [FY27 Intern - Engineering Systems - 6 Months, Nuremberg](https://careers.qualcomm.com/careers/job/446722246976) — Nuremberg, Bavaria, Germany
 - [FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany](https://careers.qualcomm.com/careers/job/446722003217) — Munich, Germany
 
 ### TikTok / ByteDance
@@ -210,9 +210,9 @@ _Last updated: 2026-12-04 15:49 UTC_
 - [Business Development Working Student (E-Commerce-Operations) - 2027 Start](https://lifeattiktok.com/search/7704306653180561669) — Munich, Germany
 - [TikTok Shop - Global Key Account Partnership Project Intern - 2027 Start](https://lifeattiktok.com/search/7706918607251802421) — Munich, Germany
 - [Key Account Management Project Intern (TikTok Shop Operations) - 2027 Start](https://lifeattiktok.com/search/7708609976164567301) — Munich, Germany
+- [Business Development Intern (TikTok Shop Operations) - 2027 Start](https://lifeattiktok.com/search/7664570366703110453) — Munich, Germany
 - [Agency Management Intern (TikTok LIVE) - 2027 Start](https://lifeattiktok.com/search/7675476740797516037) — Munich, Germany
 - [Creator Management Intern (TikTok LIVE) - 2027 Start](https://lifeattiktok.com/search/7675472591818213637) — Munich, Germany
-- [Business Development Intern (TikTok Shop Operations) - 2027 Start](https://lifeattiktok.com/search/7664570366703110453) — Munich, Germany
 - [Creator Agency Project Intern (E-Commerce-Operations) - 2027 Start ](https://lifeattiktok.com/search/7705085779581241653) — Munich, Germany
 - [Logistics Operations Project Intern (TikTok Shop) - 2027 Start](https://lifeattiktok.com/search/7691270406416582917) — Düsseldorf, Germany
 - [Creator Manager Intern (E-Commerce-Operations) - 2027 Start](https://lifeattiktok.com/search/7667642856362019077) — Munich, Germany
@@ -229,3 +229,9 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Mercedes-Benz Tech Innovation](https://www.mercedes-benz-techinnovation.com/en/careers/vacancies/)
 - [Porsche Digital](https://jobs.porsche.com/index.php?ac=search_result&search_criterion_channel%5B%5D=12)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
+
+## Sources that failed this run (1)
+
+These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
+
+- **Salesforce**: HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs

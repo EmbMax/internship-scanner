@@ -1,14 +1,11 @@
 # Germany internship overview
 
-_Last updated: 2026-12-07 18:48 UTC_
+_Last updated: 2026-12-08 06:25 UTC_
 
-## Automated matches (201)
-
-### Adobe
-- [2027 Intern - Business Development Representative (Adobe Sales Academy)](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Munich/XMLNAME-2027-Intern---Business-Development-Representative--Adobe-Sales-Academy-_R173893) — Munich, Germany
-- [Werkstudent / Working student Sales](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Munich/Werkstudent---Working-student-Sales_R172250-1) — Munich, Germany
+## Automated matches (191)
 
 ### Amazon
+- [Praktikum im Bereich Logistik - Bochum - Start 2027](https://www.amazon.jobs/en/jobs/10622763/praktikum-im-bereich-logistik-bochum-start-2027) — Bochum, North-Rhine-Westphalia, DEU
 - [Praktikum im Bereich Logistik - Heidenheim an der Brenz - Start 2027](https://www.amazon.jobs/en/jobs/10621686/praktikum-im-bereich-logistik-heidenheim-an-der-brenz-start-2027) — Heidenheim an der Brenz, Baden-Wurttemberg, DEU
 - [Praktikum im Bereich Logistik - Euskirchen - Start 2027](https://www.amazon.jobs/en/jobs/10621685/praktikum-im-bereich-logistik-euskirchen-start-2027) — Euskirchen, North-Rhine-Westphalia, DEU
 - [Praktikum im Bereich Logistik - Krefeld - Start 2027](https://www.amazon.jobs/en/jobs/10621681/praktikum-im-bereich-logistik-krefeld-start-2027) — Krefeld, North-Rhine-Westphalia, DEU
@@ -129,9 +126,6 @@ _Last updated: 2026-12-07 18:48 UTC_
 - [Working Student 2027 - Solutions Architect, Germany Public Sector](https://www.amazon.jobs/en/jobs/10557649/working-student-2027-solutions-architect-germany-public-sector) — Munich, Bavaria, DEU
 
 ### IBM
-- [Internship: AI Enablement for Embedded Firmware Development (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=139192) — Ehningen, Germany
-- [Master@IBM - Werkstudent Linux Kernel Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=138790) — Ehningen, Germany
-- [Working Student – Software Dependency Management (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=140091) — Ehningen, Germany
 - [Master@IBM Werkstudent - Software Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=135456) — Ehningen, Germany
 - [Internship - Software Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=135502) — Ehningen, Germany
 - [Masterthesis: AI-Driven Performance Analysis of Linux / KVM (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=139801) — Ehningen, Germany
@@ -177,8 +171,8 @@ _Last updated: 2026-12-07 18:48 UTC_
 - [Werkstudent - Automatisierung Wafertransfertools (w/m/div) ](https://jobs.infineon.com/careers/job/563808972206277) — Regensburg, Germany
 - [Werkstudent - HR Strategy & Communication (w/m/div)](https://jobs.infineon.com/careers/job/563808972357613) — Munich, Germany
 - [Werkstudent - Mechanisches Labor (Wareneingang & Qualitätssicherung) (m/w/d)](https://jobs.infineon.com/careers/job/563808972403814) — Warstein, Germany
-- [Werkstudent – Support Ausbildungsteam (w/m/div)](https://jobs.infineon.com/careers/job/563808972470529) — Dresden, Germany
 - [Schülerpraktikum Regensburg Februar 2027 (w/m/div)](https://jobs.infineon.com/careers/job/563808972194921) — Regensburg, Deutschland
+- [Werkstudent – Support Ausbildungsteam (w/m/div)](https://jobs.infineon.com/careers/job/563808972470529) — Dresden, Germany
 - [Werkstudent – Support Maintenance Innovation Group (w/m/div) ](https://jobs.infineon.com/careers/job/563808972361456) — Regensburg, Germany
 - [Doctoral Thesis - Superconducting Qubits (f/m/div)](https://jobs.infineon.com/careers/job/563808972452967) — Munich, Germany
 - [Gruppenpraktikum Büromanagement (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972372788) — Munich, Germany
@@ -191,14 +185,6 @@ _Last updated: 2026-12-07 18:48 UTC_
 - [Solution Area Specialists INTERN](https://apply.careers.microsoft.com/careers/job/1970393557106748) — Germany, Multiple Locations, Multiple Locations
 - [Account Management INTERN](https://apply.careers.microsoft.com/careers/job/1970393557025642) — Germany, Multiple Locations, Multiple Locations
 - [AI for Science Internship - AI for biomolecular modelling and simulation](https://apply.careers.microsoft.com/careers/job/1970393557106763) — Germany, Berlin, Berlin; United Kingdom, Cambridgeshire, Cambridge
-
-### Nvidia
-- [Sales Operations Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Sales-Operations-Intern---2027_JR2030813) — 2 Locations, Germany
-- [Developer Technology Intern, AI SoC Performance - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1) — Germany, Wuerselen
-- [Software Engineer Intern - Test Infrastructure](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593) — Germany, Wuerselen
-- [Relational Foundation Model Intern, Modern Data Stack – 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Remote/Relational-Foundation-Model-Intern--Modern-Data-Stack---2027_JR2027829) — 2 Locations, Germany
-- [Image and Data Processing Libraries Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026569) — 2 Locations, Germany
-- [Developer Technology Intern - Video](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859) — Germany, Wuerselen
 
 ### Qualcomm
 - [FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy](https://careers.qualcomm.com/careers/job/446722069611) — Italy - Remote, Italy; Nuremberg, Bavaria, Germany
@@ -233,3 +219,11 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Mercedes-Benz Tech Innovation](https://www.mercedes-benz-techinnovation.com/en/careers/vacancies/)
 - [Porsche Digital](https://jobs.porsche.com/index.php?ac=search_result&search_criterion_channel%5B%5D=12)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
+
+## Sources that failed this run (3)
+
+These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
+
+- **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
+- **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
+- **Adobe**: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs

@@ -1,8 +1,12 @@
 # Germany internship overview
 
-_Last updated: 2026-12-08 19:26 UTC_
+_Last updated: 2026-12-09 04:39 UTC_
 
-## Automated matches (197)
+## Automated matches (195)
+
+### Adobe
+- [2027 Intern - Business Development Representative (Adobe Sales Academy)](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Munich/XMLNAME-2027-Intern---Business-Development-Representative--Adobe-Sales-Academy-_R173893) — Munich, Germany
+- [Werkstudent / Working student Sales](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Munich/Werkstudent---Working-student-Sales_R172250-1) — Munich, Germany
 
 ### Amazon
 - [Praktikum im Bereich Logistik - Bochum - Start 2027](https://www.amazon.jobs/en/jobs/10622763/praktikum-im-bereich-logistik-bochum-start-2027) — Bochum, North-Rhine-Westphalia, DEU
@@ -126,9 +130,6 @@ _Last updated: 2026-12-08 19:26 UTC_
 - [Working Student 2027 - Solutions Architect, Germany Public Sector](https://www.amazon.jobs/en/jobs/10557649/working-student-2027-solutions-architect-germany-public-sector) — Munich, Bavaria, DEU
 
 ### IBM
-- [Quantum Error Correction Research Intern - Low-error rate methods and decoder optimizations 2027 (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=134671) — Ehningen, Germany
-- [Quantum Error Correction Research Intern - 2027 (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=132927) — Ehningen, Germany
-- [Working Student – Software Dependency Management (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=140091) — Ehningen, Germany
 - [Quantum HW Vibration Intern - 2027 (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=134699) — Ehningen, Germany
 - [Master@IBM Werkstudent - Software Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=135456) — Ehningen, Germany
 - [Internship - Software Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=135502) — Ehningen, Germany
@@ -189,13 +190,12 @@ _Last updated: 2026-12-08 19:26 UTC_
 
 ### Microsoft
 - [Solution Area Specialists INTERN](https://apply.careers.microsoft.com/careers/job/1970393557106748) — Germany, Multiple Locations, Multiple Locations
-- [Account Management INTERN](https://apply.careers.microsoft.com/careers/job/1970393557025642) — Germany, Multiple Locations, Multiple Locations
 - [AI for Science Internship - AI for biomolecular modelling and simulation](https://apply.careers.microsoft.com/careers/job/1970393557106763) — Germany, Berlin, Berlin; United Kingdom, Cambridgeshire, Cambridge
 
 ### Qualcomm
 - [FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy](https://careers.qualcomm.com/careers/job/446722069611) — Italy - Remote, Italy; Nuremberg, Bavaria, Germany
-- [FY27 Intern - Engineering Systems - 6 Months, Nuremberg](https://careers.qualcomm.com/careers/job/446722246976) — Nuremberg, Bavaria, Germany
 - [FY27 Intern – Automated Driving Functions - 6 months, Munich, Germany](https://careers.qualcomm.com/careers/job/446722334540) — Munich, Germany
+- [FY27 Intern - Engineering Systems - 6 Months, Nuremberg](https://careers.qualcomm.com/careers/job/446722246976) — Nuremberg, Bavaria, Germany
 - [FY27 Intern - Modem System Test - QCT, 6 months, Sulzbach - Germany](https://careers.qualcomm.com/careers/job/446722243186) — Sulzbach Am Taunus, Hesse, Germany
 - [FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany](https://careers.qualcomm.com/careers/job/446722003217) — Munich, Germany
 
@@ -226,10 +226,8 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Porsche Digital](https://jobs.porsche.com/index.php?ac=search_result&search_criterion_channel%5B%5D=12)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 
-## Sources that failed this run (3)
+## Sources that failed this run (1)
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
-- **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
 - **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
-- **Adobe**: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs

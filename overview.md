@@ -1,10 +1,11 @@
 # Germany internship overview
 
-_Last updated: 2026-12-09 20:16 UTC_
+_Last updated: 2026-12-10 09:18 UTC_
 
-## Automated matches (185)
+## Automated matches (189)
 
 ### Amazon
+- [Praktikum im Bereich Logistik - Kempen - Start 2027](https://www.amazon.jobs/en/jobs/10625057/praktikum-im-bereich-logistik-kempen-start-2027) — Kempen, North-Rhine-Westphalia, DEU
 - [Praktikum im Bereich Logistik - Bochum - Start 2027](https://www.amazon.jobs/en/jobs/10622763/praktikum-im-bereich-logistik-bochum-start-2027) — Bochum, North-Rhine-Westphalia, DEU
 - [Praktikum im Bereich Logistik - Heidenheim an der Brenz - Start 2027](https://www.amazon.jobs/en/jobs/10621686/praktikum-im-bereich-logistik-heidenheim-an-der-brenz-start-2027) — Heidenheim an der Brenz, Baden-Wurttemberg, DEU
 - [Praktikum im Bereich Logistik - Euskirchen - Start 2027](https://www.amazon.jobs/en/jobs/10621685/praktikum-im-bereich-logistik-euskirchen-start-2027) — Euskirchen, North-Rhine-Westphalia, DEU
@@ -146,6 +147,7 @@ _Last updated: 2026-12-09 20:16 UTC_
 - [Working Student – Marketing and Communications (f/m/div)](https://jobs.infineon.com/careers/job/563808972357260) — Munich, Germany
 - [Working Student - Automation and AI Engineering for Support Workflows (f/m/div) ](https://jobs.infineon.com/careers/job/563808972434636) — Munich, Germany
 - [Working Student – AI in Strategy (f/m/div) ](https://jobs.infineon.com/careers/job/563808972501879) — Munich, Germany
+- [Working Student – Maintenance Procurement & Ordering (f/m/div)](https://jobs.infineon.com/careers/job/563808972538210) — Warstein, Germany
 - [Working Student - Digital Marketing & Video Content (f/m/div)](https://jobs.infineon.com/careers/job/563808972201639) — Munich, Germany
 - [Internship – Business Operations Assistant & Chinese Market Specialist (f/m/div)](https://jobs.infineon.com/careers/job/563808972467894) — Munich, Germany
 - [Working Student - Wafertest Development (f/m/div)](https://jobs.infineon.com/careers/job/563808972534338) — Regensburg, Germany
@@ -169,6 +171,8 @@ _Last updated: 2026-12-09 20:16 UTC_
 - [Pool Position - Praktika, Werkstudententätigkeiten und Abschlussarbeiten bei MOTEON GmbH in Ilmenau](https://jobs.infineon.com/careers/job/563808971991308) — Ilmenau, Deutschland
 - [Werkstudent – Human Resources (w/m/div)](https://jobs.infineon.com/careers/job/563808972041328) — Warstein, Germany
 - [Werkstudent - Labormessungen an neuartigem Synchron-Induktionsmotor (w/m/div) ](https://jobs.infineon.com/careers/job/563808972055420) — Augsburg, Germany
+- [Werkstudent - Elektrotechnik | Schwerpunkt Anlagenoptimierung und Digitalisierung (w/m/div)](https://jobs.infineon.com/careers/job/563808972532794) — Warstein, Germany
+- [Werkstudent - Operations Planning and Reporting (w/m/div)](https://jobs.infineon.com/careers/job/563808972532454) — Warstein, Germany
 - [Werkstudent – Support Maintenance Innovation Group (w/m/div) ](https://jobs.infineon.com/careers/job/563808972361456) — Regensburg, Germany
 - [Doctoral Thesis - Superconducting Qubits (f/m/div)](https://jobs.infineon.com/careers/job/563808972452967) — Munich, Germany
 - [Gruppenpraktikum Büromanagement (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972372788) — Munich, Germany
@@ -214,10 +218,9 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Porsche Digital](https://jobs.porsche.com/index.php?ac=search_result&search_criterion_channel%5B%5D=12)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 
-## Sources that failed this run (3)
+## Sources that failed this run (2)
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
-- **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
 - **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
 - **Adobe**: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs

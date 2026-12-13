@@ -1,11 +1,12 @@
 # Germany internship overview
 
-_Last updated: 2026-12-12 21:51 UTC_
+_Last updated: 2026-12-13 09:31 UTC_
 
 ## Automated matches (192)
 
 ### Amazon
-- [Praktikum im Bereich Logistik - Kabelsketal - Start 2027](https://www.amazon.jobs/en/jobs/10627512/praktikum-im-bereich-logistik-kabelsketal-start-2027) — Paderborn, North-Rhine-Westphalia, DEU
+- [Praktikum im Bereich Logistik - Salzgitter - Start 2027](https://www.amazon.jobs/en/jobs/10627513/praktikum-im-bereich-logistik-salzgitter-start-2027) — Salzgitter, Lower-Saxony, DEU
+- [Praktikum im Bereich Logistik - Paderborn - Start 2027](https://www.amazon.jobs/en/jobs/10627512/praktikum-im-bereich-logistik-paderborn-start-2027) — Paderborn, North-Rhine-Westphalia, DEU
 - [Praktikum im Bereich Logistik - Emsbüren - Start 2027](https://www.amazon.jobs/en/jobs/10626563/praktikum-im-bereich-logistik-emsburen-start-2027) — Emsbüren, Lower-Saxony, DEU
 - [Praktikum im Bereich Logistik - Kempen - Start 2027](https://www.amazon.jobs/en/jobs/10625057/praktikum-im-bereich-logistik-kempen-start-2027) — Kempen, North-Rhine-Westphalia, DEU
 - [Praktikum im Bereich Logistik - Bochum - Start 2027](https://www.amazon.jobs/en/jobs/10622763/praktikum-im-bereich-logistik-bochum-start-2027) — Bochum, North-Rhine-Westphalia, DEU
@@ -183,14 +184,11 @@ _Last updated: 2026-12-12 21:51 UTC_
 - [Gruppenpraktikum Büromanagement (f/m/div) - Februar 2027](https://jobs.infineon.com/careers/job/563808972372622) — Munich, Germany
 - [Gruppenpraktikum Mädchen in der IT (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972411469) — Munich, Germany
 
-### Intel
-- [Research Scientist Intern - Graphics, ML (m/f/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481) — Germany, Munich
-
 ### Qualcomm
 - [FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy](https://careers.qualcomm.com/careers/job/446722069611) — Italy - Remote, Italy; Nuremberg, Bavaria, Germany
 - [FY27 Intern - Modem System Test - QCT, 6 months, Sulzbach - Germany](https://careers.qualcomm.com/careers/job/446722243186) — Sulzbach Am Taunus, Hesse, Germany
-- [FY27 Intern - Engineering Systems - 6 Months, Nuremberg](https://careers.qualcomm.com/careers/job/446722246976) — Nuremberg, Bavaria, Germany
 - [FY27 Intern – Automated Driving Functions - 6 months, Munich, Germany](https://careers.qualcomm.com/careers/job/446722334540) — Munich, Germany
+- [FY27 Intern - Engineering Systems - 6 Months, Nuremberg](https://careers.qualcomm.com/careers/job/446722246976) — Nuremberg, Bavaria, Germany
 - [FY27 Working Student - Automotive Marketing Communications  - 6 months, Munich, Germany](https://careers.qualcomm.com/careers/job/446722620300) — Munich, Germany
 - [FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany](https://careers.qualcomm.com/careers/job/446722003217) — Munich, Germany
 
@@ -221,9 +219,10 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Porsche Digital](https://jobs.porsche.com/index.php?ac=search_result&search_criterion_channel%5B%5D=12)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 
-## Sources that failed this run (2)
+## Sources that failed this run (3)
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
+- **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
 - **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
 - **Adobe**: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs

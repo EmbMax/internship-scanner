@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-12-13 09:31 UTC_
+_Last updated: 2026-12-14 01:40 UTC_
 
-## Automated matches (192)
+## Automated matches (198)
 
 ### Amazon
 - [Praktikum im Bereich Logistik - Salzgitter - Start 2027](https://www.amazon.jobs/en/jobs/10627513/praktikum-im-bereich-logistik-salzgitter-start-2027) — Salzgitter, Lower-Saxony, DEU
@@ -184,11 +184,19 @@ _Last updated: 2026-12-13 09:31 UTC_
 - [Gruppenpraktikum Büromanagement (f/m/div) - Februar 2027](https://jobs.infineon.com/careers/job/563808972372622) — Munich, Germany
 - [Gruppenpraktikum Mädchen in der IT (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972411469) — Munich, Germany
 
+### Nvidia
+- [Sales Operations Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Sales-Operations-Intern---2027_JR2030813) — 2 Locations, Germany
+- [Developer Technology Intern, AI SoC Performance - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1) — Germany, Wuerselen
+- [Software Engineer Intern - Test Infrastructure](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593) — Germany, Wuerselen
+- [Relational Foundation Model Intern, Modern Data Stack – 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Remote/Relational-Foundation-Model-Intern--Modern-Data-Stack---2027_JR2027829) — 2 Locations, Germany
+- [Image and Data Processing Libraries Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026569) — 2 Locations, Germany
+- [Developer Technology Intern - Video](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859) — Germany, Wuerselen
+
 ### Qualcomm
 - [FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy](https://careers.qualcomm.com/careers/job/446722069611) — Italy - Remote, Italy; Nuremberg, Bavaria, Germany
 - [FY27 Intern - Modem System Test - QCT, 6 months, Sulzbach - Germany](https://careers.qualcomm.com/careers/job/446722243186) — Sulzbach Am Taunus, Hesse, Germany
-- [FY27 Intern – Automated Driving Functions - 6 months, Munich, Germany](https://careers.qualcomm.com/careers/job/446722334540) — Munich, Germany
 - [FY27 Intern - Engineering Systems - 6 Months, Nuremberg](https://careers.qualcomm.com/careers/job/446722246976) — Nuremberg, Bavaria, Germany
+- [FY27 Intern – Automated Driving Functions - 6 months, Munich, Germany](https://careers.qualcomm.com/careers/job/446722334540) — Munich, Germany
 - [FY27 Working Student - Automotive Marketing Communications  - 6 months, Munich, Germany](https://careers.qualcomm.com/careers/job/446722620300) — Munich, Germany
 - [FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany](https://careers.qualcomm.com/careers/job/446722003217) — Munich, Germany
 
@@ -219,10 +227,9 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Porsche Digital](https://jobs.porsche.com/index.php?ac=search_result&search_criterion_channel%5B%5D=12)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 
-## Sources that failed this run (3)
+## Sources that failed this run (2)
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
 - **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
-- **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
 - **Adobe**: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs

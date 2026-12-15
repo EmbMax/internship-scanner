@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-12-14 01:40 UTC_
+_Last updated: 2026-12-15 01:01 UTC_
 
-## Automated matches (198)
+## Automated matches (192)
 
 ### Amazon
 - [Praktikum im Bereich Logistik - Salzgitter - Start 2027](https://www.amazon.jobs/en/jobs/10627513/praktikum-im-bereich-logistik-salzgitter-start-2027) — Salzgitter, Lower-Saxony, DEU
@@ -35,7 +35,7 @@ _Last updated: 2026-12-14 01:40 UTC_
 - [Praktikum im Bereich Logistik - 2027](https://www.amazon.jobs/en/jobs/10599875/praktikum-im-bereich-logistik-2027) — Hoppegarten, Brandenburg, DEU
 - [Working Student - Publisher Relations](https://www.amazon.jobs/en/jobs/10603182/working-student-publisher-relations) — Berlin, Berlin, DEU
 - [Business Developer Intern, Early Careers 2027](https://www.amazon.jobs/en/jobs/10593299/business-developer-intern-early-careers-2027) — Munich, Bavaria, DEU
-- [ AWS Commercial Sales Internship](https://www.amazon.jobs/en/jobs/10589659/aws-commercial-sales-internship) — Munich, Bavaria, DEU
+- [AWS Commercial Sales Internship (German, Polish, Ukrainian or Romanian)](https://www.amazon.jobs/en/jobs/10589659/aws-commercial-sales-internship-german-polish-ukrainian-or-romanian) — Munich, Bavaria, DEU
 - [Praktikum im Bereich Logistik - Blankenfelde-Mahlow - Start 2027](https://www.amazon.jobs/en/jobs/10587448/praktikum-im-bereich-logistik-blankenfelde-mahlow-start-2027) — Blankenfelde-Mahlow, Brandenburg, DEU
 - [Praktikum im Bereich Logistik - Trierweiler Start 2027](https://www.amazon.jobs/en/jobs/10587447/praktikum-im-bereich-logistik-trierweiler-start-2027) — Trierweiler, Rhineland-Palatinate, DEU
 - [Operations Intern](https://www.amazon.jobs/en/jobs/10585200/operations-intern) — Ramstein-Miesenbach, Rhineland-Palatinate, DEU
@@ -51,7 +51,6 @@ _Last updated: 2026-12-14 01:40 UTC_
 - [2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10574996/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition) — Berlin, Berlin, DEU
 - [(Physical) Security Specialist Intern - 2027 Internship](https://www.amazon.jobs/en/jobs/10573267/physical-security-specialist-intern-2027-internship) — Frankfurt, Hesse, DEU
 - [General Marketing Manager Intern (12m) - 2027](https://www.amazon.jobs/en/jobs/10572992/general-marketing-manager-intern-12m-2027) — Munich, Bavaria, DEU
-- [System Engineer internship 2027 (6 months), ESC Managed Operations](https://www.amazon.jobs/en/jobs/10571716/system-engineer-internship-2027-6-months-esc-managed-operations) — Berlin, Berlin, DEU
 - [Data Center Engineering Operations Technician - 2027 Internship, DCEO](https://www.amazon.jobs/en/jobs/10570218/data-center-engineering-operations-technician-2027-internship-dceo) — Frankfurt, Hesse, DEU
 - [DEU Program Manager Intern 6 Months - 2027 ](https://www.amazon.jobs/en/jobs/10570135/deu-program-manager-intern-6-months-2027) — Munich, Bavaria, DEU
 - [Working Student Business Analyst (12 months) - 2027](https://www.amazon.jobs/en/jobs/10567848/working-student-business-analyst-12-months-2027) — Munich, Bavaria, DEU
@@ -136,15 +135,13 @@ _Last updated: 2026-12-14 01:40 UTC_
 - [Praktikum – Firmware Development, Test Analytics & Firmware Tooling (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=137019) — Ehningen, Germany
 
 ### Infineon
+- [Praktikum - AI Applications for Engineering Project Management (w/m/div)](https://jobs.infineon.com/careers/job/563808972537045) — Regensburg, Germany
 - [Werkstudent - Chemical Engineering in Power Electronics (w/m/div)](https://jobs.infineon.com/careers/job/563808972452535) — Warstein, Germany
 - [Working Student - Go-To-Market Tools for MOTIX Products (f/m/div)](https://jobs.infineon.com/careers/job/563808972195251) — Munich, Germany
-- [Working Student - AI & Digitalization in Technical Marketing (f/m/div)](https://jobs.infineon.com/careers/job/563808972474840) — Munich, Germany
 - [Working Student - Test Automation (f/m/div)](https://jobs.infineon.com/careers/job/563808972398954) — Munich, Deutschland
 - [Working Student - Contract Concepts and Processes (f/m/div) ](https://jobs.infineon.com/careers/job/563808972480296) — Regensburg, Germany
 - [Master Thesis - Real Time Signal Processing for Embedded Systems (f/m/div)](https://jobs.infineon.com/careers/job/563808972544917) — Munich, Germany
 - [ Working Student – Post-Silicon Validation (f/m/div)](https://jobs.infineon.com/careers/job/563808972545109) — Munich, Germany
-- [Working Student - Wafertest Development (f/m/div)](https://jobs.infineon.com/careers/job/563808972534338) — Regensburg, Germany
-- [Working Student - Wafertest Entwicklung (f/m/div)](https://jobs.infineon.com/careers/job/563808972533734) — Regensburg, Germany
 - [Working Student - Project Management and Content Strategy (f/m/div) ](https://jobs.infineon.com/careers/job/563808972492158) — Munich, Germany
 - [Working Student - AI Program Management (f/m/div)](https://jobs.infineon.com/careers/job/563808972537042) — Munich, Germany
 - [Working Student – Maintenance Procurement & Ordering (f/m/div)](https://jobs.infineon.com/careers/job/563808972538210) — Warstein, Germany
@@ -155,19 +152,18 @@ _Last updated: 2026-12-14 01:40 UTC_
 - [Working Student – Marketing and Communications (f/m/div)](https://jobs.infineon.com/careers/job/563808972357260) — Munich, Germany
 - [Internship - Digital Transformation & Change Management (f/m/div) ](https://jobs.infineon.com/careers/job/563808972536824) — Munich, Germany
 - [Internships, working student position and theses at the Warstein site](https://jobs.infineon.com/careers/job/563808972253188) — Warstein, Deutschland
+- [Working Student - Wafertest Development (f/m/div)](https://jobs.infineon.com/careers/job/563808972534338) — Regensburg, Germany
+- [Working Student - Wafertest Entwicklung (f/m/div)](https://jobs.infineon.com/careers/job/563808972533734) — Regensburg, Germany
 - [Working Student - Product Marketing (f/m/div) ](https://jobs.infineon.com/careers/job/563808972375577) — Munich, Germany
 - [Working Student - Thermal Warpage Measurements and Converters (f/m/div)](https://jobs.infineon.com/careers/job/563808972532445) — Munich, Germany
 - [Schülerpraktikum 9. Klasse Albertus Magnus Gymnasium 2027 (w/m/div)](https://jobs.infineon.com/careers/job/563808972187096) — Regensburg, Deutschland
 - [Schülerpraktikum 9. Klasse Goethe-Gymnasium Regensburg 2027 (w/m/div)](https://jobs.infineon.com/careers/job/563808972195074) — Regensburg, Deutschland
 - [Schülerpraktikum Regensburg Februar 2027 (w/m/div)](https://jobs.infineon.com/careers/job/563808972194921) — Regensburg, Deutschland
 - [Werkstudent – Support Ausbildungsteam (w/m/div)](https://jobs.infineon.com/careers/job/563808972470529) — Dresden, Germany
-- [Werkstudent - Datenanalyse und Stabilität im Wafertest (w/m/div)](https://jobs.infineon.com/careers/job/563808972502151) — Dresden, Germany
-- [Werkstudent – Logistik und Controlling (w/m/div)](https://jobs.infineon.com/careers/job/563808972534070) — Dresden, Germany
 - [Werkstudent - Operations Planning and Reporting (w/m/div)](https://jobs.infineon.com/careers/job/563808972532454) — Warstein, Germany
 - [Werkstudent - Elektrotechnik | Schwerpunkt Anlagenoptimierung und Digitalisierung (w/m/div)](https://jobs.infineon.com/careers/job/563808972532794) — Warstein, Germany
 - [Werkstudent - Mechanisches Labor (Wareneingang & Qualitätssicherung) (m/w/d)](https://jobs.infineon.com/careers/job/563808972403814) — Warstein, Germany
 - [Werkstudent - Stammdatenerhebung und Datenanalyse (m/w/d)](https://jobs.infineon.com/careers/job/563808972406376) — Warstein, Germany
-- [Werkstudent – Sample Center (w/m/div) ](https://jobs.infineon.com/careers/job/563808972427816) — Regensburg, Germany
 - [Werkstudent - Technology Scouting (w/m/div) ](https://jobs.infineon.com/careers/job/563808972449292) — Regensburg, Germany
 - [Werkstudent - Business Continuity (w/m/div) ](https://jobs.infineon.com/careers/job/563808972459203) — Regensburg, Germany
 - [Werkstudent - Technisches Gebäudemanagement (w/m/div) ](https://jobs.infineon.com/careers/job/563808971880480) — Dresden, Germany
@@ -176,6 +172,9 @@ _Last updated: 2026-12-14 01:40 UTC_
 - [Werkstudent - Musterbau von Modulen (w/m/div)](https://jobs.infineon.com/careers/job/563808972398254) — Warstein, Germany
 - [Pool Position - Praktika, Werkstudententätigkeiten und Abschlussarbeiten bei MOTEON GmbH in Ilmenau](https://jobs.infineon.com/careers/job/563808971991308) — Ilmenau, Deutschland
 - [Werkstudent - Supply Chain Management (w/m/div)](https://jobs.infineon.com/careers/job/563808972284010) — Warstein, Germany
+- [Werkstudent - Support Operations (w/m/div)](https://jobs.infineon.com/careers/job/563808972506435) — Regensburg, Germany
+- [Werkstudent – Logistik und Controlling (w/m/div)](https://jobs.infineon.com/careers/job/563808972534070) — Dresden, Germany
+- [Werkstudent – Sample Center (w/m/div) ](https://jobs.infineon.com/careers/job/563808972427816) — Regensburg, Germany
 - [Werkstudent – Support Maintenance Innovation Group (w/m/div) ](https://jobs.infineon.com/careers/job/563808972361456) — Regensburg, Germany
 - [Doctoral Thesis - Superconducting Qubits (f/m/div)](https://jobs.infineon.com/careers/job/563808972452967) — Munich, Germany
 - [Gruppenpraktikum Büromanagement (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972372788) — Munich, Germany
@@ -183,14 +182,6 @@ _Last updated: 2026-12-14 01:40 UTC_
 - [Gruppenpraktikum Technik (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972372789) — Munich, Germany
 - [Gruppenpraktikum Büromanagement (f/m/div) - Februar 2027](https://jobs.infineon.com/careers/job/563808972372622) — Munich, Germany
 - [Gruppenpraktikum Mädchen in der IT (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972411469) — Munich, Germany
-
-### Nvidia
-- [Sales Operations Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Sales-Operations-Intern---2027_JR2030813) — 2 Locations, Germany
-- [Developer Technology Intern, AI SoC Performance - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1) — Germany, Wuerselen
-- [Software Engineer Intern - Test Infrastructure](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593) — Germany, Wuerselen
-- [Relational Foundation Model Intern, Modern Data Stack – 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Remote/Relational-Foundation-Model-Intern--Modern-Data-Stack---2027_JR2027829) — 2 Locations, Germany
-- [Image and Data Processing Libraries Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026569) — 2 Locations, Germany
-- [Developer Technology Intern - Video](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859) — Germany, Wuerselen
 
 ### Qualcomm
 - [FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy](https://careers.qualcomm.com/careers/job/446722069611) — Italy - Remote, Italy; Nuremberg, Bavaria, Germany
@@ -206,6 +197,7 @@ _Last updated: 2026-12-14 01:40 UTC_
 - [Business Development Working Student (E-Commerce-Operations) - 2027 Start](https://lifeattiktok.com/search/7704306653180561669) — Munich, Germany
 - [TikTok Shop - Global Key Account Partnership Project Intern - 2027 Start](https://lifeattiktok.com/search/7706918607251802421) — Munich, Germany
 - [Key Account Management Project Intern (TikTok Shop Operations) - 2027 Start](https://lifeattiktok.com/search/7708609976164567301) — Munich, Germany
+- [EU Marketing Assistant Project Intern (TikTok Shop) - 2027 Start](https://lifeattiktok.com/search/7626774649515821365) — Munich, Germany
 - [Project Management - Project Intern (GBS) - 2027 Start](https://lifeattiktok.com/search/7694281881915672837) — Berlin, Germany
 - [Business Development Intern (TikTok Shop Operations) - 2027 Start](https://lifeattiktok.com/search/7664570366703110453) — Munich, Germany
 - [Agency Management Intern (TikTok LIVE) - 2027 Start](https://lifeattiktok.com/search/7675476740797516037) — Munich, Germany
@@ -218,7 +210,7 @@ _Last updated: 2026-12-14 01:40 UTC_
 
 These employers have no usable job API, so their career pages are monitored for changes instead: internship-related text spotted on the page is diffed between runs, and anything new triggers an alert. JS-only pages can't be watched this way - use the links directly.
 
-- [Apple](https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU) — 14 internship mention(s) on page
+- [Apple](https://jobs.apple.com/en-us/search?search=intern&location=germany-DEU) — 18 internship mention(s) on page
 - [Continental](https://jobs.continental.com/en/)
 - [Deutsche Telekom](https://careers.telekom.com/en/jobs?query=intern)
 - [Google](https://www.google.com/about/careers/applications/jobs/results?target_level=INTERN&location=Germany) — 4 internship mention(s) on page
@@ -227,9 +219,10 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Porsche Digital](https://jobs.porsche.com/index.php?ac=search_result&search_criterion_channel%5B%5D=12)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 
-## Sources that failed this run (2)
+## Sources that failed this run (3)
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
 - **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
+- **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
 - **Adobe**: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs

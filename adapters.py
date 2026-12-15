@@ -30,7 +30,7 @@ from urllib.parse import quote
 
 import requests
 
-USER_AGENT = "germany-internship-finder/1.0 (personal project, low-frequency polling)"
+USER_AGENT = "internship-scanner/1.0 (personal project, low-frequency polling)"
 TIMEOUT = 20
 
 
@@ -247,35 +247,6 @@ def fetch_workday(params: dict) -> list[dict]:
     return list(jobs.values())
 
 
-def fetch_apple(params: dict) -> list[dict]:
-    location_id = params.get("location_id", "postLocation-DEU")
-    url = "https://jobs.apple.com/api/role/search"
-    body = {
-        "query": "intern",
-        "locale": "en-us",
-        "sortBy": "req_open_date",
-        "sortOrder": "desc",
-        "filters": {"postingpostLocation": [location_id]},
-        "page": 1,
-    }
-    resp = _session().post(
-        url, json=body, timeout=TIMEOUT,
-        headers={"Referer": "https://jobs.apple.com/en-us/search"},
-    )
-    resp.raise_for_status()
-    data = resp.json()
-    jobs = []
-    for job in data.get("searchResults", []):
-        position_id = job.get("positionId") or job.get("id")
-        jobs.append({
-            "id": str(position_id),
-            "title": job.get("postingTitle", ""),
-            "location": (job.get("locationNames") or [""])[0],
-            "url": f"https://jobs.apple.com/en-us/details/{position_id}",
-        })
-    return jobs
-
-
 def fetch_successfactors(params: dict) -> list[dict]:
     """SuccessFactors career sites (e.g. jobs.volkswagen-group.com) render results as
     server-side HTML tables - parse rows directly. base_url + search_path
@@ -288,36 +259,36 @@ def fetch_successfactors(params: dict) -> list[dict]:
     session = _session()
     session.headers["Accept"] = "text/html"
     for search_path in search_paths:
-      for startrow in range(0, max_rows, 25):
-        sep = "&" if "?" in search_path else "?"
-        resp = session.get(f"{base}{search_path}{sep}startrow={startrow}", timeout=TIMEOUT)
-        resp.raise_for_status()
-        rows = re.findall(r'<tr class="data-row">(.*?)</tr>', resp.text, re.S)
-        if not rows:
-            break
-        for row in rows:
-            link = re.search(r'<a[^>]*class="jobTitle-link"[^>]*href="([^"]+)"[^>]*>([^<]+)</a>', row)
-            if not link:
-                link = re.search(r'<a href="([^"]+)"[^>]*class="jobTitle-link"[^>]*>([^<]+)</a>', row)
-            if not link:
-                continue
-            href, title = link.group(1), link.group(2)
-            # Rows contain several jobLocation spans (desktop/mobile variants),
-            # some whitespace-only - take the first with actual text.
-            location = ""
-            for loc in re.findall(r'class="jobLocation[^"]*"[^>]*>\s*([^<]+)', row):
-                loc = re.sub(r"\s+", " ", loc).strip()
-                if loc:
-                    location = loc
-                    break
-            jobs[href] = {
-                "id": href.rstrip("/").rsplit("/", 1)[-1],
-                "title": html_lib.unescape(title).strip(),
-                "location": location,
-                "url": base + html_lib.unescape(href),
-            }
-        if len(rows) < 25:
-            break
+        for startrow in range(0, max_rows, 25):
+            sep = "&" if "?" in search_path else "?"
+            resp = session.get(f"{base}{search_path}{sep}startrow={startrow}", timeout=TIMEOUT)
+            resp.raise_for_status()
+            rows = re.findall(r'<tr class="data-row">(.*?)</tr>', resp.text, re.S)
+            if not rows:
+                break
+            for row in rows:
+                link = re.search(r'<a[^>]*class="jobTitle-link"[^>]*href="([^"]+)"[^>]*>([^<]+)</a>', row)
+                if not link:
+                    link = re.search(r'<a href="([^"]+)"[^>]*class="jobTitle-link"[^>]*>([^<]+)</a>', row)
+                if not link:
+                    continue
+                href, title = link.group(1), link.group(2)
+                # Rows contain several jobLocation spans (desktop/mobile variants),
+                # some whitespace-only - take the first with actual text.
+                location = ""
+                for loc in re.findall(r'class="jobLocation[^"]*"[^>]*>\s*([^<]+)', row):
+                    loc = re.sub(r"\s+", " ", loc).strip()
+                    if loc:
+                        location = loc
+                        break
+                jobs[href] = {
+                    "id": href.rstrip("/").rsplit("/", 1)[-1],
+                    "title": html_lib.unescape(title).strip(),
+                    "location": location,
+                    "url": base + html_lib.unescape(href),
+                }
+            if len(rows) < 25:
+                break
     return list(jobs.values())
 
 
@@ -789,7 +760,7 @@ def fetch_watch(params: dict) -> list[dict]:
     so a NEW line (a new posting title appearing on the page) triggers one
     alert linking to the page. JS-rendered pages yield no lines and simply
     never alert; fetch errors soft-fail to [] because watchers are
-    best-effort by design (the click-through link remains on the dashboard).
+    best-effort by design (the click-through link remains in the report).
     """
     import hashlib
 
@@ -840,7 +811,6 @@ ADAPTERS = {
     "greenhouse": fetch_greenhouse,
     "lever": fetch_lever,
     "workday": fetch_workday,
-    "apple": fetch_apple,
     "successfactors": fetch_successfactors,
     "smartrecruiters": fetch_smartrecruiters,
     "eightfold": fetch_eightfold,

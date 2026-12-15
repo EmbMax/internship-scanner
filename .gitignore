@@ -2,3 +2,10 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+
+# local secrets and editor files - never commit these
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store

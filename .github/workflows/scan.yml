@@ -1,4 +1,4 @@
-name: Check Germany internships
+name: Scan for internships
 
 on:
   schedule:
@@ -11,8 +11,12 @@ on:
 permissions:
   contents: write
 
+# Never let two runs race to push the updated state.
+concurrency:
+  group: scan
+
 jobs:
-  check:
+  scan:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -31,8 +35,8 @@ jobs:
 
       - name: Save updated state
         run: |
-          git config user.name "internship-finder-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add data/seen_jobs.json overview.md dashboard.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/seen_jobs.json overview.md report.html
           git diff --cached --quiet || git commit -m "Update internship listings [skip ci]"
           git push

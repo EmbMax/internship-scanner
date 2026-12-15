@@ -1,4 +1,4 @@
-# Configuration for the internship finder.
+# Configuration for the internship scanner.
 #
 # platform types (all confirmed working live, Nov 2026, unless noted):
 #   amazon      - Amazon's public search API, filtered to Germany server-side.
@@ -32,7 +32,7 @@
 #                 internship-related text is diffed between runs; new text
 #                 triggers an alert linking to the page. Soft-fails (JS-only or
 #                 bot-blocked pages simply never alert - the link still appears
-#                 on the dashboard). skip_location_filter is set because these
+#                 in the report). skip_location_filter is set because these
 #                 URLs are already Germany-filtered searches.
 #   manual      - Link-only, never fetched. Currently unused (watch replaced it).
 #
@@ -188,7 +188,7 @@ companies:
   # Google and Apple are server-rendered, so the watcher extracts real job
   # titles. The rest are JS-only or block automated requests (Telekom,
   # Mercedes-Benz Tech Innovation, Porsche, Continental, Tesla): they never
-  # alert and are effectively dashboard links.
+  # alert and are effectively plain links in the report.
   - name: Google
     platform: watch
     skip_location_filter: true

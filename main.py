@@ -1,8 +1,9 @@
 """
-Germany big-tech internship finder.
+Internship scanner: watches employer career sites for internships in Germany
+and emails you when a new one appears.
 
 Run manually:      python main.py
-Run on a schedule:  see .github/workflows/check_internships.yml
+Run on a schedule:  see .github/workflows/scan.yml
 
 What each run does:
   1. Loads companies.yaml.
@@ -10,8 +11,8 @@ What each run does:
      keeps the ones that look like an internship based in Germany.
   3. Compares against data/seen_jobs.json (everything seen on a previous run).
   4. Emails you only the NEW postings since last run (if email env vars are set).
-  5. Rewrites overview.md with the full current picture, including a
-     "check manually" section for companies without a working adapter.
+  5. Rewrites overview.md and report.html with the full current picture,
+     including links to the pages that can only be watched, not queried.
   6. Saves the updated seen list back to data/seen_jobs.json.
 """
 
@@ -27,13 +28,13 @@ from pathlib import Path
 
 import yaml
 
-import dashboard
+import report
 from adapters import ADAPTERS
 
 ROOT = Path(__file__).parent
 SEEN_PATH = ROOT / "data" / "seen_jobs.json"
 OVERVIEW_PATH = ROOT / "overview.md"
-DASHBOARD_PATH = ROOT / "dashboard.html"
+REPORT_PATH = ROOT / "report.html"
 
 
 def load_config() -> dict:
@@ -86,7 +87,7 @@ def collect_jobs(config: dict) -> tuple[list[dict], list[dict], list[tuple[str, 
     found: list[dict] = []
     manual: list[dict] = []
     failures: list[tuple[str, str]] = []
-    checked: list[tuple[str, int]] = []
+    checked: list[tuple[str, int, str]] = []
 
     def fetch(company: dict) -> tuple[list[dict] | None, str | None]:
         adapter = ADAPTERS.get(company["platform"])
@@ -113,7 +114,7 @@ def collect_jobs(config: dict) -> tuple[list[dict], list[dict], list[tuple[str, 
             manual.append({"company": name, "url": params.get("url", "")})
             continue
 
-        # Watched pages keep their click-through link on the dashboard in
+        # Watched pages keep their click-through link in the report in
         # addition to being diffed for changes.
         if platform == "watch":
             manual.append({"company": name, "url": params.get("url", "")})
@@ -236,7 +237,7 @@ def send_email(new_jobs: list[dict]) -> None:
         server.login(email_address, email_password)
         server.sendmail(email_address, [email_to], msg.as_string())
 
-    print(f"Sent email with {len(new_jobs)} new posting(s) to {email_to}.")
+    print(f"Sent email with {len(new_jobs)} new posting(s).")
 
 
 def main() -> None:
@@ -249,8 +250,8 @@ def main() -> None:
     new_ids = {job["id"] for job in new_jobs}
 
     write_overview(found, manual, failures)
-    DASHBOARD_PATH.write_text(
-        dashboard.render(found, manual, failures, checked, new_ids), encoding="utf-8"
+    REPORT_PATH.write_text(
+        report.render(found, manual, failures, checked, new_ids), encoding="utf-8"
     )
 
     if new_jobs:

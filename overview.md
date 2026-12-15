@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-12-15 11:49 UTC_
+_Last updated: 2026-12-15 12:06 UTC_
 
-## Automated matches (192)
+## Automated matches (198)
 
 ### Amazon
 - [Praktikum im Bereich Logistik - Salzgitter - Start 2027](https://www.amazon.jobs/en/jobs/10627513/praktikum-im-bereich-logistik-salzgitter-start-2027) — Salzgitter, Lower-Saxony, DEU
@@ -151,8 +151,8 @@ _Last updated: 2026-12-15 11:49 UTC_
 - [Internships, working student position and theses at the Warstein site](https://jobs.infineon.com/careers/job/563808972253188) — Warstein, Deutschland
 - [Working Student - Wafertest Development (f/m/div)](https://jobs.infineon.com/careers/job/563808972534338) — Regensburg, Germany
 - [Working Student - Wafertest Entwicklung (f/m/div)](https://jobs.infineon.com/careers/job/563808972533734) — Regensburg, Germany
-- [Working Student - Procurement Negotiation Excellence & Procurement Academy (f/m/div)](https://jobs.infineon.com/careers/job/563808972479989) — Munich, Germany
 - [Working Student – External Wafer Manufacturing Data Analysis and Visualization (f/m/div)](https://jobs.infineon.com/careers/job/563808972561572) — Munich, Germany
+- [Working Student - Procurement Negotiation Excellence & Procurement Academy (f/m/div)](https://jobs.infineon.com/careers/job/563808972479989) — Munich, Germany
 - [Working Student - Product Marketing (f/m/div) ](https://jobs.infineon.com/careers/job/563808972375577) — Munich, Germany
 - [Working Student - Thermal Warpage Measurements and Converters (f/m/div)](https://jobs.infineon.com/careers/job/563808972532445) — Munich, Germany
 - [Schülerpraktikum 9. Klasse Albertus Magnus Gymnasium 2027 (w/m/div)](https://jobs.infineon.com/careers/job/563808972187096) — Regensburg, Deutschland
@@ -182,6 +182,14 @@ _Last updated: 2026-12-15 11:49 UTC_
 - [Gruppenpraktikum Technik (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972372789) — Munich, Germany
 - [Gruppenpraktikum Büromanagement (f/m/div) - Februar 2027](https://jobs.infineon.com/careers/job/563808972372622) — Munich, Germany
 - [Gruppenpraktikum Mädchen in der IT (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972411469) — Munich, Germany
+
+### Nvidia
+- [Sales Operations Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Sales-Operations-Intern---2027_JR2030813) — 2 Locations, Germany
+- [Developer Technology Intern, AI SoC Performance - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1) — Germany, Wuerselen
+- [Software Engineer Intern - Test Infrastructure](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593) — Germany, Wuerselen
+- [Relational Foundation Model Intern, Modern Data Stack – 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Remote/Relational-Foundation-Model-Intern--Modern-Data-Stack---2027_JR2027829) — 2 Locations, Germany
+- [Image and Data Processing Libraries Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026569) — 2 Locations, Germany
+- [Developer Technology Intern - Video](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859) — Germany, Wuerselen
 
 ### Qualcomm
 - [FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy](https://careers.qualcomm.com/careers/job/446722069611) — Italy - Remote, Italy; Nuremberg, Bavaria, Germany
@@ -219,10 +227,9 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Porsche Digital](https://jobs.porsche.com/index.php?ac=search_result&search_criterion_channel%5B%5D=12)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 
-## Sources that failed this run (3)
+## Sources that failed this run (2)
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
 - **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
-- **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
 - **Adobe**: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs

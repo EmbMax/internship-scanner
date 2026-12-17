@@ -1,14 +1,13 @@
 # Germany internship overview
 
-_Last updated: 2026-12-17 12:06 UTC_
+_Last updated: 2026-12-17 18:12 UTC_
 
-## Automated matches (192)
-
-### Adobe
-- [2027 Intern - Business Development Representative (Adobe Sales Academy)](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Munich/XMLNAME-2027-Intern---Business-Development-Representative--Adobe-Sales-Academy-_R173893) — Munich, Germany
-- [Werkstudent / Working student Sales](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Munich/Werkstudent---Working-student-Sales_R172250-1) — Munich, Germany
+## Automated matches (193)
 
 ### Amazon
+- [Sourcing Recruiter Intern DEU2027](https://www.amazon.jobs/en/jobs/10631942/sourcing-recruiter-intern-deu2027) — Munich, Bavaria, DEU
+- [Business Developer Intern - 2027 - 6 months](https://www.amazon.jobs/en/jobs/10630604/business-developer-intern-2027-6-months) — Munich, Bavaria, DEU
+- [Software Dev Engineer Intern](https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern) — Berlin, Berlin, DEU
 - [Praktikum im Bereich Logistik - Salzgitter - Start 2027](https://www.amazon.jobs/en/jobs/10627513/praktikum-im-bereich-logistik-salzgitter-start-2027) — Salzgitter, Lower-Saxony, DEU
 - [Praktikum im Bereich Logistik - Paderborn - Start 2027](https://www.amazon.jobs/en/jobs/10627512/praktikum-im-bereich-logistik-paderborn-start-2027) — Paderborn, North-Rhine-Westphalia, DEU
 - [Praktikum im Bereich Logistik - Emsbüren - Start 2027](https://www.amazon.jobs/en/jobs/10626563/praktikum-im-bereich-logistik-emsburen-start-2027) — Emsbüren, Lower-Saxony, DEU
@@ -150,12 +149,11 @@ _Last updated: 2026-12-17 12:06 UTC_
 - [Master Thesis - SiC for Data Center Cooling (f/m/div) ](https://jobs.infineon.com/careers/job/563808972420840) — Munich, Germany
 - [Internship - Digital Transformation & Change Management (f/m/div) ](https://jobs.infineon.com/careers/job/563808972536824) — Munich, Germany
 - [Internships, working student position and theses at the Warstein site](https://jobs.infineon.com/careers/job/563808972253188) — Warstein, Deutschland
-- [Working Student - Wafertest Development (f/m/div)](https://jobs.infineon.com/careers/job/563808972534338) — Regensburg, Germany
 - [Working Student - Wafertest Entwicklung (f/m/div)](https://jobs.infineon.com/careers/job/563808972533734) — Regensburg, Germany
-- [Working Student - Contract Concepts and Processes (f/m/div) ](https://jobs.infineon.com/careers/job/563808972480296) — Regensburg, Germany
-- [Working Student – External Wafer Manufacturing Data Analysis and Visualization (f/m/div)](https://jobs.infineon.com/careers/job/563808972561572) — Munich, Germany
 - [ Working Student – Post-Silicon Validation (f/m/div)](https://jobs.infineon.com/careers/job/563808972545109) — Munich, Germany
 - [Master Thesis - Real Time Signal Processing for Embedded Systems (f/m/div)](https://jobs.infineon.com/careers/job/563808972544917) — Munich, Germany
+- [Working Student – External Wafer Manufacturing Data Analysis and Visualization (f/m/div)](https://jobs.infineon.com/careers/job/563808972561572) — Munich, Germany
+- [Working Student - Wafertest Development (f/m/div)](https://jobs.infineon.com/careers/job/563808972534338) — Regensburg, Germany
 - [Working Student - Thermal Warpage Measurements and Converters (f/m/div)](https://jobs.infineon.com/careers/job/563808972532445) — Munich, Germany
 - [Working Student - Product Marketing (f/m/div) ](https://jobs.infineon.com/careers/job/563808972375577) — Munich, Germany
 - [Working Student - Software Testing Engineering (f/m/div) ](https://jobs.infineon.com/careers/job/563808972548553) — München, Germany
@@ -175,8 +173,8 @@ _Last updated: 2026-12-17 12:06 UTC_
 - [Werkstudent - Support Operations (w/m/div)](https://jobs.infineon.com/careers/job/563808972506435) — Regensburg, Germany
 - [Werkstudent - Technology Scouting (w/m/div) ](https://jobs.infineon.com/careers/job/563808972449292) — Regensburg, Germany
 - [Werkstudent - Business Continuity (w/m/div) ](https://jobs.infineon.com/careers/job/563808972459203) — Regensburg, Germany
-- [Werkstudent - Untersuchung von Laserschäden an Halbleiterproben (w/m/div)](https://jobs.infineon.com/careers/job/563808972560338) — Dresden, Germany
 - [Werkstudent - Technisches Gebäudemanagement (w/m/div) ](https://jobs.infineon.com/careers/job/563808971880480) — Dresden, Germany
+- [Werkstudent - Untersuchung von Laserschäden an Halbleiterproben (w/m/div)](https://jobs.infineon.com/careers/job/563808972560338) — Dresden, Germany
 - [Werkstudent – Support Maintenance Innovation Group (w/m/div) ](https://jobs.infineon.com/careers/job/563808972361456) — Regensburg, Germany
 - [Doctoral Thesis - Superconducting Qubits (f/m/div)](https://jobs.infineon.com/careers/job/563808972452967) — Munich, Germany
 - [Gruppenpraktikum Büromanagement (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972372788) — Munich, Germany
@@ -190,6 +188,7 @@ _Last updated: 2026-12-17 12:06 UTC_
 - [FY27 Intern – Automated Driving Functions - 6 months, Munich, Germany](https://careers.qualcomm.com/careers/job/446722334540) — Munich, Germany
 - [FY27 Intern - Modem System Test - QCT, 6 months, Sulzbach - Germany](https://careers.qualcomm.com/careers/job/446722243186) — Sulzbach Am Taunus, Hesse, Germany
 - [FY27 Intern - Engineering Systems - 6 Months, Nuremberg](https://careers.qualcomm.com/careers/job/446722246976) — Nuremberg, Bavaria, Germany
+- [FY27 Intern - Product Security - 6 months, Germany](https://careers.qualcomm.com/careers/job/446722784045) — Berlin, Germany; Amsterdam, North Holland, Netherlands
 - [FY27 Working Student - Automotive Marketing Communications  - 6 months, Munich, Germany](https://careers.qualcomm.com/careers/job/446722620300) — Munich, Germany
 - [FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany](https://careers.qualcomm.com/careers/job/446722003217) — Munich, Germany
 
@@ -221,9 +220,10 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Porsche Digital](https://jobs.porsche.com/index.php?ac=search_result&search_criterion_channel%5B%5D=12)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 
-## Sources that failed this run (2)
+## Sources that failed this run (3)
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
-- **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
 - **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
+- **Adobe**: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
+- **AMD**: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?country=Germany&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f9508508bc0>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))

@@ -1,6 +1,6 @@
 # Germany internship overview
 
-_Last updated: 2026-12-21 13:51 UTC_
+_Last updated: 2026-12-21 21:56 UTC_
 
 ## Automated matches (194)
 
@@ -59,7 +59,6 @@ _Last updated: 2026-12-21 13:51 UTC_
 - [General Marketing Manager Intern (12m) - 2027](https://www.amazon.jobs/en/jobs/10572992/general-marketing-manager-intern-12m-2027) — Munich, Bavaria, DEU
 - [Data Center Engineering Operations Technician - 2027 Internship, DCEO](https://www.amazon.jobs/en/jobs/10570218/data-center-engineering-operations-technician-2027-internship-dceo) — Frankfurt, Hesse, DEU
 - [DEU Program Manager Intern 6 Months - 2027 ](https://www.amazon.jobs/en/jobs/10570135/deu-program-manager-intern-6-months-2027) — Munich, Bavaria, DEU
-- [Working Student Business Analyst (12 months) - 2027](https://www.amazon.jobs/en/jobs/10567848/working-student-business-analyst-12-months-2027) — Munich, Bavaria, DEU
 - [Retail Vendor Manager Working Student 2027](https://www.amazon.jobs/en/jobs/10567835/retail-vendor-manager-working-student-2027) — Munich, Bavaria, DEU
 - [Praktikum im Bereich Logistik - Aachen - Start 2027](https://www.amazon.jobs/en/jobs/10566463/praktikum-im-bereich-logistik-aachen-start-2027) — Aachen, North-Rhine-Westphalia, DEU
 - [Operations Engineer Intern (Field)](https://www.amazon.jobs/en/jobs/10566344/operations-engineer-intern-field) — Bad Hersfeld, Hesse, DEU
@@ -133,6 +132,7 @@ _Last updated: 2026-12-21 13:51 UTC_
 - [Praktikum im Bereich Logistik - Germany - Start 2027](https://www.amazon.jobs/en/jobs/10490133/praktikum-im-bereich-logistik-germany-start-2027) — Großenkneten, Lower-Saxony, DEU
 
 ### IBM
+- [Working Student – Software Dependency Management (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=140091) — Ehningen, Germany
 - [Internship - AI Performance on IBM Z (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=149477) — Ehningen, Germany
 - [Master@IBM - Werkstudent - Mainframe System Engineering (m/w/x)](https://careers.ibm.com/careers/JobDetail?jobId=148541) — Ehningen, Germany
 - [Master@IBM Werkstudent - Software Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=135456) — Ehningen, Germany
@@ -165,7 +165,6 @@ _Last updated: 2026-12-21 13:51 UTC_
 - [Werkstudent – HR-Support Ausbildungsteam (w/m/div)](https://jobs.infineon.com/careers/job/563808972470529) — Dresden, Germany
 - [Werkstudent – Logistik und Controlling (w/m/div)](https://jobs.infineon.com/careers/job/563808972534070) — Dresden, Germany
 - [Werkstudent - Support Operations (w/m/div)](https://jobs.infineon.com/careers/job/563808972506435) — Regensburg, Germany
-- [Werkstudent - Technisches Gebäudemanagement (w/m/div) ](https://jobs.infineon.com/careers/job/563808971880480) — Dresden, Germany
 - [Werkstudent - Untersuchung von Laserschäden an Halbleiterproben (w/m/div)](https://jobs.infineon.com/careers/job/563808972560338) — Dresden, Germany
 - [Werkstudent - Technology Scouting (w/m/div) ](https://jobs.infineon.com/careers/job/563808972449292) — Regensburg, Germany
 - [Werkstudent - Business Continuity (w/m/div) ](https://jobs.infineon.com/careers/job/563808972459203) — Regensburg, Germany
@@ -178,6 +177,7 @@ _Last updated: 2026-12-21 13:51 UTC_
 - [Pool Position - Praktika, Werkstudententätigkeiten und Abschlussarbeiten bei MOTEON GmbH in Ilmenau](https://jobs.infineon.com/careers/job/563808971991308) — Ilmenau, Deutschland
 - [Werkstudent - Supply Chain Management (w/m/div)](https://jobs.infineon.com/careers/job/563808972284010) — Warstein, Germany
 - [Werkstudent - Data Processing and Digital Solutions (w/m/div)](https://jobs.infineon.com/careers/job/563808972432741) — Regensburg, Germany
+- [Werkstudent - Technisches Gebäudemanagement (w/m/div) ](https://jobs.infineon.com/careers/job/563808971880480) — Dresden, Germany
 - [Gruppenpraktikum Büromanagement (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972372788) — Munich, Germany
 - [Gruppenpraktikum BWL (f/m/div) - Februar 2027](https://jobs.infineon.com/careers/job/563808972372623) — Munich, Germany
 - [Gruppenpraktikum Technik (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972372789) — Munich, Germany
@@ -191,8 +191,9 @@ _Last updated: 2026-12-21 13:51 UTC_
 - [FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany](https://careers.qualcomm.com/careers/job/446722003217) — Munich, Germany
 
 ### TikTok / ByteDance
-- [Creator Manager Intern (E-Commerce-Operations) - 2027 Start](https://lifeattiktok.com/search/7667642856362019077) — Munich, Germany
+- [Creator Agency Project Intern (E-Commerce-Operations) - 2027 Start ](https://lifeattiktok.com/search/7705085779581241653) — Munich, Germany
 - [Business Analytics Project Intern (TikTok Shop Operations) - 2027 Start](https://lifeattiktok.com/search/7709937457605921077) — Munich, Germany
+- [Creator Manager Intern (E-Commerce-Operations) - 2027 Start](https://lifeattiktok.com/search/7667642856362019077) — Munich, Germany
 - [Business Development Project Intern (E-Commerce-Operations) - 2027 Start](https://lifeattiktok.com/search/7704311931095501109) — Munich, Germany
 - [Business Development Working Student (E-Commerce-Operations) - 2027 Start](https://lifeattiktok.com/search/7704306653180561669) — Munich, Germany
 - [Key Account Management Project Intern (TikTok Shop Operations) - 2027 Start](https://lifeattiktok.com/search/7708609976164567301) — Munich, Germany
@@ -205,7 +206,6 @@ _Last updated: 2026-12-21 13:51 UTC_
 - [Sales Project Intern (Consumer Services-GBS) - 2027 Start](https://lifeattiktok.com/search/7719473489776806149) — Berlin, Germany
 - [Sales Project Intern (Consumer Goods-GBS) - 2027 Start](https://lifeattiktok.com/search/7719470611093014837) — Berlin, Germany
 - [Sales Project Intern (Agency-GBS) - 2027 Start](https://lifeattiktok.com/search/7719463759009286453) — Berlin, Germany
-- [Creator Agency Project Intern (E-Commerce-Operations) - 2027 Start ](https://lifeattiktok.com/search/7705085779581241653) — Munich, Germany
 - [Logistics Operations Project Intern (TikTok Shop) - 2027 Start](https://lifeattiktok.com/search/7691270406416582917) — Düsseldorf, Germany
 
 ## Watched pages (8)
@@ -228,4 +228,4 @@ These likely need their adapter updated - the employer probably changed their ca
 - **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
 - **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
 - **Adobe**: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
-- **AMD**: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?country=Germany&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f0aebbeec90>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))
+- **AMD**: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?country=Germany&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f26b84027e0>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))

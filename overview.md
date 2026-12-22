@@ -1,6 +1,6 @@
 # Germany internship overview
 
-_Last updated: 2026-12-21 21:56 UTC_
+_Last updated: 2026-12-22 03:00 UTC_
 
 ## Automated matches (194)
 
@@ -186,8 +186,8 @@ _Last updated: 2026-12-21 21:56 UTC_
 
 ### Qualcomm
 - [FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy](https://careers.qualcomm.com/careers/job/446722069611) — Italy - Remote, Italy; Nuremberg, Bavaria, Germany
-- [FY27 Intern - Engineering Systems - 6 Months, Nuremberg](https://careers.qualcomm.com/careers/job/446722246976) — Nuremberg, Bavaria, Germany
 - [FY27 Intern - Product Security - 6 months, Germany](https://careers.qualcomm.com/careers/job/446722784045) — Berlin, Germany; Amsterdam, North Holland, Netherlands
+- [FY27 Intern - Engineering Systems - 6 Months, Nuremberg](https://careers.qualcomm.com/careers/job/446722246976) — Nuremberg, Bavaria, Germany
 - [FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany](https://careers.qualcomm.com/careers/job/446722003217) — Munich, Germany
 
 ### TikTok / ByteDance
@@ -228,4 +228,4 @@ These likely need their adapter updated - the employer probably changed their ca
 - **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
 - **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
 - **Adobe**: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
-- **AMD**: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?country=Germany&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f26b84027e0>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))
+- **AMD**: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?country=Germany&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f42f0f9adb0>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))

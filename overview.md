@@ -1,6 +1,6 @@
 # Germany internship overview
 
-_Last updated: 2026-12-24 23:53 UTC_
+_Last updated: 2026-12-25 12:51 UTC_
 
 ## Automated matches (193)
 
@@ -230,4 +230,4 @@ These likely need their adapter updated - the employer probably changed their ca
 
 - **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
 - **Adobe**: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
-- **AMD**: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?country=Germany&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fa2dc6eda60>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))
+- **AMD**: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?country=Germany&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fdc840bc770>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))

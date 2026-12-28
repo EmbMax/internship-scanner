@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-12-27 22:45 UTC_
+_Last updated: 2026-12-28 15:07 UTC_
 
-## Automated matches (191)
+## Automated matches (188)
 
 ### Amazon
 - [Sourcing Recruiter Intern DEU2027](https://www.amazon.jobs/en/jobs/10631942/sourcing-recruiter-intern-deu2027) — Munich, Bavaria, DEU
@@ -53,7 +53,6 @@ _Last updated: 2026-12-27 22:45 UTC_
 - [Praktikum im Bereich Logistik - Rostock- Start 2027](https://www.amazon.jobs/en/jobs/10585114/praktikum-im-bereich-logistik-rostock-start-2027) — Rostock, Mecklenburg-Vorpommern, DEU
 - [Praktikum im Bereich Logistik - Werder- Start 2027](https://www.amazon.jobs/en/jobs/10585113/praktikum-im-bereich-logistik-werder-start-2027) — Werder (Havel), Brandenburg, DEU
 - [Procurement Specialist Intern, Early Career - 2027](https://www.amazon.jobs/en/jobs/10584126/procurement-specialist-intern-early-career-2027) — Graben, Bavaria, DEU
-- [Working Student - Mobile Performance Marketing](https://www.amazon.jobs/en/jobs/10593566/working-student-mobile-performance-marketing) — Berlin, Berlin, DEU
 - [2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10574996/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition) — Berlin, Berlin, DEU
 - [(Physical) Security Specialist Intern - 2027 Internship](https://www.amazon.jobs/en/jobs/10573267/physical-security-specialist-intern-2027-internship) — Frankfurt, Hesse, DEU
 - [General Marketing Manager Intern (12m) - 2027](https://www.amazon.jobs/en/jobs/10572992/general-marketing-manager-intern-12m-2027) — Munich, Bavaria, DEU
@@ -79,8 +78,6 @@ _Last updated: 2026-12-27 22:45 UTC_
 - [Operations Human Resources Partner Intern (6 Months) - 2027](https://www.amazon.jobs/en/jobs/10554576/operations-human-resources-partner-intern-6-months-2027) — Graben, Bavaria, DEU
 - [Operations Human Resources Partner Intern (6 Months) - 2027](https://www.amazon.jobs/en/jobs/10554575/operations-human-resources-partner-intern-6-months-2027) — Munich, Bavaria, DEU
 - [Operations Human Resources Partner Intern (6 Months) - 2027](https://www.amazon.jobs/en/jobs/10554572/operations-human-resources-partner-intern-6-months-2027) — Kobern-Gondorf, Rhineland-Palatinate, DEU
-- [Operations Human Resources Partner Intern (6 Months) - 2027](https://www.amazon.jobs/en/jobs/10554570/operations-human-resources-partner-intern-6-months-2027) — Großenkneten, Lower-Saxony, DEU
-- [Operations Human Resources Partner Intern (6 Months) - 2027](https://www.amazon.jobs/en/jobs/10554566/operations-human-resources-partner-intern-6-months-2027) — Achim, Lower-Saxony, DEU
 - [Financial Analyst Working Student 2027](https://www.amazon.jobs/en/jobs/10554375/financial-analyst-working-student-2027) — Munich, Bavaria, DEU
 - [MBA/MSc / MEng Leadership Internship 2027 Germany](https://www.amazon.jobs/en/jobs/10554336/mba-msc-meng-leadership-internship-2027-germany) — Witten, North-Rhine-Westphalia, DEU
 - [Praktikum im Bereich Logistik - Oerlenbach bei Schweinfurt - 2027](https://www.amazon.jobs/en/jobs/10551725/praktikum-im-bereich-logistik-oerlenbach-bei-schweinfurt-2027) — Oerlenbach, Bavaria, DEU
@@ -136,6 +133,7 @@ _Last updated: 2026-12-27 22:45 UTC_
 - [Technical Sales Intern - Summer Internship - Germany](https://careers.cisco.com/global/en/job/2035298) — Eschborn, Hesse, Germany
 
 ### IBM
+- [Praktikum – Firmware Development, Test Analytics & Firmware Tooling (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=137019) — Ehningen, Germany
 - [Internship - AI Performance on IBM Z (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=149477) — Ehningen, Germany
 - [Master@IBM - Werkstudent - Mainframe System Engineering (m/w/x)](https://careers.ibm.com/careers/JobDetail?jobId=148541) — Ehningen, Germany
 - [Master@IBM Werkstudent - Software Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=135456) — Ehningen, Germany
@@ -147,18 +145,16 @@ _Last updated: 2026-12-27 22:45 UTC_
 - [Werkstudent - Chemical Engineering in Power Electronics (w/m/div)](https://jobs.infineon.com/careers/job/563808972452535) — Warstein, Germany
 - [Working Student - Go-To-Market Tools for MOTIX Products (f/m/div)](https://jobs.infineon.com/careers/job/563808972195251) — Munich, Germany
 - [Master Thesis - Real Time Signal Processing for Embedded Systems (f/m/div)](https://jobs.infineon.com/careers/job/563808972544917) — Munich, Germany
-- [Working Student – External Wafer Manufacturing Data Analysis and Visualization (f/m/div)](https://jobs.infineon.com/careers/job/563808972561572) — Munich, Germany
 - [Working Student - Wafertest Development (f/m/div)](https://jobs.infineon.com/careers/job/563808972534338) — Regensburg, Germany
 - [Working Student - Wafertest Entwicklung (f/m/div)](https://jobs.infineon.com/careers/job/563808972533734) — Regensburg, Germany
-- [Internship – AI-Assisted Collaborative Workflows (f/m/div)](https://jobs.infineon.com/careers/job/563808972410688) — Dresden, Germany
 - [Working Student - Test Automation (f/m/div)](https://jobs.infineon.com/careers/job/563808972398954) — Munich, Deutschland
 - [Internship - Digital Transformation & Change Management (f/m/div) ](https://jobs.infineon.com/careers/job/563808972536824) — Munich, Germany
 - [Working Student - Project Management & Software Ecosystem (f/m/div)](https://jobs.infineon.com/careers/job/563808972279627) — Munich, Germany
 - [Working Student – Maintenance Procurement & Ordering (f/m/div)](https://jobs.infineon.com/careers/job/563808972538210) — Warstein, Germany
 - [Working Student - Chip Inventory & Storage Management Support (f/m/div) ](https://jobs.infineon.com/careers/job/563808972399161) — Munich, Germany
 - [Internships, working student position and theses at the Warstein site](https://jobs.infineon.com/careers/job/563808972253188) — Warstein, Deutschland
+- [Internship – AI-Assisted Collaborative Workflows (f/m/div)](https://jobs.infineon.com/careers/job/563808972410688) — Dresden, Germany
 - [Werkstudent - AI & Operational Support (w/m/div)](https://jobs.infineon.com/careers/job/563808972547341) — Langen (Frankfurt am Main), Germany
-- [Werkstudent – Logistik und Controlling (w/m/div)](https://jobs.infineon.com/careers/job/563808972534070) — Dresden, Germany
 - [Werkstudent - Support Operations (w/m/div)](https://jobs.infineon.com/careers/job/563808972506435) — Regensburg, Germany
 - [Werkstudent - Untersuchung von Laserschäden an Halbleiterproben (w/m/div)](https://jobs.infineon.com/careers/job/563808972560338) — Dresden, Germany
 - [Werkstudent - Technology Scouting (w/m/div) ](https://jobs.infineon.com/careers/job/563808972449292) — Regensburg, Germany
@@ -175,6 +171,7 @@ _Last updated: 2026-12-27 22:45 UTC_
 - [Werkstudent - Musterbau von Modulen (w/m/div)](https://jobs.infineon.com/careers/job/563808972398254) — Warstein, Germany
 - [Pool Position - Praktika, Werkstudententätigkeiten und Abschlussarbeiten bei MOTEON GmbH in Ilmenau](https://jobs.infineon.com/careers/job/563808971991308) — Ilmenau, Deutschland
 - [Werkstudent - Supply Chain Management (w/m/div)](https://jobs.infineon.com/careers/job/563808972284010) — Warstein, Germany
+- [Werkstudent – Logistik und Controlling (w/m/div)](https://jobs.infineon.com/careers/job/563808972534070) — Dresden, Germany
 - [Gruppenpraktikum Büromanagement (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972372788) — Munich, Germany
 - [Gruppenpraktikum BWL (f/m/div) - Februar 2027](https://jobs.infineon.com/careers/job/563808972372623) — Munich, Germany
 - [Gruppenpraktikum Technik (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972372789) — Munich, Germany
@@ -227,4 +224,4 @@ These likely need their adapter updated - the employer probably changed their ca
 - **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
 - **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
 - **Adobe**: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
-- **AMD**: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?country=Germany&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fd7350fbe00>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))
+- **AMD**: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?country=Germany&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f1458a5af30>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))

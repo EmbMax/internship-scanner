@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2026-12-29 14:14 UTC_
+_Last updated: 2026-12-29 21:42 UTC_
 
-## Automated matches (188)
+## Automated matches (184)
 
 ### Amazon
 - [Sourcing Recruiter Intern DEU2027](https://www.amazon.jobs/en/jobs/10631942/sourcing-recruiter-intern-deu2027) — Munich, Bavaria, DEU
@@ -129,13 +129,10 @@ _Last updated: 2026-12-29 14:14 UTC_
 - [Praktikum im Bereich Logistik - Germany - Start 2027](https://www.amazon.jobs/en/jobs/10490133/praktikum-im-bereich-logistik-germany-start-2027) — Großenkneten, Lower-Saxony, DEU
 
 ### Cisco
-- [Sales Intern - Summer Internship - Germany](https://careers.cisco.com/global/en/job/2035300) — Eschborn, Hesse, Germany
 - [Technical Sales Intern - Summer Internship - Germany](https://careers.cisco.com/global/en/job/2035298) — Eschborn, Hesse, Germany
+- [Sales Intern - Summer Internship - Germany](https://careers.cisco.com/global/en/job/2035300) — Eschborn, Hesse, Germany
 
 ### IBM
-- [Internship AI Quality Software Engineer  (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=142013) — Ehningen, Germany
-- [Working Student – Software Dependency Management (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=140091) — Ehningen, Germany
-- [Master@IBM - Werkstudent Linux Kernel Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=138790) — Ehningen, Germany
 - [Internship - AI Performance on IBM Z (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=149477) — Ehningen, Germany
 - [Master@IBM - Werkstudent - Mainframe System Engineering (m/w/x)](https://careers.ibm.com/careers/JobDetail?jobId=148541) — Ehningen, Germany
 - [Master@IBM Werkstudent - Software Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=135456) — Ehningen, Germany
@@ -180,9 +177,6 @@ _Last updated: 2026-12-29 14:14 UTC_
 - [Gruppenpraktikum Mädchen in der IT (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972411469) — Munich, Germany
 - [Gruppenpraktikum Büromanagement (f/m/div) - Februar 2027](https://jobs.infineon.com/careers/job/563808972372622) — Munich, Germany
 
-### Intel
-- [Research Scientist Intern - Graphics, ML (m/f/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481) — Germany, Munich
-
 ### Microsoft
 - [Customer Success Account Mgmt INTERN](https://apply.careers.microsoft.com/careers/job/1970393557041301) — Germany, Multiple Locations, Multiple Locations
 
@@ -219,10 +213,11 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Porsche Digital](https://jobs.porsche.com/index.php?ac=search_result&search_criterion_channel%5B%5D=12)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 
-## Sources that failed this run (3)
+## Sources that failed this run (4)
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
+- **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
 - **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
 - **Adobe**: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
-- **AMD**: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?country=Germany&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fd3182574a0>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))
+- **AMD**: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?country=Germany&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fe7d99f4fb0>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))

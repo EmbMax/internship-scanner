@@ -1,6 +1,6 @@
 # Germany internship overview
 
-_Last updated: 2026-12-29 00:24 UTC_
+_Last updated: 2026-12-29 14:14 UTC_
 
 ## Automated matches (188)
 
@@ -129,10 +129,12 @@ _Last updated: 2026-12-29 00:24 UTC_
 - [Praktikum im Bereich Logistik - Germany - Start 2027](https://www.amazon.jobs/en/jobs/10490133/praktikum-im-bereich-logistik-germany-start-2027) — Großenkneten, Lower-Saxony, DEU
 
 ### Cisco
-- [Technical Sales Intern - Summer Internship - Germany](https://careers.cisco.com/global/en/job/2035298) — Eschborn, Hesse, Germany
 - [Sales Intern - Summer Internship - Germany](https://careers.cisco.com/global/en/job/2035300) — Eschborn, Hesse, Germany
+- [Technical Sales Intern - Summer Internship - Germany](https://careers.cisco.com/global/en/job/2035298) — Eschborn, Hesse, Germany
 
 ### IBM
+- [Internship AI Quality Software Engineer  (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=142013) — Ehningen, Germany
+- [Working Student – Software Dependency Management (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=140091) — Ehningen, Germany
 - [Master@IBM - Werkstudent Linux Kernel Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=138790) — Ehningen, Germany
 - [Internship - AI Performance on IBM Z (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=149477) — Ehningen, Germany
 - [Master@IBM - Werkstudent - Mainframe System Engineering (m/w/x)](https://careers.ibm.com/careers/JobDetail?jobId=148541) — Ehningen, Germany
@@ -178,11 +180,11 @@ _Last updated: 2026-12-29 00:24 UTC_
 - [Gruppenpraktikum Mädchen in der IT (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972411469) — Munich, Germany
 - [Gruppenpraktikum Büromanagement (f/m/div) - Februar 2027](https://jobs.infineon.com/careers/job/563808972372622) — Munich, Germany
 
-### Qualcomm
-- [FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy](https://careers.qualcomm.com/careers/job/446722069611) — Italy - Remote, Italy; Nuremberg, Bavaria, Germany
-- [FY27 Intern - Engineering Systems - 6 Months, Nuremberg](https://careers.qualcomm.com/careers/job/446722246976) — Nuremberg, Bavaria, Germany
-- [FY27 Intern - Product Security - 6 months, Germany](https://careers.qualcomm.com/careers/job/446722784045) — Berlin, Germany; Amsterdam, North Holland, Netherlands
-- [FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany](https://careers.qualcomm.com/careers/job/446722003217) — Munich, Germany
+### Intel
+- [Research Scientist Intern - Graphics, ML (m/f/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481) — Germany, Munich
+
+### Microsoft
+- [Customer Success Account Mgmt INTERN](https://apply.careers.microsoft.com/careers/job/1970393557041301) — Germany, Multiple Locations, Multiple Locations
 
 ### TikTok / ByteDance
 - [Creator Agency Project Intern (E-Commerce-Operations) - 2027 Start ](https://lifeattiktok.com/search/7705085779581241653) — Munich, Germany
@@ -217,11 +219,10 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Porsche Digital](https://jobs.porsche.com/index.php?ac=search_result&search_criterion_channel%5B%5D=12)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 
-## Sources that failed this run (4)
+## Sources that failed this run (3)
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
-- **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
 - **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
 - **Adobe**: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
-- **AMD**: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?country=Germany&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f10a4c651f0>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))
+- **AMD**: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?country=Germany&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fd3182574a0>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))

@@ -1,8 +1,12 @@
 # Germany internship overview
 
-_Last updated: 2026-12-30 13:26 UTC_
+_Last updated: 2026-12-30 20:30 UTC_
 
-## Automated matches (182)
+## Automated matches (191)
+
+### Adobe
+- [2027 Intern - Business Development Representative (Adobe Sales Academy)](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Munich/XMLNAME-2027-Intern---Business-Development-Representative--Adobe-Sales-Academy-_R173893) — Munich, Germany
+- [Werkstudent / Working student Sales](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Munich/Werkstudent---Working-student-Sales_R172250-1) — Munich, Germany
 
 ### Amazon
 - [Sourcing Recruiter Intern DEU2027](https://www.amazon.jobs/en/jobs/10631942/sourcing-recruiter-intern-deu2027) — Munich, Bavaria, DEU
@@ -175,14 +179,25 @@ _Last updated: 2026-12-30 13:26 UTC_
 - [Gruppenpraktikum Mädchen in der IT (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972411469) — Munich, Germany
 - [Gruppenpraktikum Büromanagement (f/m/div) - Februar 2027](https://jobs.infineon.com/careers/job/563808972372622) — Munich, Germany
 
+### Intel
+- [Research Scientist Intern - Graphics, ML (m/f/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481) — Germany, Munich
+
 ### Microsoft
 - [Customer Success Account Mgmt INTERN](https://apply.careers.microsoft.com/careers/job/1970393557041301) — Germany, Multiple Locations, Multiple Locations
+
+### Nvidia
+- [Software Engineering Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern---2027_JR2029184) — Germany, Munich
+- [Sales Operations Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Sales-Operations-Intern---2027_JR2030813) — 2 Locations, Germany
+- [Developer Technology Intern, AI SoC Performance - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1) — Germany, Wuerselen
+- [Software Engineer Intern - Test Infrastructure](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593) — Germany, Wuerselen
+- [Relational Foundation Model Intern, Modern Data Stack – 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Remote/Relational-Foundation-Model-Intern--Modern-Data-Stack---2027_JR2027829) — 2 Locations, Germany
+- [Developer Technology Intern - Video](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859) — Germany, Wuerselen
 
 ### TikTok / ByteDance
 - [Creator Agency Project Intern (E-Commerce-Operations) - 2027 Start ](https://lifeattiktok.com/search/7705085779581241653) — Munich, Germany
 - [Business Analytics Project Intern (TikTok Shop Operations) - 2027 Start](https://lifeattiktok.com/search/7709937457605921077) — Munich, Germany
-- [Creator Manager Intern (E-Commerce-Operations) - 2027 Start](https://lifeattiktok.com/search/7667642856362019077) — Munich, Germany
 - [Business Development Project Intern (E-Commerce-Operations) - 2027 Start](https://lifeattiktok.com/search/7704311931095501109) — Munich, Germany
+- [Creator Manager Intern (E-Commerce-Operations) - 2027 Start](https://lifeattiktok.com/search/7667642856362019077) — Munich, Germany
 - [EU Marketing Assistant Project Intern (TikTok Shop) - 2027 Start](https://lifeattiktok.com/search/7626774649515821365) — Munich, Germany
 - [Business Development Working Student (E-Commerce-Operations) - 2027 Start](https://lifeattiktok.com/search/7704306653180561669) — Munich, Germany
 - [Project Management - Project Intern (GBS) - 2027 Start](https://lifeattiktok.com/search/7694281881915672837) — Berlin, Germany
@@ -211,11 +226,8 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Porsche Digital](https://jobs.porsche.com/index.php?ac=search_result&search_criterion_channel%5B%5D=12)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 
-## Sources that failed this run (4)
+## Sources that failed this run (1)
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
-- **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
-- **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
-- **Adobe**: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
-- **AMD**: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?country=Germany&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fde24563020>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))
+- **AMD**: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?country=Germany&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fefd1c00d70>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))

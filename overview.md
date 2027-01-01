@@ -1,8 +1,8 @@
 # Germany internship overview
 
-_Last updated: 2027-01-01 01:46 UTC_
+_Last updated: 2027-01-01 14:13 UTC_
 
-## Automated matches (185)
+## Automated matches (184)
 
 ### Amazon
 - [Sourcing Recruiter Intern DEU2027](https://www.amazon.jobs/en/jobs/10631942/sourcing-recruiter-intern-deu2027) — Munich, Bavaria, DEU
@@ -177,9 +177,6 @@ _Last updated: 2027-01-01 01:46 UTC_
 - [Gruppenpraktikum Mädchen in der IT (f/m/div) - März 2027](https://jobs.infineon.com/careers/job/563808972411469) — Munich, Germany
 - [Gruppenpraktikum Büromanagement (f/m/div) - Februar 2027](https://jobs.infineon.com/careers/job/563808972372622) — Munich, Germany
 
-### Intel
-- [Research Scientist Intern - Graphics, ML (m/f/d)](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481) — Germany, Munich
-
 ### Microsoft
 - [Customer Success Account Mgmt INTERN](https://apply.careers.microsoft.com/careers/job/1970393557041301) — Germany, Multiple Locations, Multiple Locations
 
@@ -216,10 +213,11 @@ These employers have no usable job API, so their career pages are monitored for 
 - [Porsche Digital](https://jobs.porsche.com/index.php?ac=search_result&search_criterion_channel%5B%5D=12)
 - [Tesla](https://www.tesla.com/careers/search/?type=2&site=DE)
 
-## Sources that failed this run (3)
+## Sources that failed this run (4)
 
 These likely need their adapter updated - the employer probably changed their career site. See README.md for how to fix.
 
+- **Intel**: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
 - **Nvidia**: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
 - **Adobe**: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
-- **AMD**: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?country=Germany&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f60ab0657c0>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))
+- **AMD**: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?country=Germany&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7ff558d1ce90>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))
